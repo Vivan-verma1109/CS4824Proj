@@ -1,0 +1,4633 @@
+lang,resource,problem_id,effort,gold,pred,correct,output_tokens,input_tokens,stop_reason,response
+eng,high,1,low,3.0,3.0,1,61,77,end_turn,"Blue fiber: 2 bolts.
+White fiber: half of 2 = 1 bolt.
+Total: 2 + 1 = 3 bolts.
+
+Answer: 3"
+eng,high,0,low,18.0,18.0,1,117,134,end_turn,"Janet's ducks lay 16 eggs per day.
+
+She eats 3 for breakfast and uses 4 for muffins, so she uses 3 + 4 = 7 eggs.
+
+Remaining eggs: 16 − 7 = 9.
+
+She sells these 9 eggs at $2 each: 9 × 2 = $18.
+
+Answer: 18"
+eng,high,0,high,18.0,18.0,1,111,134,end_turn,"Janet's ducks lay 16 eggs per day.
+
+She eats 3 for breakfast and uses 4 for muffins, so she uses 3 + 4 = 7 eggs.
+
+Remaining eggs: 16 − 7 = 9.
+
+She sells these at $2 each: 9 × $2 = $18.
+
+Answer: 18"
+eng,high,0,medium,18.0,18.0,1,117,134,end_turn,"Janet's ducks lay 16 eggs per day.
+
+She eats 3 for breakfast and uses 4 for muffins, so she uses 3 + 4 = 7 eggs.
+
+Remaining eggs: 16 − 7 = 9.
+
+She sells the 9 eggs at $2 each: 9 × 2 = $18.
+
+Answer: 18"
+eng,high,1,medium,3.0,3.0,1,73,77,end_turn,"A robe needs 2 bolts of blue fiber. The white fiber is half that amount: 2 ÷ 2 = 1 bolt.
+
+Total bolts: 2 + 1 = 3
+
+Answer: 3"
+eng,high,1,high,3.0,3.0,1,74,77,end_turn,"A robe needs 2 bolts of blue fiber.
+
+The white fiber is half that amount: 2 ÷ 2 = 1 bolt.
+
+Total bolts: 2 + 1 = 3
+
+Answer: 3"
+eng,high,2,low,70000.0,70000.0,1,147,102,end_turn,"This is a classic problem. The original house cost $80,000, and repairs cost $50,000, so total investment is $130,000.
+
+The repairs increased the value by 150%. The value increase is 150% of the original purchase price: 1.5 × $80,000 = $120,000.
+
+New value = $80,000 + $120,000 = $200,000.
+
+Profit = selling price − total cost = $200,000 − $130,000 = $70,000.
+
+Answer: 70000"
+eng,high,2,medium,70000.0,70000.0,1,236,102,end_turn,"Josh's total cost is the purchase price plus the repairs: $80,000 + $50,000 = $130,000.
+
+The repairs increased the value by 150% of the original $80,000 value. The increase is 1.5 × $80,000 = $120,000, so the new value is $80,000 + $120,000 = $200,000.
+
+Profit is the sale value minus total cost: $200,000 − $130,000 = $70,000.
+
+Answer: 70000"
+eng,high,3,medium,540.0,540.0,1,82,83,end_turn,"James runs 3 sprints per session, 3 sessions per week, so he runs 3 × 3 = 9 sprints per week.
+
+Each sprint is 60 meters, so the total is 9 × 60 = 540 meters.
+
+Answer: 540"
+eng,high,3,low,540.0,540.0,1,80,83,end_turn,"James runs 3 sprints per session, 3 times a week, so he runs 3 × 3 = 9 sprints per week.
+
+Each sprint is 60 meters, so the total is 9 × 60 = 540 meters.
+
+Answer: 540"
+eng,high,2,high,70000.0,70000.0,1,259,102,end_turn,"Josh's total cost is the purchase price plus repairs: $80,000 + $50,000 = $130,000.
+
+The repairs increased the house's value by 150% of the original $80,000 value: 1.5 × $80,000 = $120,000. The new value is $80,000 + $120,000 = $200,000.
+
+His profit is the sale value minus total cost: $200,000 − $130,000 = $70,000.
+
+Answer: 70000"
+eng,high,3,high,540.0,540.0,1,84,83,end_turn,"James runs 3 sprints per session, and he does this 3 times a week. That's 3 × 3 = 9 sprints per week.
+
+Each sprint is 60 meters, so the total distance is 9 × 60 = 540 meters.
+
+Answer: 540"
+eng,high,4,low,20.0,20.0,1,109,204,end_turn,"Each chicken gets 3 cups per day, so with 20 chickens the total daily feed is 3 × 20 = 60 cups.
+
+Feed already given: morning 15 cups + afternoon 25 cups = 40 cups.
+
+Remaining for the final meal: 60 − 40 = 20 cups.
+
+Answer: 20"
+eng,high,4,medium,20.0,20.0,1,120,204,end_turn,"Each chicken needs 3 cups of feed per day, so for 20 chickens the total daily requirement is 3 × 20 = 60 cups.
+
+Feed already given:
+- Morning: 15 cups
+- Afternoon: 25 cups
+- Total so far: 40 cups
+
+Final meal: 60 − 40 = 20 cups.
+
+Answer: 20"
+eng,high,4,high,20.0,20.0,1,130,204,end_turn,"Each chicken needs 3 cups of feed per day, so for a flock of 20 chickens the total daily requirement is:
+
+20 × 3 = 60 cups
+
+Feed already given:
+- Morning: 15 cups
+- Afternoon: 25 cups
+- Total so far: 40 cups
+
+Feed remaining for the final meal:
+
+60 − 40 = 20 cups
+
+Answer: 20"
+eng,high,5,low,64.0,64.0,1,100,110,end_turn,"16 glasses: 8 at full price and 8 at 60% price.
+
+Full price glasses: 8 × $5 = $40.
+Discounted glasses: 8 × ($5 × 0.6) = 8 × $3 = $24.
+
+Total: $40 + $24 = $64.
+
+Answer: 64"
+eng,high,5,medium,64.0,64.0,1,100,110,end_turn,"16 glasses: 8 at full price and 8 at 60% price.
+
+Full price glasses: 8 × $5 = $40.
+Discounted glasses: 8 × ($5 × 0.6) = 8 × $3 = $24.
+
+Total: $40 + $24 = $64.
+
+Answer: 64"
+eng,high,6,low,260.0,260.0,1,104,115,end_turn,"Seattle has 20 sheep.
+Charleston has 4 times as many as Seattle: 4 × 20 = 80 sheep.
+Toulouse has twice as many as Charleston: 2 × 80 = 160 sheep.
+
+Total: 160 + 80 + 20 = 260
+
+Answer: 260"
+eng,high,5,high,64.0,64.0,1,166,110,end_turn,"Kylar buys 16 glasses. Every second glass costs 60% of $5, so half the glasses are full price and half are discounted.
+
+- Full-price glasses: 8 × $5 = $40
+- Discounted glasses: 8 × (0.6 × $5) = 8 × $3 = $24
+
+Total: $40 + $24 = $64
+
+Answer: 64"
+eng,high,6,high,260.0,260.0,1,105,115,end_turn,"Seattle has 20 sheep.
+Charleston has 4 times as many as Seattle: 4 × 20 = 80 sheep.
+Toulouse has twice as many as Charleston: 2 × 80 = 160 sheep.
+
+Together: 160 + 80 + 20 = 260.
+
+Answer: 260"
+eng,high,6,medium,260.0,260.0,1,104,115,end_turn,"Seattle has 20 sheep.
+Charleston has 4 times as many as Seattle: 4 × 20 = 80 sheep.
+Toulouse has twice as many as Charleston: 2 × 80 = 160 sheep.
+
+Total: 160 + 80 + 20 = 260
+
+Answer: 260"
+eng,high,7,low,160.0,160.0,1,188,130,end_turn,"This is a known problem: Carla downloads a 200 GB file at 2 GB/min. At 40% through (80 GB), the restart occurs, taking 20 minutes. Then she restarts from the beginning, downloading the full 200 GB.
+
+Time for first portion: 80 GB / 2 GB per minute = 40 minutes.
+Restart penalty: 20 minutes.
+Full download from beginning: 200 GB / 2 GB per minute = 100 minutes.
+
+Total time: 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+eng,high,7,medium,160.0,160.0,1,286,130,end_turn,"Carla's download takes **160 minutes** in total.
+
+1. **First attempt:** 40% of 200 GB is 80 GB. At 2 GB/minute, that takes 80 / 2 = 40 minutes.
+2. **Restart for updates:** 20 minutes.
+3. **Full re-download:** The whole 200 GB at 2 GB/minute takes 200 / 2 = 100 minutes.
+
+Total: 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+eng,high,8,low,45.0,45.0,1,202,175,end_turn,"John first drives 3 hours at 60 mph, covering 180 miles from home.
+
+Then he tries to return home over 4 hours:
+- First 2 hours: standstill, 0 miles.
+- Next 0.5 hours at 30 mph: 15 miles toward home.
+- Remaining time: 4 − 2 − 0.5 = 1.5 hours at 80 mph: 120 miles toward home.
+
+Total distance covered toward home: 0 + 15 + 120 = 135 miles.
+
+Distance from home at the end of the 4 hours: 180 − 135 = 45 miles.
+
+Answer: 45"
+eng,high,7,high,160.0,160.0,1,334,130,end_turn,"Carla's download takes **160 minutes**.
+
+1. **Progress before the restart:** 40% of 200 GB is 80 GB. At 2 GB/minute, that takes 80 / 2 = 40 minutes.
+2. **Restart:** Windows forces a 20-minute restart.
+3. **Full download after the restart:** She starts over from the beginning and downloads all 200 GB. At 2 GB/minute, that takes 200 / 2 = 100 minutes.
+
+Total time: 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+eng,high,8,medium,45.0,45.0,1,185,175,end_turn,"John drives 3 hours at 60 mph, so he is 180 miles from home.
+
+Return trip over 4 hours:
+- First 2 hours: standstill, 0 miles.
+- Next 0.5 hours at 30 mph: 15 miles.
+- Remaining time: 4 − 2 − 0.5 = 1.5 hours at 80 mph: 120 miles.
+
+Total distance covered toward home: 0 + 15 + 120 = 135 miles.
+
+Distance from home at the end: 180 − 135 = 45 miles.
+
+Answer: 45"
+eng,high,9,low,460.0,460.0,1,112,118,end_turn,"Regular pay: 40 hours × $10 = $400.
+
+Overtime rate: 1.2 × $10 = $12 per hour.
+Overtime hours: 45 − 40 = 5 hours.
+Overtime pay: 5 × $12 = $60.
+
+Total earnings: $400 + $60 = $460.
+
+Answer: 460"
+eng,high,9,medium,460.0,460.0,1,161,118,end_turn,"Eliza's regular rate is $10 per hour for the first 40 hours, so her regular pay is 40 × $10 = $400.
+
+Her overtime rate is 1.2 times her regular rate: 1.2 × $10 = $12 per hour.
+
+She worked 45 hours, so she worked 45 − 40 = 5 overtime hours. Her overtime pay is 5 × $12 = $60.
+
+Total earnings for the week: $400 + $60 = $460.
+
+Answer: 460"
+eng,high,9,high,460.0,460.0,1,138,118,end_turn,"Eliza's regular rate is $10 per hour for the first 40 hours.
+
+Regular pay: 40 × $10 = $400
+
+Overtime rate: 1.2 × $10 = $12 per hour
+
+She worked 45 hours, so overtime hours are 45 − 40 = 5.
+
+Overtime pay: 5 × $12 = $60
+
+Total earnings: $400 + $60 = $460
+
+Answer: 460"
+eng,high,10,low,366.0,366.0,1,96,108,end_turn,"Month 1: 60 downloads.
+Month 2: 3 × 60 = 180 downloads.
+Month 3: reduced by 30% from month 2: 180 × 0.7 = 126 downloads.
+
+Total: 60 + 180 + 126 = 366.
+
+Answer: 366"
+eng,high,8,high,45.0,45.0,1,479,175,end_turn,"John's distance from home is found by tracking his position relative to home.
+
+**Outbound trip:** He drives 3 hours at 60 mph, covering 3 × 60 = 180 miles, so he is 180 miles from home.
+
+**Return trip (4 hours):**
+- First 2 hours in standstill traffic: 0 miles.
+- Next 0.5 hours at 30 mph: 0.5 × 30 = 15 miles.
+- Remaining time: 4 − 2 − 0.5 = 1.5 hours at 80 mph: 1.5 × 80 = 120 miles.
+
+Total distance covered toward home: 0 + 15 + 120 = 135 miles.
+
+Since 135 < 180, he has not reached home. Distance from home: 180 − 135 = 45 miles.
+
+Answer: 45"
+eng,high,10,medium,366.0,366.0,1,107,108,end_turn,"Month 1: 60 downloads.
+
+Month 2: three times the first month, so 3 × 60 = 180 downloads.
+
+Month 3: reduced by 30% from month 2, so 180 × 0.70 = 126 downloads.
+
+Total over three months: 60 + 180 + 126 = 366.
+
+Answer: 366"
+eng,high,11,low,694.0,694.0,1,92,137,end_turn,"Donuts: 3 dozen × $68 = $204
+Mini cupcakes: 2 dozen × $80 = $160
+Mini cheesecakes: 6 dozen × $55 = $330
+
+Total: $204 + $160 + $330 = $694
+
+Answer: 694"
+eng,high,11,medium,694.0,694.0,1,92,137,end_turn,"Donuts: 3 dozen × $68 = $204
+Mini cupcakes: 2 dozen × $80 = $160
+Mini cheesecakes: 6 dozen × $55 = $330
+
+Total: $204 + $160 + $330 = $694
+
+Answer: 694"
+eng,high,10,high,366.0,366.0,1,217,108,end_turn,"**Month 1:** 60 downloads.
+
+**Month 2:** Three times the first month, so 3 × 60 = 180 downloads.
+
+**Month 3:** Reduced by 30% from the second month, so 180 × (1 − 0.30) = 180 × 0.70 = 126 downloads.
+
+**Total over three months:** 60 + 180 + 126 = 366
+
+Answer: 366"
+eng,high,11,high,694.0,694.0,1,115,137,end_turn,"Compute each cost:
+
+- Donuts: 3 dozen × $68 per dozen = $204
+- Mini cupcakes: 2 dozen × $80 per dozen = $160
+- Mini cheesecakes: 6 dozen × $55 per dozen = $330
+
+Total: $204 + $160 + $330 = $694
+
+Answer: 694"
+eng,high,12,medium,13.0,13.0,1,217,131,end_turn,"This is a classic break-even problem. Each year the tree produces net profit of:
+
+- Revenue from lemons: 7 × $1.5 = $10.50
+- Yearly upkeep: $3
+- Net per year: $10.50 − $3 = $7.50
+
+The initial planting cost is $90, so we need the cumulative net earnings to exceed the $90 cost:
+
+$7.50 × n > $90
+
+n > 12
+
+After 12 years, the total net earnings are exactly $90, meaning he has only broken even. In the 13th year he starts earning money (a positive net gain).
+
+So it takes 13 years before he starts earning money on the lemon tree.
+
+Answer: 13"
+eng,high,13,low,18.0,18.0,1,198,123,end_turn,"Let x be the starting number of vacuum cleaners.
+
+She sold a third at the green house: sold x/3, leaving 2x/3.
+She sold 2 more at the red house: leaving 2x/3 - 2.
+She sold half of what was left at the orange house: leaving half of (2x/3 - 2) = x/3 - 1.
+
+Set this equal to 5:
+x/3 - 1 = 5
+x/3 = 6
+x = 18
+
+Check: start 18, green sells 6 (left 12), red sells 2 (left 10), orange sells 5 (left 5). ✓
+
+Answer: 18"
+eng,high,12,low,13.0,13.0,1,256,131,end_turn,"This is a known problem (from GSM-style datasets). Let's compute.
+
+Each year: revenue = 7 × $1.5 = $10.50. Upkeep = $3. Net per year = $7.50.
+
+Initial cost = $90.
+
+We need the net cumulative earnings to become positive (i.e., he starts earning money, meaning profit exceeds the planting cost).
+
+After n years, total net = 7.5n − 90 > 0 → n > 12. So at n = 12, net = 0 (break-even), and at n = 13 he starts earning money.
+
+Checking: after 12 years, earnings 12 × 7.5 = 90, exactly covering the cost, so he hasn't yet earned money. In year 13 he begins to earn a profit.
+
+Answer: 13
+
+Answer: 13"
+eng,high,13,medium,18.0,18.0,1,213,123,end_turn,"Let the starting number be N.
+
+- Green house: sold N/3, leaving 2N/3.
+- Red house: sold 2 more, leaving 2N/3 − 2.
+- Orange house: sold half of what was left, so she sold (2N/3 − 2)/2 and kept half: (2N/3 − 2)/2 = N/3 − 1.
+
+She has 5 left:
+N/3 − 1 = 5
+N/3 = 6
+N = 18
+
+Check: 18 → sold 6 at green, leaving 12 → sold 2 at red, leaving 10 → sold 5 at orange, leaving 5. ✓
+
+Answer: 18"
+eng,high,12,high,13.0,13.0,1,591,131,end_turn,"**Answer: 13**
+
+Each year, the tree brings in 7 × $1.50 = $10.50 from lemons and costs $3 to water and feed, so the net gain is $10.50 − $3 = $7.50 per year.
+
+To recover the $90 planting cost, the cumulative net must reach $90:
+
+$90 ÷ $7.50 = 12 years.
+
+After 12 years, Carlos has only broken even (net $0), so he has not yet earned any money. He starts earning a profit during the 13th year.
+
+Answer: 13"
+eng,high,14,low,60.0,60.0,1,117,123,end_turn,"20% of 20 students enrolled in contemporary: 4 students.
+Remaining: 16 students.
+25% of 16 enrolled in jazz: 4 students.
+Rest enrolled in hip-hop: 16 − 4 = 12 students.
+
+Percentage of entire class in hip-hop: 12/20 = 60%.
+
+Answer: 60"
+eng,high,13,high,18.0,18.0,1,430,123,end_turn,"Let $x$ be the number of vacuum cleaners Melanie started with.
+
+- **Green house:** She sells $\frac{x}{3}$, leaving $\frac{2x}{3}$.
+- **Red house:** She sells 2 more, leaving $\frac{2x}{3} - 2$.
+- **Orange house:** She sells half of what is left, so she keeps half: $\frac{1}{2}\left(\frac{2x}{3} - 2\right) = \frac{x}{3} - 1$.
+
+She has 5 left, so:
+
+$$\frac{x}{3} - 1 = 5 \implies \frac{x}{3} = 6 \implies x = 18$$
+
+**Check:** Start with 18. Green takes 6, leaving 12. Red takes 2, leaving 10. Orange takes 5, leaving 5. ✓
+
+Answer: 18"
+eng,high,14,medium,60.0,60.0,1,107,123,end_turn,"20% of 20 students enrolled in contemporary: 4 students.
+Remaining: 16 students.
+25% of remaining enrolled in jazz: 4 students.
+Rest in hip-hop: 16 − 4 = 12 students.
+Percentage of entire class: 12/20 = 60%.
+
+Answer: 60"
+eng,high,14,high,60.0,60.0,1,231,123,end_turn,"**Step 1: Contemporary dance.** 20% of 20 students is 4 students. That leaves 20 − 4 = 16 students.
+
+**Step 2: Jazz dance.** 25% of the remaining 16 students is 4 students. That leaves 16 − 4 = 12 students.
+
+**Step 3: Hip-hop dance.** The remaining 12 students take hip-hop. As a share of the whole class, 12/20 = 60%.
+
+Answer: 60"
+eng,high,15,low,125.0,125.0,1,173,171,end_turn,"This is a classic problem: compare the profit from each plan over the month.
+
+Option 1 (jewelry): $5,000 purchase, market rises 2.5%.
+Profit = 5,000 × 0.025 = $125.
+
+Option 2 (electronic gadgets): $8,000 purchase, market rises 1.2%.
+Profit = 8,000 × 0.012 = $96.
+
+The jewelry plan yields the higher profit at $125, so the merchant should choose jewelry, with a profit of $125.
+
+Answer: 125"
+eng,high,15,high,125.0,125.0,1,212,171,end_turn,"**Compare the two options by their expected one-month profit:**
+
+- **Jewelry:** $5,000 × 2.5% = $125
+- **Electronic gadgets:** $8,000 × 1.2% = $96
+
+The jewelry plan yields more profit ($125 vs. $96), so the merchant should choose jewelry. The profit at the end of the month would be $125.
+
+Answer: 125"
+eng,high,16,low,230.0,230.0,1,163,109,end_turn,"Each train travels 80 miles westward on the first day and 150 miles northward on the second day.
+
+Distance covered by each train over the two days: 80 + 150 = 230 miles.
+
+Since both trains travel the same route lengths, each covers 230 miles.
+
+(For reference, the straight-line displacement from San Rafael would be √(80² + 150²) = √(6400 + 22500) = √28900 = 170 miles, but the question asks for distance covered, which is the total path length.)
+
+Answer: 230"
+eng,high,15,medium,125.0,125.0,1,211,171,end_turn,"**Compare the two plans by their projected one-month profit:**
+
+- **Jewelry:** $5,000 × 2.5% = $125
+- **Electronic gadgets:** $8,000 × 1.2% = $96
+
+Although the electronics purchase is larger, the jewelry plan yields more profit ($125 vs. $96), so the merchant should choose jewelry.
+
+Answer: 125"
+eng,high,16,medium,230.0,230.0,1,334,109,end_turn,"Each train travels 80 miles westward on the first day and 150 miles northward on the second day. Distance covered is the total path length, so each train covers 80 + 150 = 230 miles.
+
+This is the path length, not the straight-line displacement from San Rafael, which would be √(80² + 150²) = 170 miles.
+
+Answer: 230"
+eng,high,17,low,57500.0,57500.0,1,98,115,end_turn,"Teaching earnings per week: 35 hours × $20 = $700
+Coaching earnings per week: 15 hours × $30 = $450
+
+Weekly total: $700 + $450 = $1,150
+
+Annual salary: $1,150 × 50 weeks = $57,500
+
+Answer: 57500"
+eng,high,17,medium,57500.0,57500.0,1,99,115,end_turn,"Teaching income per week: 35 hours × $20 = $700.
+Coaching income per week: 15 hours × $30 = $450.
+Total weekly income: $700 + $450 = $1,150.
+
+Annual salary: $1,150 × 50 weeks = $57,500.
+
+Answer: 57500"
+eng,high,17,high,57500.0,57500.0,1,102,115,end_turn,"Teaching income per week: 35 hours × $20 = $700.
+Coaching income per week: 15 hours × $30 = $450.
+Total weekly income: $700 + $450 = $1,150.
+Annual income over 50 weeks: $1,150 × 50 = $57,500.
+
+Answer: 57500"
+eng,high,18,low,7.0,7.0,1,100,84,end_turn,"Claire eats 3 eggs per day. In 4 weeks there are 4 × 7 = 28 days.
+
+Total eggs: 3 × 28 = 84 eggs.
+
+Since one dozen is 12 eggs: 84 ÷ 12 = 7 dozen.
+
+Answer: 7"
+eng,high,18,medium,7.0,7.0,1,100,84,end_turn,"Claire eats 3 eggs per day. In 4 weeks there are 4 × 7 = 28 days.
+
+Total eggs: 3 × 28 = 84 eggs.
+
+Since one dozen is 12 eggs: 84 ÷ 12 = 7 dozen.
+
+Answer: 7"
+eng,high,16,high,230.0,230.0,1,361,109,end_turn,"Each train travels 80 miles westward on the first day and 150 miles northward on the second day. Distance covered is the total path length, so each train covers 80 + 150 = 230 miles. (The straight-line distance from San Rafael would be √(80² + 150²) = 170 miles, but the question asks for distance covered, not displacement.)
+
+Answer: 230"
+eng,high,19,low,6.0,6.0,1,171,130,end_turn,"Marissa's total trail is 12 miles, and she wants an average speed of 4 miles per hour, so her total time must be 12/4 = 3 hours.
+
+She has already covered 4 + 2 = 6 miles in 1 + 1 = 2 hours.
+
+Remaining distance: 12 − 6 = 6 miles.
+Remaining time: 3 − 2 = 1 hour.
+
+Required speed for the remaining distance: 6 miles / 1 hour = 6 miles per hour.
+
+Answer: 6"
+eng,high,18,high,7.0,7.0,1,102,84,end_turn,"Claire eats 3 eggs per day. In 4 weeks there are 4 × 7 = 28 days.
+
+Total eggs: 3 × 28 = 84 eggs.
+
+One dozen is 12 eggs, so the number of dozens is 84 ÷ 12 = 7.
+
+Answer: 7"
+eng,high,19,medium,6.0,6.0,1,170,130,end_turn,"Total distance: 12 miles. Desired average speed: 4 mph, so total time should be 12/4 = 3 hours.
+
+She has used 1 + 1 = 2 hours for the first 6 miles (4 miles in 1 hour, then 2 miles in 1 hour).
+
+Remaining distance: 12 − 6 = 6 miles.
+Remaining time allowed: 3 − 2 = 1 hour.
+
+Required speed: 6 miles / 1 hour = 6 mph.
+
+Answer: 6"
+eng,high,19,high,6.0,6.0,1,319,130,end_turn,"Marissa's total trip is 12 miles, and she wants an average speed of 4 miles per hour, so the whole hike should take 12 ÷ 4 = 3 hours.
+
+She has already covered 4 + 2 = 6 miles in 1 + 1 = 2 hours.
+
+That leaves 12 − 6 = 6 miles to walk in 3 − 2 = 1 hour.
+
+Her required speed for the remaining distance is 6 ÷ 1 = 6 miles per hour.
+
+Answer: 6"
+spa,high,0,low,18.0,18.0,1,117,168,end_turn,"Janet's ducks lay 16 eggs per day.
+She eats 3 for breakfast and uses 4 for baking muffins, so she uses 3 + 4 = 7 eggs.
+Remaining eggs: 16 − 7 = 9 eggs.
+She sells these at $2 each: 9 × $2 = $18.
+
+Answer: 18"
+spa,high,0,medium,18.0,18.0,1,122,168,end_turn,"Janet's ducks lay 16 eggs per day.
+
+She eats 3 for breakfast and uses 4 for baking muffins, so she uses 3 + 4 = 7 eggs.
+
+Eggs remaining: 16 − 7 = 9.
+
+She sells the remaining 9 eggs at $2 each: 9 × $2 = $18.
+
+Answer: 18"
+spa,high,0,high,18.0,18.0,1,248,168,end_turn,"Janet tiene 16 huevos al día.
+
+- Come 3 en el desayuno: quedan 16 − 3 = 13.
+- Usa 4 para hornear: quedan 13 − 4 = 9.
+- Vende los 9 restantes a $2 cada uno: 9 × 2 = $18.
+
+Gana $18 diarios en el mercado de productores.
+
+Answer: 18"
+spa,high,1,low,3.0,3.0,1,73,95,end_turn,"The robe uses 2 rolls of blue fabric. White fabric is half of that amount: 2 ÷ 2 = 1 roll.
+
+Total rolls: 2 + 1 = 3.
+
+Answer: 3"
+spa,high,1,medium,3.0,3.0,1,74,95,end_turn,"The robe uses 2 rolls of blue fabric. White fabric is half of that amount: 2 ÷ 2 = 1 roll.
+
+Total: 2 + 1 = 3 rolls.
+
+Answer: 3"
+spa,high,1,high,3.0,3.0,1,145,95,end_turn,"Una bata necesita 2 rollos de tela azul.
+
+La cantidad de tela blanca es la mitad de 2, es decir, 1 rollo.
+
+Total: 2 + 1 = 3 rollos.
+
+Answer: 3"
+spa,high,3,low,540.0,540.0,1,79,102,end_turn,"James runs 3 sprints per session, 3 times per week, so he runs 3 × 3 = 9 sprints per week. Each sprint is 60 meters, so the total is 9 × 60 = 540 meters.
+
+Answer: 540"
+spa,high,3,medium,540.0,540.0,1,79,102,end_turn,"James runs 3 sprints per session, 3 times per week, so he runs 3 × 3 = 9 sprints per week. Each sprint is 60 meters, so the total is 9 × 60 = 540 meters.
+
+Answer: 540"
+spa,high,2,low,70000.0,70000.0,1,390,128,end_turn,"**Planteamiento:**
+
+- Costo de compra: $80 000
+- Costo de reparaciones: $50 000
+- Costo total: $80 000 + $50 000 = $130 000
+
+**Valor después de la remodelación:**
+
+El valor aumenta un 150 % sobre el precio de compra de $80 000:
+
+$$80\,000 \times 1.5 = 120\,000$$
+
+Así, el nuevo valor de la casa es:
+
+$$80\,000 + 120\,000 = 200\,000$$
+
+**Ganancia:**
+
+$$200\,000 - 130\,000 = 70\,000$$
+
+Josh obtuvo una ganancia de $70 000.
+
+Answer: 70000"
+spa,high,2,medium,70000.0,70000.0,1,428,128,end_turn,"**Solución:**
+
+1. **Costo total:** compra de $80 000 + reparaciones de $50 000 = **$130 000**.
+
+2. **Valor final de la casa:** el valor aumentó un 150 % sobre el precio de compra de $80 000.
+   - Aumento: $80 000 × 1.5 = $120 000
+   - Valor final: $80 000 + $120 000 = **$200 000**
+
+3. **Ganancia:** precio de venta − costo total = $200 000 − $130 000 = **$70 000**
+
+Answer: 70000"
+spa,high,2,high,70000.0,70000.0,1,419,128,end_turn,"**Planteamiento:**
+
+- Precio de compra: $80 000
+- Inversión en reparaciones: $50 000
+- Costo total: $80 000 + $50 000 = $130 000
+
+El valor de la casa aumenta un 150 % respecto al precio de compra:
+
+- Aumento de valor: 150 % de $80 000 = $120 000
+- Valor final de la casa: $80 000 + $120 000 = $200 000
+
+**Ganancia:**
+
+$200 000 − $130 000 = $70 000
+
+Answer: 70000"
+spa,high,4,low,20.0,20.0,1,129,242,end_turn,"Cada pollo recibe 3 tazas de alimento al día, así que con 20 pollos el total diario es:
+
+20 × 3 = 60 tazas
+
+Ya se dieron 15 tazas por la mañana y 25 por la tarde, es decir, 40 tazas. La última comida necesita cubrir el resto:
+
+60 − 40 = 20 tazas
+
+Answer: 20"
+spa,high,3,high,540.0,540.0,1,240,102,end_turn,"James corre 3 carreras de velocidad cada vez, y lo hace 3 veces por semana. Eso son 3 × 3 = 9 carreras por semana.
+
+Cada carrera es de 60 metros, así que el total semanal es 9 × 60 = 540 metros.
+
+Answer: 540"
+spa,high,4,high,20.0,20.0,1,220,242,end_turn,"Cada pollo recibe 3 tazas de alimento al día, así que la bandada de 20 pollos necesita en total:
+
+20 × 3 = 60 tazas al día.
+
+Por la mañana le da 15 tazas y por la tarde 25, es decir, 15 + 25 = 40 tazas.
+
+La última comida necesita entonces:
+
+60 − 40 = 20 tazas.
+
+Answer: 20"
+spa,high,5,low,64.0,64.0,1,76,142,end_turn,"Each pair of glasses costs $5 + 60% of $5 = $5 + $3 = $8.
+
+For 16 glasses there are 8 pairs, so the total cost is 8 × $8 = $64.
+
+Answer: 64"
+spa,high,4,medium,20.0,20.0,1,214,242,end_turn,"Cada pollo recibe 3 tazas de alimento al día, así que la bandada de 20 pollos necesita en total:
+
+20 × 3 = 60 tazas al día.
+
+Ya le dio 15 tazas por la mañana y 25 por la tarde, es decir, 40 tazas.
+
+La última comida necesita: 60 − 40 = 20 tazas.
+
+Answer: 20"
+spa,high,5,medium,64.0,64.0,1,229,142,end_turn,"Kylar compra 16 vasos. Los vasos se cobran en pares: el primero de cada par cuesta $5 y el segundo cuesta el 60 % de $5, es decir, $3.
+
+- Vasos a precio completo: 8 × $5 = $40
+- Vasos con descuento: 8 × $3 = $24
+
+Total: $40 + $24 = $64
+
+Kylar necesita $64.
+
+Answer: 64"
+spa,high,6,medium,260.0,260.0,1,118,134,end_turn,"Seattle tiene 20 ovejas.
+
+Charleston tiene 4 veces más que Seattle: 4 × 20 = 80 ovejas.
+
+Toulouse tiene el doble que Charleston: 2 × 80 = 160 ovejas.
+
+Total: 160 + 80 + 20 = 260 ovejas.
+
+Answer: 260"
+spa,high,6,low,260.0,260.0,1,118,134,end_turn,"Seattle tiene 20 ovejas.
+
+Charleston tiene 4 veces más que Seattle: 4 × 20 = 80 ovejas.
+
+Toulouse tiene el doble que Charleston: 2 × 80 = 160 ovejas.
+
+Total: 160 + 80 + 20 = 260 ovejas.
+
+Answer: 260"
+spa,high,5,high,64.0,64.0,1,210,142,end_turn,"Cada par de vasos cuesta $5 + (60 % de $5) = $5 + $3 = $8.
+
+Kylar quiere 16 vasos, es decir, 16 ÷ 2 = 8 pares.
+
+Total: 8 × $8 = $64.
+
+Answer: 64"
+spa,high,6,high,260.0,260.0,1,307,134,end_turn,"En Seattle hay 20 ovejas.
+
+- **Charleston:** tiene 4 veces las de Seattle, es decir, 4 × 20 = 80 ovejas.
+- **Toulouse:** tiene el doble que Charleston, es decir, 2 × 80 = 160 ovejas.
+
+Total: 20 + 80 + 160 = 260 ovejas.
+
+Answer: 260"
+spa,high,7,medium,160.0,160.0,1,464,177,end_turn,"**Planteamiento**
+
+1. **Primera parte de la descarga:** el 40 % de 200 GB es 80 GB. A 2 GB por minuto, tarda 80 / 2 = 40 minutos.
+
+2. **Reinicio forzado:** Windows tarda 20 minutos.
+
+3. **Descarga completa desde el principio:** los 200 GB a 2 GB por minuto tardan 200 / 2 = 100 minutos.
+
+**Tiempo total**
+
+40 + 20 + 100 = 160 minutos.
+
+Answer: 160"
+spa,high,7,low,160.0,160.0,1,509,177,end_turn,"**Desglose del tiempo:**
+
+1. **Primera parte de la descarga (hasta el 40 %):** 40 % de 200 GB = 80 GB. A 2 GB/min, esto tarda 80 / 2 = **40 minutos**.
+2. **Reinicio forzado de Windows:** **20 minutos**.
+3. **Descarga completa desde el principio:** 200 GB a 2 GB/min tarda 200 / 2 = **100 minutos**.
+
+**Tiempo total:** 40 + 20 + 100 = 160 minutos, es decir, 2 horas y 40 minutos.
+
+Answer: 160"
+spa,high,7,high,160.0,160.0,1,516,177,end_turn,"**Respuesta: 160 minutos (2 horas y 40 minutos)**
+
+1. **Primer intento (hasta el 40 %):** El 40 % de 200 GB son 80 GB. A 2 GB por minuto, esto tarda 80 / 2 = 40 minutos.
+2. **Reinicio forzado:** Windows reinicia el equipo, lo que demora 20 minutos.
+3. **Descarga completa desde el principio:** Carla vuelve a descargar los 200 GB, lo que tarda 200 / 2 = 100 minutos.
+
+Tiempo total: 40 + 20 + 100 = 160 minutos.
+
+Esto supone que el reinicio ocurre una sola vez y que la descarga completa después no se interrumpe.
+
+Answer: 160"
+spa,high,9,low,460.0,460.0,1,108,136,end_turn,"Eliza's regular rate is $10/hour for the first 40 hours: 40 × 10 = $400.
+
+Overtime rate: 1.2 × $10 = $12/hour, for the 5 overtime hours: 5 × 12 = $60.
+
+Total earnings: 400 + 60 = $460.
+
+Answer: 460"
+spa,high,9,medium,460.0,460.0,1,131,136,end_turn,"Eliza's regular rate is $10 per hour for the first 40 hours.
+
+Regular pay: 40 × $10 = $400
+
+Overtime rate: 1.2 × $10 = $12 per hour
+
+Overtime hours: 45 − 40 = 5 hours
+
+Overtime pay: 5 × $12 = $60
+
+Total earnings: $400 + $60 = $460
+
+Answer: 460"
+spa,high,8,low,45.0,45.0,1,697,223,end_turn,"**Solución**
+
+1. **Ida (3 horas a 60 mph):** John recorre 3 × 60 = 180 millas, quedando a 180 millas de casa.
+
+2. **Regreso (4 horas en total):**
+   - Primeras 2 horas en el embotellamiento: se asume que no avanza, así que recorre 0 millas.
+   - Siguiente media hora a 30 mph: 0.5 × 30 = 15 millas.
+   - Tiempo restante: 4 − 2 − 0.5 = 1.5 horas a 80 mph: 1.5 × 80 = 120 millas.
+
+3. **Total recorrido hacia casa:** 0 + 15 + 120 = 135 millas.
+
+4. **Distancia restante a casa:** 180 − 135 = 45 millas.
+
+Como 135 < 180, John todavía no ha llegado a casa.
+
+Answer: 45"
+spa,high,8,medium,45.0,45.0,1,611,223,end_turn,"**Respuesta: 45 millas**
+
+1. **Recorrido inicial:** 3 h × 60 mph = 180 millas de distancia a la casa.
+
+2. **Regreso (4 horas en total):**
+   - Primeras 2 horas en embotellamiento: se supone que no avanza, así que 0 millas.
+   - Siguiente media hora a 30 mph: 0.5 h × 30 mph = 15 millas.
+   - Tiempo restante: 4 − 2 − 0.5 = 1.5 h a 80 mph: 1.5 h × 80 mph = 120 millas.
+
+   Total recorrido hacia la casa: 0 + 15 + 120 = 135 millas.
+
+3. **Distancia final:** 180 − 135 = 45 millas. Como 135 < 180, todavía no ha llegado a casa.
+
+Answer: 45"
+spa,high,10,low,366.0,366.0,1,104,148,end_turn,"First month: 60 downloads.
+
+Second month: ""tres veces más que"" the first month. Interpreting as three times the first month: 3 × 60 = 180.
+
+Third month: reduced by 30%: 180 × 0.70 = 126.
+
+Total: 60 + 180 + 126 = 366.
+
+Answer: 366"
+spa,high,8,high,45.0,45.0,1,736,223,end_turn,"**Paso 1: Distancia inicial a casa.**
+Durante 3 horas a 60 mph: 3 × 60 = **180 millas** de la casa.
+
+**Paso 2: Regreso durante 4 horas.**
+
+- **Primeras 2 horas (embotellamiento):** prácticamente no avanza, así que recorre 0 millas.
+- **Siguiente media hora a 30 mph:** 0.5 × 30 = **15 millas**.
+- **Tiempo restante:** 4 − 2 − 0.5 = 1.5 horas a 80 mph: 1.5 × 80 = **120 millas**.
+
+Total recorrido hacia casa: 0 + 15 + 120 = **135 millas**.
+
+**Paso 3: Distancia final.**
+180 − 135 = **45 millas** de la casa. Como no llega a recorrer las 180 millas, sigue lejos de casa al final de las 4 horas.
+
+Answer: 45"
+spa,high,9,high,460.0,460.0,1,281,136,end_turn,"Eliza gana **$460** esta semana.
+
+**Pago de las primeras 40 horas:**
+40 × $10 = $400
+
+**Pago de las horas extras:**
+Trabajó 45 − 40 = 5 horas extra. La tarifa de horas extras es 1.2 × $10 = $12 por hora, así que 5 × $12 = $60.
+
+**Total:**
+$400 + $60 = $460
+
+Answer: 460"
+spa,high,11,low,694.0,694.0,1,130,149,end_turn,"Toula compró:
+
+- 3 docenas de donas a $68 la docena: 3 × 68 = $204
+- 2 docenas de mini pastelillos a $80 la docena: 2 × 80 = $160
+- 6 docenas de tortitas de queso a $55 la docena: 6 × 55 = $330
+
+Total: 204 + 160 + 330 = $694
+
+Answer: 694"
+spa,high,11,medium,694.0,694.0,1,238,149,end_turn,"**Costo de cada tipo de pastel:**
+
+- Donas: 3 docenas × $68 = $204
+- Mini pastelillos: 2 docenas × $80 = $160
+- Tortitas de queso: 6 docenas × $55 = $330
+
+**Total:** $204 + $160 + $330 = $694
+
+Answer: 694"
+spa,high,10,medium,366.0,366.0,1,287,148,end_turn,"**Primer mes:** 60 descargas.
+
+**Segundo mes:** ""tres veces más que el primer mes"" se interpreta como 3 × 60 = 180 descargas.
+
+**Tercer mes:** una reducción del 30 % sobre 180 significa 180 × 0.70 = 126 descargas.
+
+**Total de los tres meses:** 60 + 180 + 126 = 366.
+
+Answer: 366"
+spa,high,10,high,366.0,366.0,1,332,148,end_turn,"**Primer mes:** 60 descargas.
+
+**Segundo mes:** ""tres veces más que el primer mes"" se interpreta como 3 × 60 = 180 descargas.
+
+**Tercer mes:** se redujo un 30 % respecto al segundo mes, así que quedan el 70 %:
+180 × 0.70 = 126 descargas.
+
+**Total de los tres meses:** 60 + 180 + 126 = 366.
+
+Answer: 366"
+spa,high,11,high,694.0,694.0,1,240,149,end_turn,"Calculamos el costo de cada tipo de pastel y luego los sumamos:
+
+- Donas: 3 docenas × $68 = $204
+- Mini pastelillos: 2 docenas × $80 = $160
+- Tortitas de queso: 6 docenas × $55 = $330
+
+Total: $204 + $160 + $330 = $694
+
+Answer: 694"
+spa,high,13,low,18.0,18.0,1,208,147,end_turn,"Let x be the initial number of vacuum cleaners.
+
+She sold a third in the green house: x/3. Remaining: 2x/3.
+
+She sold 2 more in the red house: remaining 2x/3 − 2.
+
+She sold half of what remained in the orange house: remaining is half of (2x/3 − 2) = x/3 − 1.
+
+This remainder equals 5:
+x/3 − 1 = 5, so x/3 = 6, so x = 18.
+
+Check: 18 → sold 6 (green), 12 left → sold 2 (red), 10 left → sold 5 (orange), 5 left. ✓
+
+Answer: 18"
+spa,high,12,low,13.0,13.0,1,588,144,end_turn,"**Planteamiento**
+
+- Costo inicial (plantar): $90.
+- Cada año, los ingresos por limones son $7 × $1,5 = $10,5.
+- Cada año, el costo de riego y nutrición es $3.
+- Ganancia neta anual: $10,5 − $3 = $7,5.
+
+**Cálculo**
+
+Después de $n$ años, el balance acumulado es:
+
+$$7{,}5\,n - 90$$
+
+- Con $n = 12$: $7{,}5 \times 12 - 90 = 90 - 90 = 0$. Está en equilibrio, pero aún no gana dinero.
+- Con $n = 13$: $7{,}5 \times 13 - 90 = 97{,}5 - 90 = 7{,}5 > 0$.
+
+Por lo tanto, Carlos empieza a ganar dinero después de 13 años.
+
+Answer: 13"
+spa,high,12,high,13.0,13.0,1,729,144,end_turn,"**Planteamiento:**
+
+- Ingreso anual por limones: 7 × $1,5 = $10,5
+- Gasto anual de riego y nutrición: $3
+- Ganancia neta anual: $10,5 − $3 = $7,5
+
+Después de $n$ años, la ganancia acumulada es:
+
+$$7{,}5\,n - 90$$
+
+Para empezar a ganar dinero, esta cantidad debe ser positiva:
+
+$$7{,}5\,n - 90 > 0 \;\Rightarrow\; n > 12$$
+
+Con $n = 12$ años, la ganancia acumulada es exactamente $0$ (solo recupera la inversión). Recién en el año 13 empieza a tener ganancia, con $7{,}5$ dólares de beneficio.
+
+Answer: 13"
+spa,high,12,medium,13.0,13.0,1,744,144,end_turn,"**Planteamiento**
+
+- Costo inicial (plantar): $90
+- Ingreso anual por limones: 7 × $1,5 = $10,5
+- Costo anual de riego y nutrición: $3
+- Ganancia neta por año: $10,5 − $3 = $7,5
+
+Después de *n* años, la ganancia acumulada es:
+
+$$7{,}5\,n - 90$$
+
+**Condición**
+
+Para empezar a ganar dinero necesitamos que la ganancia acumulada sea positiva:
+
+$$7{,}5\,n - 90 > 0 \quad\Rightarrow\quad n > 12$$
+
+Con 12 años exactos, Carlos solo recupera lo invertido (ganancia 0). Al terminar el año 13, la ganancia acumulada es $7,5·13 − 90 = $7,5 > 0.
+
+Por tanto, le llevará 13 años comenzar a ganar dinero.
+
+Answer: 13"
+spa,high,14,low,60.0,60.0,1,113,146,end_turn,"Total students: 20.
+
+Contemporary: 20% of 20 = 4 students.
+
+Remaining: 20 − 4 = 16 students.
+
+Jazz: 25% of 16 = 4 students.
+
+Hip-hop: 16 − 4 = 12 students.
+
+Percentage of total: 12/20 = 60%.
+
+Answer: 60"
+spa,high,13,medium,18.0,18.0,1,510,147,end_turn,"Sea $x$ el número de aspiradoras al comienzo.
+
+- En la casa verde vendió $\frac{x}{3}$, quedándole $\frac{2x}{3}$.
+- En la casa roja vendió 2, quedándole $\frac{2x}{3} - 2$.
+- En la casa naranja vendió la mitad de lo que le quedaba, así que también le queda la otra mitad: $\frac{1}{2}\left(\frac{2x}{3} - 2\right) = \frac{x}{3} - 1$.
+
+Como le quedan 5 aspiradoras:
+
+$$\frac{x}{3} - 1 = 5 \implies \frac{x}{3} = 6 \implies x = 18$$
+
+**Comprobación:** Con 18 aspiradoras, vende 6 en la verde (quedan 12), 2 en la roja (quedan 10), y 5 en la naranja (quedan 5). ✓
+
+Answer: 18"
+spa,high,13,high,18.0,18.0,1,502,147,end_turn,"Sea $x$ el número inicial de aspiradoras.
+
+- **Casa verde:** vende $\frac{x}{3}$, le quedan $\frac{2x}{3}$.
+- **Casa roja:** vende 2, le quedan $\frac{2x}{3} - 2$.
+- **Casa naranja:** vende la mitad de lo que le quedaba, y le queda también la otra mitad: $\frac{1}{2}\left(\frac{2x}{3} - 2\right) = \frac{x}{3} - 1$.
+
+Como le quedan 5 aspiradoras:
+
+$$\frac{x}{3} - 1 = 5 \implies \frac{x}{3} = 6 \implies x = 18$$
+
+**Comprobación:** 18 → vende 6 (quedan 12) → vende 2 (quedan 10) → vende 5 (quedan 5). ✓
+
+Answer: 18"
+spa,high,14,medium,60.0,60.0,1,247,146,end_turn,"Hay 20 estudiantes en total.
+
+- **Danza contemporánea:** el 20 % de 20 es 4 estudiantes.
+- **Resto:** 20 − 4 = 16 estudiantes.
+- **Danza jazz:** el 25 % de 16 es 4 estudiantes.
+- **Danza hip-hop:** 16 − 4 = 12 estudiantes.
+
+El porcentaje del total que se inscribió en hip-hop es 12/20 = 60 %.
+
+Answer: 60"
+spa,high,15,low,125.0,125.0,1,205,220,end_turn,"El comerciante debe elegir las joyas, porque generan la mayor ganancia.
+
+- **Joyas:** $5000 × 2,5 % = $125
+- **Dispositivos electrónicos:** $8000 × 1,2 % = $96
+
+Como $125 > $96, la opción de joyas da la mayor ganancia al final del mes.
+
+Answer: 125"
+spa,high,15,medium,125.0,125.0,1,302,220,end_turn,"**Planteamiento**
+
+Para cada opción, la ganancia al final del mes es el valor de la compra multiplicado por el porcentaje de subida.
+
+- **Joyas:** $5000 × 2,5 % = $5000 × 0,025 = **$125**
+- **Dispositivos electrónicos:** $8000 × 1,2 % = $8000 × 0,012 = **$96**
+
+**Decisión**
+
+Como $125 > $96, el comerciante debe elegir el plan de joyas, que maximiza la ganancia.
+
+La ganancia sería de $125.
+
+Answer: 125"
+spa,high,14,high,60.0,60.0,1,366,146,end_turn,"**Paso 1: Danza contemporánea.** El 20 % de 20 estudiantes es 0.20 × 20 = 4 estudiantes.
+
+**Paso 2: Resto después de contemporánea.** 20 − 4 = 16 estudiantes.
+
+**Paso 3: Danza jazz.** El 25 % de 16 es 0.25 × 16 = 4 estudiantes.
+
+**Paso 4: Danza hip-hop.** 16 − 4 = 12 estudiantes.
+
+**Paso 5: Porcentaje del total.** 12 / 20 = 0.60, es decir, 60 %.
+
+Answer: 60"
+spa,high,15,high,125.0,125.0,1,262,220,end_turn,"**Ganancia con cada plan**
+
+- **Joyas:** $5000 × 2,5 % = $5000 × 0,025 = **$125**
+- **Dispositivos electrónicos:** $8000 × 1,2 % = $8000 × 0,012 = **$96**
+
+Para maximizar la ganancia, el comerciante debe elegir las joyas, que le dan una ganancia de $125 al final del mes.
+
+Answer: 125"
+spa,high,16,low,230.0,230.0,1,123,139,end_turn,"Each train travels 80 miles west and then 150 miles north, so the total distance each train covers over the two days is the sum of the two legs.
+
+80 + 150 = 230 miles
+
+(The trains travel on different paths, but each individually covers 230 miles in total. Note that the straight-line distance between them would be different, but the question asks for the distance each train traveled.)
+
+Answer: 230"
+spa,high,16,medium,230.0,230.0,1,323,139,end_turn,"Cada tren recorrió 80 millas hacia el oeste el primer día y 150 millas hacia el norte el segundo día.
+
+Distancia de cada tren en los dos días: 80 + 150 = 230 millas.
+
+(Entre los dos trenes, el total sería 460 millas.)
+
+Answer: 230"
+spa,high,16,high,230.0,230.0,1,357,139,end_turn,"Cada tren recorrió 80 millas el primer día (hacia el oeste) y 150 millas el segundo día (hacia el norte).
+
+Distancia total de cada tren: 80 + 150 = 230 millas.
+
+Como ambos trenes hicieron el mismo recorrido, cada uno recorrió 230 millas en los dos días.
+
+Answer: 230"
+spa,high,17,medium,57500.0,57500.0,1,383,132,end_turn,"**Salario semanal:**
+- Como maestra: 35 h × $20/h = $700
+- Como entrenadora: 15 h × $30/h = $450
+- Total por semana: $700 + $450 = $1,150
+
+**Salario anual:** $1,150 × 50 semanas = $57,500
+
+Supongo que el pago de $30 es por hora, como el de enseñanza.
+
+Answer: 57500"
+spa,high,18,low,7.0,7.0,1,114,101,end_turn,"Claire usa 3 huevos cada mañana, así que en una semana (7 días) usa 3 × 7 = 21 huevos.
+
+En 4 semanas usa 21 × 4 = 84 huevos.
+
+Como una docena son 12 huevos, el número de docenas es 84 ÷ 12 = 7.
+
+Answer: 7"
+spa,high,17,low,57500.0,57500.0,1,502,132,end_turn,"**Salario como maestra:** 20 $/hora × 35 horas/semana = 700 $/semana
+
+**Salario como entrenadora:** 30 $/hora × 15 horas/semana = 450 $/semana
+
+**Total semanal:** 700 + 450 = 1150 $/semana
+
+**Total anual:** 1150 $/semana × 50 semanas = 57 500 $
+
+Interpreto que los $30 son por hora, como el pago de $20 por enseñar, ya que el enunciado no aclara la unidad de ese pago.
+
+Answer: 57500"
+spa,high,17,high,57500.0,57500.0,1,407,132,end_turn,"**Salario semanal como maestra:** 35 horas × $20/hora = $700
+
+**Salario semanal como entrenadora:** 15 horas × $30/hora = $450
+
+**Salario semanal total:** $700 + $450 = $1,150
+
+**Salario anual:** $1,150 × 50 semanas = $57,500
+
+Answer: 57500"
+spa,high,18,medium,7.0,7.0,1,189,101,end_turn,"Claire come 3 huevos cada mañana. En 4 semanas hay 4 × 7 = 28 días, así que consume 28 × 3 = 84 huevos.
+
+Como una docena son 12 huevos, 84 ÷ 12 = 7 docenas.
+
+Answer: 7"
+spa,high,18,high,7.0,7.0,1,172,101,end_turn,"Claire come 3 huevos cada mañana. En 4 semanas hay 4 × 7 = 28 días, así que consume 3 × 28 = 84 huevos.
+
+Como una docena son 12 huevos, 84 ÷ 12 = 7 docenas.
+
+Answer: 7"
+spa,high,19,low,6.0,6.0,1,184,160,end_turn,"Marissa walks a 12-mile trail. She walked the first 4 miles in 1 hour, then the next 2 miles in 1 hour. So far: 6 miles in 2 hours.
+
+For an average speed of 4 mph over the whole 12 miles, the total time must be 12/4 = 3 hours.
+
+Time remaining: 3 − 2 = 1 hour.
+
+Distance remaining: 12 − 6 = 6 miles.
+
+Required speed for the remaining distance: 6 miles / 1 hour = 6 mph.
+
+Answer: 6"
+yor,low,0,low,18.0,18.0,1,129,309,end_turn,"This is the classic GSM8K problem: Janet's ducks lay 16 eggs per day. She eats 3 for breakfast and uses 4 to bake muffins daily. She sells the remainder at $2 per fresh duck egg.
+
+Eggs remaining: 16 − 3 − 4 = 9.
+
+Daily earnings: 9 × $2 = $18.
+
+Answer: 18"
+spa,high,19,high,6.0,6.0,1,387,160,end_turn,"Marissa quiere que su velocidad promedio sea de 4 millas por hora en un sendero de 12 millas, así que el tiempo total debe ser:
+
+$$\frac{12}{4} = 3 \text{ horas}$$
+
+Ya ha empleado 2 horas: 1 hora en las primeras 4 millas y otra hora en las siguientes 2 millas. Cubrió así 6 millas en 2 horas.
+
+Le quedan 6 millas y 1 hora de tiempo disponible, por lo que debe caminar a:
+
+$$\frac{6}{1} = 6 \text{ millas por hora}$$
+
+Answer: 6"
+yor,low,0,medium,18.0,18.0,1,253,309,end_turn,"Janet's ducks lay 16 eggs a day.
+
+- She eats 3 for breakfast: 16 − 3 = 13 left.
+- She uses 4 to bake muffins: 13 − 4 = 9 left.
+- She sells the remaining 9 eggs at $2 each: 9 × $2 = $18.
+
+She makes **$18 per day** at the farmers' market.
+
+Answer: 18"
+spa,high,19,medium,6.0,6.0,1,472,160,end_turn,"**Planteamiento**
+
+- Distancia total: 12 millas.
+- Velocidad promedio deseada: 4 mph, así que el tiempo total debe ser $\dfrac{12}{4} = 3$ horas.
+- Tiempo ya usado: 1 hora para las primeras 4 millas y 1 hora para las siguientes 2 millas, es decir, 2 horas en total para recorrer 6 millas.
+
+**Resto del recorrido**
+
+- Tiempo restante: $3 - 2 = 1$ hora.
+- Distancia restante: $12 - 6 = 6$ millas.
+- Velocidad necesaria: $\dfrac{6}{1} = 6$ mph.
+
+**Verificación:** el tiempo total es $1 + 1 + 1 = 3$ horas, y $\dfrac{12}{3} = 4$ mph.
+
+Answer: 6"
+yor,low,0,high,18.0,18.0,1,481,309,end_turn,"Janet ní ẹyin 16 lójoojúmọ́.
+
+- Ẹyin tó ń jẹ fún oúnjẹ àárọ̀: 3
+- Ẹyin tó ń lò fún àkàrà òyìnbó: 4
+- Ẹyin tó kù láti tà: 16 − 3 − 4 = 9
+
+Ó ń ta ẹyin kọ̀ọ̀kan ní $2, nítorí náà owó tó ń wọlé lójoojúmọ́ ni 9 × $2 = $18.
+
+Answer: 18"
+yor,low,1,medium,3.0,3.0,1,748,137,end_turn,"**Ìtumọ̀ ìbéèrè:** Agbádá kan nílò bóótù òwú aró (aláwọ̀ búlúù/àlùkò) 2, àti àbọ̀ (ìdajì) iye yẹn ní òwú funfun.
+
+**Ìṣirò:**
+- Òwú aró: 2 bóótù
+- Òwú funfun: ìdajì 2 = 1 bóótù
+
+**Àpapọ̀:** 2 + 1 = 3 bóótù
+
+Answer: 3"
+yor,low,1,low,3.0,3.0,1,862,137,end_turn,"**Ìdáhùn:** Agbádá náà ń gba bóótù aró méjì, àti ààbọ̀ bóótù funfun tó bá iye yẹn mu, tó jẹ́ bóótù kan.
+
+Lápapọ̀: 2 + 1 = 3
+
+Ìtumọ̀ ọ̀rọ̀ náà kò ṣe kedere pátápátá, nítorí náà mo túmọ̀ ""àbọ̀"" gẹ́gẹ́ bí ààbọ̀ (ìdajì) iye bóótù aró, èyí tó fún bóótù funfun kan.
+
+Answer: 3"
+yor,low,2,low,70000.0,70000.0,1,520,155,end_turn,"**Ìdáhùn:** Josh rà ilé ní $80,000 àti pé ó ná $50,000 síi fún àtúnṣe, nítorí náà owó tó ná lápapọ̀ jẹ́ $130,000.
+
+Iye ilé pọ̀ sí i nípasẹ̀ 150% ti iye àtilẹ̀wá $80,000:
+
+- Ìdàgbàsókè iye ilé: 150% × $80,000 = $120,000
+- Iye tuntun ilé: $80,000 + $120,000 = $200,000
+
+Èrè ni iyatọ láàárín iye tuntun àti owó tó ná lápapọ̀:
+
+$200,000 − $130,000 = $70,000
+
+Answer: 70000"
+yor,low,1,high,3.0,3.0,1,1195,137,end_turn,"**Ìdáhùn: 3**
+
+Ní ìbámu pẹ̀lú ọ̀rọ̀ náà:
+- Agbádá kan ń gba **bóótù 2** ti òwú olómi àró.
+- Iye òwú funfun jẹ́ **àbọ̀** (ìdajì) ti iye yẹn, tó jẹ́ 2 ÷ 2 = **1 bóótù**.
+
+Iye àpapọ̀ bóótù tí ó ń gbà ni 2 + 1 = 3.
+
+Ìtúmọ̀ yìí dá lórí ìtumọ̀ tí mo gbà fún gbólóhùn ""àbọ̀ òwú funfun tí ó tó iye yẹn"", nítorí náà ó lè yàtọ̀ díẹ̀ bí ọ̀rọ̀ náà bá ní ìtumọ̀ mìíràn.
+
+Answer: 3"
+yor,low,2,medium,70000.0,70000.0,1,480,155,end_turn,"**Ìyanjú:**
+
+1. **Iye owó tí ó ra ilé:** $80,000
+2. **Owó àtúnṣe:** $50,000
+3. **Àpapọ̀ owó tí ó ná:** $80,000 + $50,000 = $130,000
+4. **Àlékún iye ilé:** 150% ti $80,000 = 1.5 × $80,000 = $120,000
+5. **Iye tuntun ilé:** $80,000 + $120,000 = $200,000
+6. **Èrè:** $200,000 − $130,000 = $70,000
+
+Josh jẹ èrè $70,000.
+
+Answer: 70000"
+eng,high,0,off,18.0,18.0,1,109,132,end_turn,"Janet's ducks lay 16 eggs per day.
+She eats 3 for breakfast and uses 4 for muffins, so she uses 3 + 4 = 7 eggs.
+Remaining eggs to sell: 16 − 7 = 9.
+Earnings: 9 × $2 = $18.
+
+Answer: 18"
+eng,high,1,off,3.0,3.0,1,72,75,end_turn,"The robe takes 2 bolts of blue fiber. White fiber is half that amount: 2 ÷ 2 = 1 bolt.
+
+Total bolts: 2 + 1 = 3
+
+Answer: 3"
+eng,high,1,max,3.0,3.0,1,174,77,end_turn,"A robe needs 2 bolts of blue fiber. White fiber is half that amount, so 2 ÷ 2 = 1 bolt. The total is 2 + 1 = 3 bolts.
+
+Answer: 3"
+eng,high,0,max,18.0,18.0,1,231,134,end_turn,"Janet has 16 eggs per day. She uses 3 for breakfast and 4 for muffins, leaving 16 − 3 − 4 = 9 eggs. At $2 per egg, she makes 9 × $2 = $18 per day at the farmers' market.
+
+Answer: 18"
+eng,high,2,off,70000.0,70000.0,1,113,100,end_turn,"Total cost: $80,000 + $50,000 = $130,000.
+
+The repairs increased the value by 150% of the original purchase price: 1.5 × $80,000 = $120,000.
+
+New value: $80,000 + $120,000 = $200,000.
+
+Profit: $200,000 − $130,000 = $70,000.
+
+Answer: 70000"
+eng,high,3,off,540.0,540.0,1,78,81,end_turn,"James runs 3 sprints per session, 3 times a week, so he does 3 × 3 = 9 sprints per week. Each sprint is 60 meters, so the total is 9 × 60 = 540 meters.
+
+Answer: 540"
+eng,high,4,off,20.0,20.0,1,109,202,end_turn,"Each chicken needs 3 cups per day, so the flock of 20 chickens needs 3 × 20 = 60 cups per day.
+
+Feed already given: 15 (morning) + 25 (afternoon) = 40 cups.
+
+Remaining for the final meal: 60 − 40 = 20 cups.
+
+Answer: 20"
+eng,high,3,max,540.0,540.0,1,144,83,end_turn,"James runs 3 sprints per session, 3 sessions per week, and 60 meters per sprint.
+
+Sprints per week: 3 × 3 = 9
+Meters per week: 9 × 60 = 540
+
+Answer: 540"
+eng,high,2,max,70000.0,70000.0,1,526,102,end_turn,"The house's original purchase price is $80,000. A 150% increase on that value adds 1.5 × $80,000 = $120,000, so the house is now worth $80,000 + $120,000 = $200,000.
+
+Josh's total cost is the purchase price plus repairs: $80,000 + $50,000 = $130,000.
+
+Profit is the sale value minus the total cost: $200,000 − $130,000 = $70,000.
+
+Answer: 70000"
+eng,high,4,max,20.0,20.0,1,251,204,end_turn,"Each chicken gets 3 cups of feed per day, so the flock of 20 chickens needs 3 × 20 = 60 cups per day.
+
+The morning and afternoon meals provide 15 + 25 = 40 cups.
+
+The final meal must supply the remaining 60 − 40 = 20 cups.
+
+Answer: 20"
+eng,high,5,off,64.0,64.0,1,123,108,end_turn,"Kylar buys 16 glasses. Every second glass costs 60% of $5, which is $3.
+
+Glasses at full price: 8 glasses (odd-numbered ones) × $5 = $40.
+Glasses at discounted price: 8 glasses (even-numbered ones) × $3 = $24.
+
+Total: $40 + $24 = $64.
+
+Answer: 64"
+eng,high,6,off,260.0,260.0,1,104,113,end_turn,"Seattle has 20 sheep.
+Charleston has 4 times as many as Seattle: 4 × 20 = 80 sheep.
+Toulouse has twice as many as Charleston: 2 × 80 = 160 sheep.
+
+Total: 20 + 80 + 160 = 260
+
+Answer: 260"
+eng,high,5,max,64.0,64.0,1,300,110,end_turn,"Kylar buys 16 glasses, so every second glass is discounted. That makes 8 glasses at full price and 8 at the discounted price.
+
+- Full price: 8 × $5 = $40
+- Discounted price: 60% of $5 = $3, so 8 × $3 = $24
+
+Total: $40 + $24 = $64
+
+Answer: 64"
+eng,high,6,max,260.0,260.0,1,204,115,end_turn,"Seattle has 20 sheep.
+Charleston has 4 × 20 = 80 sheep.
+Toulouse has 2 × 80 = 160 sheep.
+
+Together: 160 + 80 + 20 = 260 sheep.
+
+Answer: 260"
+eng,high,7,off,160.0,160.0,1,207,128,end_turn,"Interpreting the problem: Carla downloads at 2 GB/minute. The download is interrupted 40% of the way through (40% of 200 GB = 80 GB), then a 20-minute restart occurs, and she must restart the download from the beginning (full 200 GB).
+
+Time for first attempt before interruption: 80 GB ÷ 2 GB/min = 40 minutes.
+
+Restart penalty: 20 minutes.
+
+Full download from the beginning: 200 GB ÷ 2 GB/min = 100 minutes.
+
+Total time: 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+eng,high,8,off,45.0,45.0,1,197,173,end_turn,"John first drives 3 hours at 60 mph, covering 180 miles from home.
+
+On the return trip over 4 hours:
+- First 2 hours: standstill traffic, 0 miles.
+- Next 0.5 hours at 30 mph: 15 miles closer to home.
+- Remaining time: 4 - 2 - 0.5 = 1.5 hours at 80 mph: 120 miles closer to home.
+
+Total distance covered toward home: 0 + 15 + 120 = 135 miles.
+
+Distance from home at the end: 180 - 135 = 45 miles.
+
+Answer: 45"
+eng,high,9,off,460.0,460.0,1,84,116,end_turn,"Regular pay: 40 hours × $10 = $400
+
+Overtime: 5 hours at 1.2 × $10 = $12 per hour, so 5 × $12 = $60
+
+Total earnings: $400 + $60 = $460
+
+Answer: 460"
+eng,high,7,max,160.0,160.0,1,546,130,end_turn,"Carla first downloads 40% of the file before the forced restart:
+
+- 40% of 200 GB = 80 GB
+- Time for 80 GB at 2 GB/min = 80 / 2 = 40 minutes
+
+The restart takes 20 minutes.
+
+After the restart she begins the full download again:
+
+- Time for 200 GB at 2 GB/min = 200 / 2 = 100 minutes
+
+Total time = 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+eng,high,10,off,366.0,366.0,1,95,106,end_turn,"Month 1: 60 downloads.
+Month 2: 3 × 60 = 180 downloads.
+Month 3: reduced by 30% from month 2: 180 × 0.70 = 126 downloads.
+
+Total: 60 + 180 + 126 = 366
+
+Answer: 366"
+eng,high,9,max,460.0,460.0,1,352,118,end_turn,"Eliza earns $10 per hour for the first 40 hours, so those hours pay 40 × $10 = $400.
+
+Her overtime rate is 1.2 × $10 = $12 per hour. She worked 45 − 40 = 5 overtime hours, which pay 5 × $12 = $60.
+
+Her total earnings are $400 + $60 = $460.
+
+Answer: 460"
+eng,high,11,off,694.0,694.0,1,92,135,end_turn,"Donuts: 3 dozen × $68 = $204
+Mini cupcakes: 2 dozen × $80 = $160
+Mini cheesecakes: 6 dozen × $55 = $330
+
+Total: $204 + $160 + $330 = $694
+
+Answer: 694"
+eng,high,10,max,366.0,366.0,1,205,108,end_turn,"**Month 1:** 60 downloads.
+
+**Month 2:** Three times the first month, so 3 × 60 = 180 downloads.
+
+**Month 3:** A 30% reduction from month 2, so 180 × 0.70 = 126 downloads.
+
+**Total over three months:** 60 + 180 + 126 = 366.
+
+Answer: 366"
+eng,high,8,max,45.0,45.0,1,809,175,end_turn,"John is 180 miles from home after the first leg, since 3 hours × 60 mph = 180 miles.
+
+On the return trip, the 4 hours break down as follows:
+- **First 2 hours (standstill):** no progress, still 180 miles away.
+- **Next 0.5 hours at 30 mph:** 0.5 × 30 = 15 miles closer, leaving 165 miles.
+- **Remaining 1.5 hours at 80 mph:** 1.5 × 80 = 120 miles closer, leaving 45 miles.
+
+He covers 15 + 120 = 135 miles toward home, which is less than 180, so he has not arrived. He is 180 − 135 = 45 miles from home at the end of the 4 hours.
+
+Answer: 45"
+eng,high,11,max,694.0,694.0,1,252,137,end_turn,"**Cost of each pastry type:**
+
+- Donuts: 3 dozen × $68 per dozen = $204
+- Mini cupcakes: 2 dozen × $80 per dozen = $160
+- Mini cheesecakes: 6 dozen × $55 per dozen = $330
+
+**Total:** $204 + $160 + $330 = $694
+
+Answer: 694"
+eng,high,12,off,13.0,13.0,1,197,129,end_turn,"Each year, the tree yields 7 lemons sold at $1.5 each, so revenue is 7 × 1.5 = $10.50 per year. The upkeep is $3 per year, so the net profit per year is 10.50 − 3 = $7.50.
+
+To recover the $90 planting cost, the cumulative net profit must exceed $90. After n years, the net earnings are 7.50n. Setting 7.50n > 90 gives n > 12. At exactly 12 years, the earnings equal the cost (break-even), so he starts earning money (net positive) in the 13th year.
+
+Answer: 13"
+eng,high,13,off,18.0,18.0,1,220,121,end_turn,"Let the starting number be N.
+
+After the green house: she sold N/3, leaving 2N/3.
+After the red house: she sold 2 more, leaving 2N/3 − 2.
+At the orange house: she sold half of what was left, leaving half of (2N/3 − 2).
+
+So the remaining amount is (2N/3 − 2)/2 = N/3 − 1.
+
+Set this equal to 5:
+N/3 − 1 = 5
+N/3 = 6
+N = 18
+
+Check: 18 → sells 6 at green, leaving 12 → sells 2 at red, leaving 10 → sells 5 at orange, leaving 5. ✓
+
+Answer: 18"
+eng,high,14,off,60.0,60.0,1,114,121,end_turn,"Contemporary: 20% of 20 students = 4 students.
+Remaining: 20 - 4 = 16 students.
+Jazz: 25% of 16 = 4 students.
+Hip-hop: 16 - 4 = 12 students.
+
+Percentage of entire class in hip-hop: 12/20 = 60%.
+
+Answer: 60"
+eng,high,14,max,60.0,60.0,1,338,123,end_turn,"**Step 1: Contemporary dance.** 20% of 20 students is 0.20 × 20 = 4 students. This leaves 20 − 4 = 16 students.
+
+**Step 2: Jazz dance.** 25% of the remaining 16 students is 0.25 × 16 = 4 students. This leaves 16 − 4 = 12 students.
+
+**Step 3: Hip-hop dance.** The remaining 12 students are in hip-hop. As a percentage of the whole class, that is 12/20 × 100 = 60%.
+
+Answer: 60"
+eng,high,13,max,18.0,18.0,1,527,123,end_turn,"Let $x$ be the number of vacuum cleaners Melanie started with.
+
+- **Green house:** She sold $\frac{x}{3}$, leaving $\frac{2x}{3}$.
+- **Red house:** She sold 2 more, leaving $\frac{2x}{3} - 2$.
+- **Orange house:** She sold half of what was left, so half remained: $\frac{1}{2}\left(\frac{2x}{3} - 2\right) = \frac{x}{3} - 1$.
+
+Since 5 remain:
+$$\frac{x}{3} - 1 = 5 \implies \frac{x}{3} = 6 \implies x = 18.$$
+
+**Check:** Starting with 18, she sells 6 (leaving 12), then 2 (leaving 10), then half of 10, which is 5 (leaving 5). This matches.
+
+Answer: 18"
+eng,high,15,off,125.0,125.0,1,107,169,end_turn,"Compare the expected profit from each plan:
+
+- Jewelry: $5,000 × 2.5% = $125
+- Electronic gadgets: $8,000 × 1.2% = $96
+
+The jewelry plan yields the higher profit, so the merchant should choose jewelry, earning a profit of $125.
+
+Answer: 125"
+eng,high,16,off,230.0,230.0,1,88,107,end_turn,"Each train travels 80 miles westward and then 150 miles northward, so the distance covered by each train over the two days is:
+
+80 + 150 = 230 miles
+
+Since the question asks for the distance covered by each train, the answer is 230 miles per train.
+
+Answer: 230"
+eng,high,17,off,57500.0,57500.0,1,94,113,end_turn,"Teaching pay: 20 × 35 = $700 per week
+Coaching pay: 30 × 15 = $450 per week
+Weekly total: 700 + 450 = $1,150 per week
+
+Annual salary: 1,150 × 50 = $57,500
+
+Answer: 57500"
+eng,high,12,max,13.0,13.0,1,1078,131,end_turn,"**Answer: 13 years**
+
+Each year, the lemons bring in 7 × $1.50 = $10.50, and the upkeep costs $3, so the tree nets $10.50 − $3 = $7.50 per year.
+
+The planting cost of $90 must be recovered first. Dividing gives $90 ÷ $7.50 = 12 years to break even.
+
+At the end of year 12, his total is exactly $0. In year 13 the cumulative total becomes $7.50 above zero, so that is when he starts earning money.
+
+Answer: 13"
+eng,high,18,off,7.0,7.0,1,87,82,end_turn,"Claire eats 3 eggs per day. Over 4 weeks (28 days), she eats 3 × 28 = 84 eggs.
+
+Since a dozen is 12 eggs, 84 ÷ 12 = 7 dozen.
+
+Answer: 7"
+eng,high,15,max,125.0,125.0,1,729,171,end_turn,"**Compare the expected gains from each option:**
+
+- **Jewelry:** $5,000 × 2.5% = $125
+- **Electronic gadgets:** $8,000 × 1.2% = $96
+
+The jewelry plan yields the larger gain, so the merchant should choose it. Its profit at the end of the month is $125.
+
+Answer: 125"
+eng,high,17,max,57500.0,57500.0,1,215,115,end_turn,"Jill earns $700 per week as a teacher (35 hours × $20) and $450 per week as a coach (15 hours × $30). Together that is $1,150 per week. Over 50 working weeks, her annual salary is $1,150 × 50 = $57,500.
+
+Answer: 57500"
+eng,high,18,max,7.0,7.0,1,167,84,end_turn,"Claire eats 3 eggs each day. Four weeks is 4 × 7 = 28 days, so she eats 3 × 28 = 84 eggs. Since a dozen is 12 eggs, 84 ÷ 12 = 7 dozen.
+
+Answer: 7"
+eng,high,19,off,6.0,6.0,1,186,128,end_turn,"Total distance: 12 miles. Desired average speed: 4 mph, so total time should be 12/4 = 3 hours.
+
+Time already used: 1 hour (first 4 miles) + 1 hour (next 2 miles) = 2 hours.
+
+Distance covered so far: 4 + 2 = 6 miles.
+
+Remaining distance: 12 − 6 = 6 miles.
+
+Remaining time: 3 − 2 = 1 hour.
+
+Required speed for remaining distance: 6 miles / 1 hour = 6 mph.
+
+Answer: 6"
+eng,high,16,max,230.0,230.0,1,986,109,end_turn,"Each train follows the same route: 80 miles west on the first day, then 150 miles north on the second day. The distance covered is the total path length, so each train covers 80 + 150 = 230 miles.
+
+The straight-line distance from San Rafael would be √(80² + 150²) = 170 miles, but that is displacement, not distance covered.
+
+Answer: 230"
+eng,high,19,max,6.0,6.0,1,320,130,end_turn,"Marissa's target is an average speed of 4 mph over the whole 12-mile trail, so her total time must be 12 ÷ 4 = 3 hours.
+
+She has already used 1 + 1 = 2 hours to cover 4 + 2 = 6 miles. That leaves 1 hour of time for the remaining 12 − 6 = 6 miles.
+
+Her required speed is 6 miles ÷ 1 hour = 6 mph.
+
+Answer: 6"
+spa,high,0,off,18.0,18.0,1,113,166,end_turn,"Janet's ducks lay 16 eggs per day.
+She eats 3 for breakfast and uses 4 for baking muffins, so she uses 3 + 4 = 7 eggs.
+Remaining eggs: 16 − 7 = 9.
+She sells them at $2 each: 9 × 2 = $18.
+
+Answer: 18"
+spa,high,1,off,3.0,3.0,1,85,93,end_turn,"La bata usa 2 rollos de tela azul.
+
+La cantidad de tela blanca es la mitad de la azul: 2 ÷ 2 = 1 rollo.
+
+Total de rollos: 2 + 1 = 3.
+
+Answer: 3"
+spa,high,2,off,70000.0,70000.0,1,181,126,end_turn,"The house cost $80,000 plus $50,000 in repairs, so total cost is $130,000.
+
+The repairs increase the value by 150%, so the new value is 2.5 times the original purchase price: $80,000 × 2.5 = $200,000... but let's check the intended reading: the 150% increase applies to the house value, so the new value is $80,000 + 150% of $80,000 = $80,000 + $120,000 = $200,000.
+
+Profit = selling price − total cost = $200,000 − $130,000 = $70,000.
+
+Answer: 70000"
+spa,high,0,max,18.0,18.0,1,436,168,end_turn,"Janet pone 16 huevos al día.
+
+- Come 3 en el desayuno: quedan 16 − 3 = 13.
+- Usa 4 para magdalenas: quedan 13 − 4 = 9.
+- Vende los 9 restantes a $2 cada uno: 9 × 2 = 18.
+
+Gana $18 al día en el mercado de productores.
+
+Answer: 18"
+spa,high,1,max,3.0,3.0,1,329,95,end_turn,"**Solución:**
+
+- Tela azul: 2 rollos.
+- Tela blanca: la mitad de 2, es decir, 1 rollo.
+- Total: 2 + 1 = 3 rollos.
+
+Answer: 3"
+spa,high,3,off,540.0,540.0,1,79,100,end_turn,"James runs 3 sprints per session, 3 times a week, so he runs 3 × 3 = 9 sprints per week. Each sprint is 60 meters, so the total is 9 × 60 = 540 meters.
+
+Answer: 540"
+spa,high,4,off,20.0,20.0,1,107,240,end_turn,"Each chicken gets 3 cups per day, so the flock of 20 chickens needs 20 × 3 = 60 cups per day.
+
+Morning: 15 cups. Afternoon: 25 cups. Total so far: 40 cups.
+
+Final meal: 60 − 40 = 20 cups.
+
+Answer: 20"
+spa,high,5,off,64.0,64.0,1,84,140,end_turn,"Each pair of glasses costs $5 + 0.6 × $5 = $5 + $3 = $8.
+
+Kylar wants 16 glasses, which is 8 pairs, so the total cost is 8 × $8 = $64.
+
+Answer: 64"
+spa,high,3,max,540.0,540.0,1,468,102,end_turn,"James corre 3 carreras de velocidad cada vez, y lo hace 3 veces por semana, así que hace 3 × 3 = 9 carreras por semana.
+
+Cada carrera es de 60 metros, entonces en total corre 9 × 60 = 540 metros por semana.
+
+Answer: 540"
+spa,high,4,max,20.0,20.0,1,390,242,end_turn,"Cada pollo recibe 3 tazas al día, así que la bandada de 20 pollos necesita en total:
+
+20 × 3 = 60 tazas al día
+
+Ya le dio 15 tazas por la mañana y 25 por la tarde:
+
+15 + 25 = 40 tazas
+
+Para la última comida faltan:
+
+60 − 40 = 20 tazas
+
+Answer: 20"
+spa,high,6,off,260.0,260.0,1,99,132,end_turn,"Seattle has 20 sheep.
+Charleston has 4 times as many: 4 × 20 = 80 sheep.
+Toulouse has twice as many as Charleston: 2 × 80 = 160 sheep.
+
+Total: 160 + 80 + 20 = 260
+
+Answer: 260"
+spa,high,2,max,70000.0,70000.0,1,845,128,end_turn,"**Solución:**
+
+1. **Costo total de Josh:** compra + reparaciones = $80 000 + $50 000 = $130 000.
+
+2. **Aumento de valor:** el 150 % de los $80 000 originales es 1.5 × $80 000 = $120 000.
+
+3. **Nuevo valor de la casa:** $80 000 + $120 000 = $200 000.
+
+4. **Ganancia:** valor de venta − costo total = $200 000 − $130 000 = $70 000.
+
+Josh obtuvo una ganancia de $70 000.
+
+Answer: 70000"
+spa,high,7,off,160.0,160.0,1,144,175,end_turn,"Interpretation: The restart happens at 40% of the download progress. Carla downloads 40% of 200 GB = 80 GB before the forced restart. Time for that: 80 / 2 = 40 minutes. Then 20 minutes for the restart. Then she must restart the download from the beginning: 200 / 2 = 100 minutes.
+
+Total time: 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+spa,high,5,max,64.0,64.0,1,506,142,end_turn,"**Planteamiento:** Los vasos se venden en pares de precio: el primero cuesta el precio completo y el segundo cuesta el 60 %. Como son 16 vasos, hay 8 de precio completo y 8 con descuento.
+
+**Precio con descuento:** 60 % de $5 = 0.6 × 5 = $3
+
+**Cálculo del total:**
+- 8 vasos a precio completo: 8 × $5 = $40
+- 8 vasos con descuento: 8 × $3 = $24
+- Total: $40 + $24 = $64
+
+Kylar necesita $64 para pagar los 16 vasos.
+
+Answer: 64"
+spa,high,6,max,260.0,260.0,1,663,134,end_turn,"**Solución:**
+
+- **Seattle:** 20 ovejas (dato del problema).
+- **Charleston:** 4 veces las de Seattle, así que 4 × 20 = 80 ovejas.
+- **Toulouse:** el doble que Charleston, así que 2 × 80 = 160 ovejas.
+
+**Total:** 20 + 80 + 160 = 260 ovejas.
+
+Answer: 260"
+spa,high,8,off,45.0,45.0,1,252,221,end_turn,"John first drives 3 hours at 60 mph: distance = 180 miles from home.
+
+Then he turns around and tries to return in 4 hours:
+- First 2 hours in traffic: he moves 0 miles (assuming stopped/crawling negligibly). Actually, the problem says he spends 2 hours in traffic; we take movement as 0 for those hours.
+- Next 0.5 hours at 30 mph: 15 miles toward home.
+- Remaining time: 4 − 2 − 0.5 = 1.5 hours at 80 mph: 120 miles toward home.
+
+Total distance traveled toward home during the 4 hours: 15 + 120 = 135 miles.
+
+Distance from home: 180 − 135 = 45 miles.
+
+Answer: 45"
+spa,high,9,off,460.0,460.0,1,80,134,end_turn,"Eliza's regular pay: 40 hours × $10 = $400.
+
+Overtime: 5 hours × (1.2 × $10) = 5 × $12 = $60.
+
+Total: $400 + $60 = $460.
+
+Answer: 460"
+spa,high,10,off,366.0,366.0,1,132,146,end_turn,"Primer mes: 60 descargas.
+
+Segundo mes: tres veces más que el primero, es decir, 3 × 60 = 180 descargas.
+
+Tercer mes: una reducción del 30 % sobre el segundo mes, es decir, 180 × 0.70 = 126 descargas.
+
+Total en los tres meses: 60 + 180 + 126 = 366.
+
+Answer: 366"
+spa,high,9,max,460.0,460.0,1,346,136,end_turn,"Eliza gana **$460** esta semana.
+
+- **Horas regulares:** 40 h × $10 = $400
+- **Horas extras:** 45 − 40 = 5 h, a una tarifa de 1,2 × $10 = $12 por hora, es decir, 5 × $12 = $60
+- **Total:** $400 + $60 = $460
+
+Answer: 460"
+spa,high,7,max,160.0,160.0,1,1323,177,end_turn,"**Respuesta: 160 minutos (2 horas 40 minutos)**
+
+1. **Descarga antes del reinicio:** El 40 % de 200 GB es 80 GB. A 2 GB por minuto, esto tarda 80 / 2 = 40 minutos.
+2. **Reinicio forzado:** Dura 20 minutos.
+3. **Descarga completa desde el principio:** Carla debe descargar los 200 GB otra vez, lo que tarda 200 / 2 = 100 minutos.
+
+Tiempo total: 40 + 20 + 100 = 160 minutos.
+
+Answer: 160"
+spa,high,11,off,694.0,694.0,1,90,147,end_turn,"Donas: 3 docenas × $68 = $204
+Mini pastelillos: 2 docenas × $80 = $160
+Tortitas de queso: 6 docenas × $55 = $330
+
+Total: $204 + $160 + $330 = $694
+
+Answer: 694"
+spa,high,8,max,45.0,45.0,1,1292,223,end_turn,"**Ida:** John conduce 3 horas a 60 mph, así que se aleja 3 × 60 = **180 millas** de casa.
+
+**Regreso (4 horas en total):**
+- Primeras 2 horas en el embotellamiento: no avanza, así que recorre **0 millas**.
+- Siguiente media hora a 30 mph: 0.5 × 30 = **15 millas**.
+- Tiempo restante: 4 − 2 − 0.5 = 1.5 horas a 80 mph: 1.5 × 80 = **120 millas**.
+
+Distancia recorrida de regreso: 0 + 15 + 120 = 135 millas.
+
+**Distancia a casa al final de las 4 horas:** 180 − 135 = 45 millas. Como el resultado es positivo, John todavía no ha llegado a casa.
+
+Answer: 45"
+spa,high,11,max,694.0,694.0,1,406,149,end_turn,"**Costo de cada tipo de pastel:**
+
+- Donas: 3 docenas × $68 = $204
+- Mini pastelillos: 2 docenas × $80 = $160
+- Tortitas de queso: 6 docenas × $55 = $330
+
+**Total:** $204 + $160 + $330 = $694
+
+Answer: 694"
+spa,high,12,off,13.0,13.0,1,164,142,end_turn,"Each year, Carlos earns 7 × $1.5 = $10.5 from lemons, and spends $3 on watering and nourishing, so his net gain per year is $10.5 − $3 = $7.5.
+
+He must recover the initial $90 planting cost. We need the smallest number of years n such that 7.5n > 90:
+
+n > 90 / 7.5 = 12
+
+At exactly 12 years, the net is exactly $0 (break-even), so he starts making money in year 13.
+
+Answer: 13"
+spa,high,10,max,366.0,366.0,1,903,148,end_turn,"**Primer mes:** 60 descargas.
+
+**Segundo mes:** tres veces las del primer mes: 3 × 60 = 180 descargas.
+
+**Tercer mes:** se redujo un 30 % respecto al segundo mes:
+180 × 0.30 = 54, así que 180 − 54 = 126 descargas.
+
+**Total en los tres meses:** 60 + 180 + 126 = 366.
+
+Answer: 366"
+spa,high,13,off,18.0,18.0,1,195,145,end_turn,"Let x be the initial number of vacuum cleaners.
+
+After the green house: sold x/3, remaining 2x/3.
+After the red house: sold 2 more, remaining 2x/3 - 2.
+After the orange house: sold half of what remained, so remaining is half: (2x/3 - 2)/2 = x/3 - 1.
+
+Set remaining equal to 5:
+x/3 - 1 = 5
+x/3 = 6
+x = 18
+
+Check: 18 → sell 6, left 12 → sell 2, left 10 → sell 5, left 5. ✓
+
+Answer: 18"
+spa,high,14,off,60.0,60.0,1,118,144,end_turn,"20% of 20 students is 4 students in contemporary dance. The remaining students are 20 - 4 = 16.
+
+25% of the remaining 16 students is 4 students in jazz dance. The rest go to hip-hop: 16 - 4 = 12 students.
+
+As a percentage of the total 20 students: 12/20 = 60%.
+
+Answer: 60"
+spa,high,15,off,125.0,125.0,1,119,218,end_turn,"Comparamos las ganancias de cada plan:
+
+- Joyas: $5000 × 2,5 % = $5000 × 0,025 = $125
+- Dispositivos electrónicos: $8000 × 1,2 % = $8000 × 0,012 = $96
+
+El plan de joyas produce la mayor ganancia, de $125.
+
+Answer: 125"
+spa,high,13,max,18.0,18.0,1,702,147,end_turn,"Sea $x$ el número de aspiradoras al comienzo.
+
+- **Casa verde:** vende $\frac{x}{3}$, le quedan $\frac{2x}{3}$.
+- **Casa roja:** vende 2 más, le quedan $\frac{2x}{3} - 2$.
+- **Casa naranja:** vende la mitad de lo que le quedaba, por lo que también le queda la mitad: $\frac{1}{2}\left(\frac{2x}{3} - 2\right) = \frac{x}{3} - 1$.
+
+Como le quedan 5 aspiradoras:
+
+$$\frac{x}{3} - 1 = 5 \implies \frac{x}{3} = 6 \implies x = 18$$
+
+**Comprobación:** 18 − 6 = 12; 12 − 2 = 10; en la casa naranja vende 5 y le quedan 5. ✓
+
+Answer: 18"
+spa,high,14,max,60.0,60.0,1,481,146,end_turn,"**Paso 1: Contemporánea.** El 20 % de 20 estudiantes es $0.2 \times 20 = 4$ estudiantes.
+
+**Paso 2: Jazz.** El resto son $20 - 4 = 16$ estudiantes. El 25 % de 16 es $0.25 \times 16 = 4$ estudiantes.
+
+**Paso 3: Hip-hop.** Quedan $16 - 4 = 12$ estudiantes.
+
+**Paso 4: Porcentaje del total.** $\dfrac{12}{20} \times 100\% = 60\%$
+
+Answer: 60"
+spa,high,16,off,230.0,230.0,1,64,137,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the second day.
+
+Distance traveled by each train over the two days:
+80 + 150 = 230 miles
+
+Answer: 230"
+spa,high,15,max,125.0,125.0,1,456,220,end_turn,"**Ganancia con joyas:** 2,5 % de $5000 = 0,025 × 5000 = $125
+
+**Ganancia con dispositivos electrónicos:** 1,2 % de $8000 = 0,012 × 8000 = $96
+
+Como $125 > $96, el comerciante debe elegir las joyas, y su ganancia al final del mes sería de $125.
+
+Answer: 125"
+spa,high,17,off,57500.0,57500.0,1,104,130,end_turn,"Teaching: 35 hours/week × $20 = $700 per week.
+Cheerleading coaching: 15 hours/week × $30 = $450 per week.
+Total per week: $700 + $450 = $1,150.
+Annual: $1,150 × 50 weeks = $57,500.
+
+Answer: 57500"
+spa,high,18,off,7.0,7.0,1,102,99,end_turn,"Claire eats 3 eggs per day. In 4 weeks there are 4 × 7 = 28 days.
+
+Total eggs: 3 × 28 = 84 eggs.
+
+One dozen is 12 eggs, so the number of dozens is 84 ÷ 12 = 7.
+
+Answer: 7"
+spa,high,18,max,7.0,7.0,1,275,101,end_turn,"Claire come 3 huevos cada mañana. En 4 semanas hay 4 × 7 = 28 días, así que come 3 × 28 = 84 huevos.
+
+Como una docena son 12 huevos, 84 ÷ 12 = 7 docenas.
+
+Answer: 7"
+spa,high,16,max,230.0,230.0,1,1140,139,end_turn,"Cada tren recorrió un total de **230 millas**.
+
+- **Día 1:** viajó 80 millas hacia el oeste.
+- **Día 2:** viajó 150 millas hacia el norte.
+
+Distancia total por tren: 80 + 150 = 230 millas.
+
+Como ambos trenes recorren la misma distancia, el resultado es el mismo para cada uno.
+
+Answer: 230"
+spa,high,19,off,6.0,6.0,1,164,158,end_turn,"Marissa walks 12 miles total with an average speed goal of 4 mph, so total time should be 12/4 = 3 hours.
+
+She has used 1 hour for the first 4 miles and 1 hour for the next 2 miles, totaling 2 hours and covering 6 miles.
+
+Remaining distance: 12 − 6 = 6 miles.
+Remaining time: 3 − 2 = 1 hour.
+
+Required speed: 6 / 1 = 6 mph.
+
+Answer: 6"
+yor,low,0,off,18.0,18.0,1,122,307,end_turn,"Janet's ducks lay 16 eggs per day. She eats 3 for breakfast and bakes muffins with 4, so she uses 3 + 4 = 7 eggs. That leaves 16 − 7 = 9 eggs to sell. At $2 per egg, she makes 9 × 2 = $18 per day at the farmers' market.
+
+Answer: 18"
+spa,high,19,max,6.0,6.0,1,628,160,end_turn,"Marissa necesita un promedio de 4 mph sobre 12 millas, así que el tiempo total debe ser:
+
+$$\frac{12 \text{ millas}}{4 \text{ mph}} = 3 \text{ horas}$$
+
+Hasta ahora ha recorrido 4 + 2 = 6 millas en 1 + 1 = 2 horas.
+
+Le quedan 12 − 6 = 6 millas y 3 − 2 = 1 hora. Por tanto, debe caminar a
+
+$$\frac{6 \text{ millas}}{1 \text{ hora}} = 6 \text{ mph}$$
+
+Answer: 6"
+spa,high,17,max,57500.0,57500.0,1,1853,132,end_turn,"**Salario por enseñar (por semana):** 35 h × \$20/h = \$700
+
+**Salario como entrenadora (por semana):** 15 h × \$30/h = \$450
+
+**Salario semanal total:** \$700 + \$450 = \$1,150
+
+**Salario anual:** 50 semanas × \$1,150 = \$57,500
+
+Esto supone que los \$30 son por hora, como lo indica que se den las horas de entrenamiento.
+
+Answer: 57500"
+spa,high,12,max,13.0,13.0,1,3018,144,end_turn,"## Solución
+
+**Ingreso anual por limones:** 7 × 1,5 = 10,5 dólares
+
+**Costo anual de riego y nutrición:** 3 dólares
+
+**Ganancia neta anual:** 10,5 − 3 = 7,5 dólares
+
+Descontando los 90 dólares de la plantación, la ganancia acumulada después de *n* años es 7,5n − 90.
+
+- Después de 12 años: 7,5 · 12 − 90 = 90 − 90 = 0. Recupera exactamente lo invertido, pero todavía no ha ganado nada.
+- Después de 13 años: 7,5 · 13 − 90 = 97,5 − 90 = 7,5 > 0.
+
+Por lo tanto, Carlos empieza a ganar dinero en el año 13.
+
+Answer: 13"
+yor,low,1,off,3.0,3.0,1,257,135,end_turn,"The problem (in Yoruba) says: A tailor/agbada seller takes 2 bundles (bóótù) of blue (aró) thread, and the amount of white thread (àbọ̀ òwú funfun) equals that same number... Let's parse: ""Agbádá kan máa ń gba bóótu òwú olómi aró 2 bẹ́ẹ̀ sì ni àbọ̀ òwú funfun tí ó tó iye yẹn."" Translation: ""A certain agbada requires 2 bundles of blue thread, and half of that amount of white thread."" ""àbọ̀"" means half. So white thread = half of 2 = 1 bundle... The question: ""How many bundles in total does it take?"" Total = 2 + 1 = 3.
+
+Answer: 3"
+yor,low,2,off,70000.0,25000.0,0,176,153,end_turn,"This is the classic house-flipping problem. Josh bought the house for $80,000 and spent $50,000 on repairs, so his total cost is $130,000.
+
+The repairs increased the value of the house by 150%. Interpreting this as the value increase being 150% of the repair cost:
+
+Increase in value = 1.5 × $50,000 = $75,000
+
+New value of the house = $80,000 + $75,000 = $155,000
+
+Profit = Selling price − Total cost = $155,000 − $130,000 = $25,000
+
+Answer: 25000"
+yor,low,0,max,18.0,18.0,1,1184,309,end_turn,"Janet lays 16 eggs a day. She eats 3 for breakfast and uses 4 to bake muffins, so 16 − 3 − 4 = 9 eggs are left to sell. At $2 per egg, she makes 9 × $2 = $18 a day at the farmers' market.
+
+Answer: 18"
+yor,low,2,high,70000.0,70000.0,1,407,155,end_turn,"**Ìṣirò:**
+
+- Iye owó tí ó rà ilé: $80,000
+- Iye owó àtúnṣe: $50,000
+- Lapapọ̀ owó tí ó ná: $80,000 + $50,000 = $130,000
+
+Àlékún iye ilé jẹ́ 150% ti iye owó ilé àtilẹ̀wá:
+
+- Àlékún = 150% × $80,000 = $120,000
+- Iye ilé tuntun = $80,000 + $120,000 = $200,000
+
+Èrè = iye tuntun − lapapọ̀ owó tí ó ná:
+
+- Èrè = $200,000 − $130,000 = $70,000
+
+Answer: 70000"
+yor,low,3,off,540.0,540.0,1,105,161,end_turn,"The problem (in Yoruba) says: James decides to run 3 sprints 3 times a week. He runs 60 meters each sprint. How many total meters does he run in a week?
+
+3 sprints × 3 times = 9 sprints per week.
+9 sprints × 60 meters = 540 meters.
+
+Answer: 540"
+yor,low,3,low,540.0,540.0,1,222,163,end_turn,"James runs 3 sprints per session, 3 times a week, and each sprint is 60 metres.
+
+Total distance per week = 3 sprints × 3 sessions × 60 m = 540 m
+
+Answer: 540"
+yor,low,3,medium,540.0,540.0,1,200,163,end_turn,"James runs 3 sprints per session, 3 times a week, so he does 3 × 3 = 9 sprints a week. Each sprint is 60 meters, so he runs 9 × 60 = 540 meters a week.
+
+Answer: 540"
+yor,low,3,high,540.0,540.0,1,229,163,end_turn,"James runs 3 sprints per session, 3 sessions per week, and 60 meters per sprint.
+
+Total distance per week = 3 sessions × 3 sprints × 60 m = 540 m.
+
+Answer: 540"
+yor,low,2,max,70000.0,70000.0,1,919,155,end_turn,"**Step 1: Total cost.** Josh paid $80,000 for the house and spent $50,000 on repairs, so his total cost is $80,000 + $50,000 = $130,000.
+
+**Step 2: Increase in value.** The 150% increase applies to the original purchase price of $80,000:
+150% × $80,000 = $120,000.
+
+**Step 3: New value of the house.** $80,000 + $120,000 = $200,000.
+
+**Step 4: Profit.** Profit = selling value − total cost = $200,000 − $130,000 = $70,000.
+
+Answer: 70000"
+yor,low,4,off,20.0,20.0,1,164,480,end_turn,"This is the Wendi chicken feed problem (in Yoruba). Let me parse it.
+
+Each chicken gets 3 cups of feed per day, split into three meals. There are 20 chickens, so the total daily requirement is 20 × 3 = 60 cups.
+
+In the morning she gives 15 cups, and in the afternoon she gives 25 cups. That's 40 cups so far.
+
+The final meal of the day must supply the rest: 60 − 40 = 20 cups.
+
+Answer: 20"
+yor,low,4,low,20.0,20.0,1,334,482,end_turn,"Each chicken gets 3 cups of feed per day, so the flock of 20 chickens needs 20 × 3 = 60 cups in total.
+
+Wendi has already given 15 cups in the morning and 25 cups in the afternoon, which is 15 + 25 = 40 cups.
+
+The final meal needs 60 − 40 = 20 cups.
+
+Answer: 20"
+yor,low,3,max,540.0,540.0,1,797,163,end_turn,"James runs 3 sprints per session, 3 sessions a week. Each sprint is 60 meters.
+
+- Distance per session: 3 × 60 = 180 meters
+- Distance per week: 3 × 180 = 540 meters
+
+Answer: 540"
+yor,low,4,medium,20.0,20.0,1,357,482,end_turn,"Wendi gives each chicken 3 cups of feed per day, so with 20 chickens the flock needs 20 × 3 = 60 cups in total.
+
+She has already given 15 cups in the morning and 25 cups in the afternoon, which is 40 cups.
+
+The final meal therefore needs 60 − 40 = 20 cups.
+
+Answer: 20"
+yor,low,4,high,20.0,20.0,1,400,482,end_turn,"Each chicken gets 3 cups of feed per day, so the flock of 20 chickens needs 3 × 20 = 60 cups in total.
+
+The morning and afternoon meals provide 15 + 25 = 40 cups.
+
+The final meal therefore needs 60 − 40 = 20 cups.
+
+Answer: 20"
+yor,low,5,off,64.0,64.0,1,146,170,end_turn,"Gilasi kan jẹ $5. Gilasi keji jẹ 60% ti iye owo naa, eyini ni $3.
+
+Ni awọn orisii meji (gilasi meji), iye owo jẹ $5 + $3 = $8.
+
+Kylar fẹ ra gilasi 16, eyini ni 8 orisii.
+
+Lapapọ iye owo: 8 × $8 = $64.
+
+Answer: 64"
+yor,low,5,low,64.0,64.0,1,311,172,end_turn,"Kylar fẹ́ ra gílásì 16. Gílásì kan owó $5, gílásì kejì sì jẹ́ 60% ti owó náà, ìyẹn $3.
+
+- Gílásì tí ó ní owó kíkún (ọ̀kan nínú méjì): 8 × $5 = $40
+- Gílásì tí ó jẹ́ 60% (ọ̀kan nínú méjì): 8 × $3 = $24
+
+Àpapọ̀ owó: $40 + $24 = $64
+
+Answer: 64"
+yor,low,5,medium,64.0,64.0,1,363,172,end_turn,"Gílásì kìíní jẹ́ $5, gílásì kejì jẹ́ 60% ti $5, ìyẹn $3. Wọ́n ń ta gílásì ní méjì méjì, nítorí náà:
+
+- Gílásì 16 ní ìdàpọ̀ 8 ìgbà méjì.
+- Ìgbà kọ̀ọ̀kan náà ni $5 + $3 = $8.
+- Lápapọ̀: 8 × $8 = $64.
+
+Answer: 64"
+yor,low,5,high,64.0,64.0,1,298,172,end_turn,"Kylar wants 16 glasses. Every second glass costs 60% of $5, which is $3.
+
+Each pair of glasses costs $5 + $3 = $8.
+
+There are 16 ÷ 2 = 8 pairs, so the total is 8 × $8 = $64.
+
+Answer: 64"
+yor,low,4,max,20.0,20.0,1,1499,482,end_turn,"**Step 1: Total daily feed needed.** Each chicken gets 3 cups per day, and there are 20 chickens:
+3 × 20 = 60 cups.
+
+**Step 2: Feed already given.** Morning: 15 cups. Afternoon: 25 cups. Together: 15 + 25 = 40 cups.
+
+**Step 3: Feed for the final meal.** 60 − 40 = 20 cups.
+
+Answer: 20"
+yor,low,6,off,260.0,340.0,0,167,168,end_turn,"The problem (in Yoruba) says: Toulouse has three times as many sheep as Charleston. Charleston has four times as many sheep as Seattle. How many sheep do Toulouse, Charleston, and Seattle have together when Seattle has 20 sheep?
+
+Seattle: 20 sheep
+Charleston: 4 × 20 = 80 sheep
+Toulouse: 3 × 80 = 240 sheep
+
+Total: 20 + 80 + 240 = 340
+
+Answer: 340"
+yor,low,5,max,64.0,64.0,1,481,172,end_turn,"Every second glass costs 60% of $5, which is $3.
+
+Kylar buys 16 glasses, so 8 are full price and 8 are discounted:
+
+- Full-price glasses: 8 × $5 = $40
+- Discounted glasses: 8 × $3 = $24
+
+Total: $40 + $24 = $64
+
+Answer: 64"
+yor,low,6,low,260.0,260.0,1,382,170,end_turn,"Seattle ní àgùtàn 20.
+
+- Charleston ní ìlọ́po mẹ́rin iye àgùtàn Seattle: 4 × 20 = 80.
+- Toulouse ní ìlọ́po méjì iye àgùtàn Charleston: 2 × 80 = 160.
+
+Lápapọ̀: 160 + 80 + 20 = 260.
+
+Answer: 260"
+yor,low,6,medium,260.0,260.0,1,367,170,end_turn,"Seattle has 20 sheep.
+
+- Charleston has four times as many as Seattle: 4 × 20 = 80 sheep.
+- Toulouse has twice as many as Charleston: 2 × 80 = 160 sheep.
+- Together: 160 + 80 + 20 = 260 sheep.
+
+Answer: 260"
+yor,low,6,high,260.0,260.0,1,445,170,end_turn,"Seattle ní àgùtàn 20.
+
+- Charleston ní ìlọ́pomẹ́rin iye àgùtàn Seattle: 4 × 20 = 80
+- Toulouse ní ìlọ́poméjì iye àgùtàn Charleston: 2 × 80 = 160
+
+Lápapọ̀: 20 + 80 + 160 = 260
+
+Answer: 260"
+yor,low,7,off,160.0,160.0,1,249,324,end_turn,"The problem (translated): Carla is downloading a 200 GB file at 2 GB per minute. After 40% of the download, Windows forces a restart for updates, taking 20 minutes. Carla must restart the download from the beginning. How long does it take to download the file?
+
+Step 1: Time to reach 40% before the restart.
+40% of 200 GB = 80 GB. At 2 GB/min, this takes 80 / 2 = 40 minutes.
+
+Step 2: Restart penalty.
+The update takes 20 minutes.
+
+Step 3: Full download from the beginning.
+200 GB at 2 GB/min takes 200 / 2 = 100 minutes.
+
+Total time = 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+yor,low,6,max,260.0,260.0,1,630,170,end_turn,"Seattle ní àgùtàn 20.
+
+- **Charleston:** ó ní ìlọ́pomẹ́rin (4 ní ìlọpo) iye àgùtàn Seattle, nitorí náà 4 × 20 = 80.
+- **Toulouse:** ó ní ìlọ́poméjì (2 ní ìlọpo) iye àgùtàn Charleston, nitorí náà 2 × 80 = 160.
+
+Àpapọ̀ àgùtàn: 20 + 80 + 160 = 260.
+
+Answer: 260"
+yor,low,7,low,160.0,160.0,1,552,326,end_turn,"**Ìdáhùn:** 160 ìṣẹ́jú (minutes)
+
+1. **Ìgbàsílẹ̀ títí dé 40%:** 40% ti 200 GB jẹ́ 80 GB. Ní 2 GB/ìṣẹ́jú, ó gba 80 ÷ 2 = 40 ìṣẹ́jú.
+2. **Àtúnbẹ̀rẹ̀ Windows:** 20 ìṣẹ́jú.
+3. **Ìgbàsílẹ̀ tuntun láti ìbẹ̀rẹ̀:** 200 GB ÷ 2 GB/ìṣẹ́jú = 100 ìṣẹ́jú.
+
+Àpapọ̀: 40 + 20 + 100 = 160 ìṣẹ́jú.
+
+Answer: 160"
+yor,low,7,medium,160.0,160.0,1,578,326,end_turn,"**Ìdáhùn: 160 ìṣẹ́jú**
+
+1. **Ìgbàsílẹ̀ àkọ́kọ́ dé 40%:** 40% ti 200 GB = 80 GB. Ní iyara 2 GB/ìṣẹ́jú, 80 GB gba 80 ÷ 2 = 40 ìṣẹ́jú.
+2. **Àtúnbẹ̀rẹ̀ Windows:** 20 ìṣẹ́jú.
+3. **Ìgbàsílẹ̀ tuntun láti ìbẹ̀rẹ̀:** 200 GB gba 200 ÷ 2 = 100 ìṣẹ́jú.
+
+Àpapọ̀: 40 + 20 + 100 = 160 ìṣẹ́jú (wákàtí 2 àti ìṣẹ́jú 40).
+
+Answer: 160"
+yor,low,7,high,160.0,160.0,1,665,326,end_turn,"**Ìdáhùn:** Gbogbo ìgbàsílẹ̀ náà gba **160 ìṣẹ́jú** (wákàtí 2 àti ìṣẹ́jú 40).
+
+**Ìṣirò:**
+
+1. **Ìgbàsílẹ̀ àkọ́kọ́ títí dé 40%:** 40% ti 200 GB = 80 GB. Ní 2 GB/ìṣẹ́jú, èyí gba 80 ÷ 2 = **40 ìṣẹ́jú**.
+2. **Àtúnbẹ̀rẹ̀ Windows:** **20 ìṣẹ́jú**.
+3. **Tún ìgbàsílẹ̀ bẹ̀rẹ̀ láti ìbẹ̀rẹ̀:** 200 GB ÷ 2 GB/ìṣẹ́jú = **100 ìṣẹ́jú**.
+
+Àpapọ̀: 40 + 20 + 100 = 160 ìṣẹ́jú.
+
+Answer: 160"
+yor,low,8,off,45.0,45.0,1,419,355,end_turn,"Let me parse the problem (it's in Yoruba).
+
+John drove for 3 hours at 60 mph, then turned around because he realized he forgot something important at home. He tried to reach home in 4 hours total, but spent the first 2 hours (of the 4) in traffic crawling slowly. He then drove for 1/2 hour at 30 mph, and then for the remaining time of the 4 hours at 80 mph. How far is he from home at the end of the 4 hours?
+
+Interpretation: After turning around, he has a 4-hour window. First 2 hours: in traffic, crawling (essentially 0 distance, or negligible). Then 1/2 hour at 30 mph: 15 miles. Remaining time: 4 - 2 - 0.5 = 1.5 hours at 80 mph: 120 miles.
+
+Distance from home at the end of the 4 hours: He started 3 hours × 60 = 180 miles from home. He drives back toward home. Traveled back: 15 + 120 = 135 miles (assuming crawling is essentially zero distance). Remaining distance from home: 180 − 135 = 45 miles.
+
+Check: he's still 45 miles from home at the end, which is consistent with ""trying to reach home in 4 hours"" failing.
+
+Answer: 45"
+yor,low,7,max,160.0,160.0,1,1735,326,end_turn,"Carla's download takes **160 minutes** (2 hours 40 minutes) in total.
+
+1. **Full download at full speed:** 200 GB ÷ 2 GB/min = 100 minutes.
+2. **Time before the interruption:** 40% of 200 GB is 80 GB, so 80 GB ÷ 2 GB/min = 40 minutes.
+3. **Forced update restart:** 20 minutes.
+4. **Restarting from the beginning:** the full 200 GB takes another 100 minutes.
+
+Total: 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+yor,low,8,low,45.0,45.0,1,1083,357,end_turn,"John ti wakọ̀ fún wákàtí 3 ní 60 mph, nítorí náà ó jìnà sí ilé: 3 × 60 = **180 maili**.
+
+Nínú wákàtí 4 tó fi padà lọ sí ilé:
+
+- **Wákàtí 2 àkọ́kọ́** ló lò nínú ìdúró (ọ̀nà dídí), ó sì fẹ́rẹ̀ẹ́ má rìn rárá: 0 maili.
+- **Ààbọ̀ wákàtí (0.5 h)** ló fi wakọ̀ ní 30 mph: 0.5 × 30 = **15 maili**.
+- **Wákàtí tó kù:** 4 − 2 − 0.5 = 1.5 h ní 80 mph: 1.5 × 80 = **120 maili**.
+
+Àpapọ̀ ọ̀nà tí ó rìn padà sí ilé: 0 + 15 + 120 = 135 maili.
+
+Ìjìnnà tó kù sí ilé ni 180 − 135 = **45 maili**.
+
+Answer: 45"
+yor,low,8,medium,45.0,45.0,1,1117,357,end_turn,"**Setting up the problem**
+
+1. **Distance from home when John turns around:** He drove 3 hours at 60 mph, so he was 3 × 60 = **180 miles** from home.
+
+2. **The 4-hour return attempt** (measured from the turnaround) breaks into three parts:
+   - **First 2 hours:** stop-and-go traffic. Since he barely moved, I take the distance covered as 0 miles.
+   - **Next ½ hour at 30 mph:** 0.5 × 30 = **15 miles** toward home.
+   - **Remaining time at 80 mph:** 4 − 2 − 0.5 = 1.5 hours, so 1.5 × 80 = **120 miles** toward home.
+
+3. **Total distance covered toward home:** 0 + 15 + 120 = 135 miles.
+
+4. **Distance still remaining at the end of the 4 hours:** 180 − 135 = **45 miles**.
+
+Answer: 45"
+yor,low,9,off,460.0,460.0,1,123,287,end_turn,"Eliza earns $10 per hour for the first 40 hours. She works 45 hours, so she has 5 overtime hours.
+
+Regular pay: 40 × $10 = $400
+
+Overtime rate: 1.2 × $10 = $12 per hour
+
+Overtime pay: 5 × $12 = $60
+
+Total: $400 + $60 = $460
+
+Answer: 460"
+yor,low,9,low,460.0,460.0,1,345,289,end_turn,"**Ìdáhùn: $460**
+
+1. **Owó fún wákàtí 40 àkọ́kọ́:** 40 × $10 = $400
+2. **Owó ìṣiṣẹ́ àṣejù:** Iye owó fún wákàtí kan ni 1.2 × $10 = $12. Eliza ṣiṣẹ́ àṣejù fún 45 − 40 = 5 wákàtí, nítorí náà 5 × $12 = $60.
+3. **Àpapọ̀ owó tó pa lọ́sẹ̀ yìí:** $400 + $60 = $460
+
+Answer: 460"
+yor,low,8,high,45.0,45.0,1,1362,357,end_turn,"**Setting up the problem**
+
+- **First 3 hours:** John drives at 60 mph, so he is 60 × 3 = 180 miles from home.
+- **Return trip, 4-hour window:**
+  - **First 2 hours:** stuck in stop-and-go traffic, so he makes essentially no progress toward home (0 miles).
+  - **Next 0.5 hours:** drives at 30 mph, covering 30 × 0.5 = 15 miles.
+  - **Remaining 1.5 hours** (4 − 2 − 0.5): drives at 80 mph, covering 80 × 1.5 = 120 miles.
+
+**Distance covered toward home:** 0 + 15 + 120 = 135 miles.
+
+**Distance from home at the end of the 4 hours:** 180 − 135 = 45 miles.
+
+This reading assumes ""súnkẹrẹ-fàkẹrẹ"" means the traffic was at a standstill, so the 2 hours contribute no progress. The problem is a translation of a classic traffic puzzle whose standard answer is 45 miles.
+
+Answer: 45"
+yor,low,9,medium,460.0,460.0,1,338,289,end_turn,"Eliza earns $10 per hour for the first 40 hours, so her regular pay is 40 × $10 = $400.
+
+Her overtime rate is 1.2 × $10 = $12 per hour. She worked 45 − 40 = 5 overtime hours, so her overtime pay is 5 × $12 = $60.
+
+Her total pay for the week is $400 + $60 = $460.
+
+Answer: 460"
+yor,low,9,high,460.0,460.0,1,288,289,end_turn,"Eliza's regular rate is $10 per hour for the first 40 hours. Her overtime rate is 1.2 times that, or $12 per hour.
+
+- Regular pay: 40 hours × $10 = $400
+- Overtime hours: 45 − 40 = 5 hours
+- Overtime pay: 5 hours × $12 = $60
+
+Total pay for the week: $400 + $60 = $460.
+
+Answer: 460"
+yor,low,10,off,366.0,366.0,1,196,287,end_turn,"The problem (in Yoruba): An application had 60 downloads in the first month. The number of downloads in the second month was three times more than the first month's... let's interpret: ""fi ìlọ́po mẹ́ta pọ̀ ju"" typically means ""three times as many as"" (i.e., 3 × 60 = 180). In the third month it decreased by 30%.
+
+Month 1: 60
+Month 2: 3 × 60 = 180
+Month 3: 180 decreased by 30% → 180 × 0.7 = 126
+
+Total = 60 + 180 + 126 = 366
+
+Answer: 366"
+yor,low,8,max,45.0,45.0,1,2419,357,end_turn,"## Solution
+
+**Distance from home when he turns around:**
+3 hours × 60 mph = 180 miles
+
+**Progress toward home during the 4-hour return attempt:**
+- First 2 hours, stuck in traffic: 0 miles
+- Next 0.5 hour at 30 mph: 0.5 × 30 = 15 miles
+- Remaining time: 4 − 2 − 0.5 = 1.5 hours at 80 mph: 1.5 × 80 = 120 miles
+
+Total progress toward home: 0 + 15 + 120 = 135 miles
+
+**Distance from home at the end of the 4 hours:**
+180 − 135 = 45 miles
+
+Answer: 45"
+yor,low,9,max,460.0,460.0,1,839,289,end_turn,"**Ìdáhùn: $460**
+
+- **Owó iṣẹ́ déédéé (wákàtí 40 àkọ́kọ́):** 40 × $10 = $400
+- **Owó iṣẹ́ àṣejù:** Ó ṣiṣẹ́ ní wákàtí 45 − 40 = 5 wákàtí àṣejù. Owó wákàtí àṣejù kọ̀ọ̀kan ni 1.2 × $10 = $12, nítorí náà 5 × $12 = $60.
+- **Àpapọ̀ owó:** $400 + $60 = $460
+
+Answer: 460"
+yor,low,10,low,366.0,366.0,1,608,289,end_turn,"**Ìdáhùn: 366**
+
+- **Oṣù àkọ́kọ́:** 60 ìgbàsílẹ̀.
+- **Oṣù kejì:** ìlọ́po mẹ́ta ti oṣù àkọ́kọ́, nitorí náà 3 × 60 = 180 ìgbàsílẹ̀.
+- **Oṣù kẹta:** dínkù pẹ̀lú 30%, nitorí náà ó kù 70% ti 180, tí í ṣe 0.7 × 180 = 126 ìgbàsílẹ̀.
+
+Àpapọ̀: 60 + 180 + 126 = 366.
+
+Ìtumọ̀ ""ìlọ́po mẹ́ta"" ni mo lò gẹ́gẹ́ bí ""ní ìlọ́po mẹ́ta"" (3 × 60), kì í ṣe 60 + 3 × 60.
+
+Answer: 366"
+yor,low,10,medium,366.0,366.0,1,750,289,end_turn,"**Oṣù àkọ́kọ́:** 60 ìgbàsílẹ̀.
+
+**Oṣù kejì:** Ìgbàsílẹ̀ pọ̀ di ìlọ́po mẹ́ta ti oṣù àkọ́kọ́, nitorina 3 × 60 = 180.
+
+**Oṣù kẹta:** Ìgbàsílẹ̀ dínkù pẹ̀lú 30% ti oṣù kejì, nitorina 180 × (1 − 0.30) = 180 × 0.7 = 126.
+
+**Àpapọ̀ fún oṣù mẹ́ta:** 60 + 180 + 126 = 366.
+
+(Ìtumọ̀ ""ìlọ́po mẹ́ta"" ni a lò gẹ́gẹ́ bí ""ní ìlọ́po mẹ́ta"", ìyẹn 3 × 60 = 180.)
+
+Answer: 366"
+yor,low,11,off,694.0,694.0,1,175,252,end_turn,"The problem is in Yoruba. Translation: Toula went to a bakery and bought various pastries. She bought 3 dozen donuts at $68 per dozen, 2 dozen cupcakes at $80 per dozen, and 6 dozen cupcakes at $55 per dozen. What is the total cost of everything she bought?
+
+Compute:
+- 3 × $68 = $204
+- 2 × $80 = $160
+- 6 × $55 = $330
+
+Total = 204 + 160 + 330 = $694
+
+Answer: 694"
+yor,low,10,high,366.0,366.0,1,860,289,end_turn,"**Ìdáhùn:** 366 ìgbàsílẹ̀ lápapọ̀.
+
+**Ìṣirò:**
+
+- **Oṣù àkọ́kọ́:** 60 ìgbàsílẹ̀.
+- **Oṣù kejì:** ìlọ́po mẹ́ta ti oṣù àkọ́kọ́, nitorí náà 3 × 60 = 180 ìgbàsílẹ̀.
+- **Oṣù kẹta:** dínkù nipasẹ 30%, nitorí náà ó kù 70% ti oṣù kejì: 0.7 × 180 = 126 ìgbàsílẹ̀.
+
+**Àpapọ̀:** 60 + 180 + 126 = 366
+
+Ìtumọ̀ ""ìlọ́po mẹ́ta"" ni mo lò gẹ́gẹ́ bí ""ìlọ́po mẹ́ta"" (3×), kìí ṣe ""ìpọ̀sí ti ìlọ́po mẹ́ta"" (4×).
+
+Answer: 366"
+yor,low,11,low,694.0,694.0,1,450,254,end_turn,"Toula bought three kinds of baked goods, priced per dozen:
+
+- Donuts (ìyẹ̀fun dídín): 3 dozen × $68 = $204
+- Small cakes (àkàrà òyìnbó kéékèèké): 2 dozen × $80 = $160
+- Small cakes (àkàrà òyìnbó kékèké): 6 dozen × $55 = $330
+
+Total: $204 + $160 + $330 = $694
+
+Answer: 694"
+yor,low,11,medium,694.0,694.0,1,449,254,end_turn,"Toula bought three kinds of baked goods, priced per dozen:
+
+- 3 dozen at $68 per dozen: 3 × 68 = $204
+- 2 dozen at $80 per dozen: 2 × 80 = $160
+- 6 dozen at $55 per dozen: 6 × 55 = $330
+
+Total: 204 + 160 + 330 = $694
+
+Answer: 694"
+yor,low,11,high,694.0,694.0,1,538,254,end_turn,"Toula's total is the sum of the cost of each type of pastry, found by multiplying the number of dozens by the price per dozen:
+
+- 3 dozen at $68 per dozen: 3 × 68 = $204
+- 2 dozen at $80 per dozen: 2 × 80 = $160
+- 6 dozen at $55 per dozen: 6 × 55 = $330
+
+Total: 204 + 160 + 330 = $694
+
+Answer: 694"
+yor,low,12,off,13.0,13.0,1,493,270,end_turn,"Carlos ní láti ná $90 láti gbin igi náà, lẹ́yìn náà ó ná $3 lọ́dún kan láti tọ́jú rẹ̀.
+
+Owó tí ó ń wọlé lọ́dún kan látara ọsàn: 7 × $1.5 = $10.5
+
+Èrè tí ó ń jẹ lọ́dún kan lẹ́yìn ìtọ́jú: $10.5 − $3 = $7.5
+
+Láti rí owó tí ó ná padà, ó nílò láti jẹ èrè tí ó lé $90:
+
+$90 ÷ $7.5 = 12
+
+Lẹ́yìn ọdún 12, ó máa ti jẹ èrè tó dọ́gba pẹ̀lú iye owó tí ó ná, nítorí náà ní ọdún tó tẹ̀ lé e (ọdún 13) ni yóò bẹ̀rẹ̀ sí í pa owó.
+
+Ṣùgbọ́n ìbéèrè náà béèrè ọdún tí yóò bẹ̀rẹ̀ sí pa owó: lẹ́yìn ọdún 12 ó ti wà ní ìdọ́gba (kò pàdánù, kò sì rí èrè), ní ọdún 13 ni èrè rẹ̀ yóò bẹ̀rẹ̀ sí jẹ́ rere.
+
+Answer: 13"
+yor,low,10,max,366.0,366.0,1,2831,289,end_turn,"**Setting up the three months:**
+
+- **Month 1:** 60 downloads.
+- **Month 2:** three times the first month, so 3 × 60 = 180 downloads.
+- **Month 3:** a 30% decrease from month 2, so 180 × (1 − 0.30) = 180 × 0.70 = 126 downloads.
+
+**Total over the three months:** 60 + 180 + 126 = 366.
+
+This reads ""three times"" as a multiplier of 3 (180 in month 2) and takes the 30% decrease as relative to month 2.
+
+Answer: 366"
+yor,low,11,max,694.0,694.0,1,1566,254,end_turn,"Toula bought three kinds of pastry, priced per dozen:
+
+- 3 dozen at $68 per dozen: 3 × 68 = $204
+- 2 dozen at $80 per dozen: 2 × 80 = $160
+- 6 dozen at $55 per dozen: 6 × 55 = $330
+
+Total: 204 + 160 + 330 = $694
+
+Answer: 694"
+yor,low,12,low,13.0,13.0,1,770,272,end_turn,"**Ìdáhùn: 13 ọdún**
+
+Ní ọdún kọ̀ọ̀kan:
+- Owó tí ó ń wọlé: $7 × 1.5 = $10.5
+- Owó tí ó ń jáde fún omi àti oúnjẹ: $3
+- Èrè àpapọ̀ lọ́dún kan: $10.5 − $3 = $7.5
+
+Lẹ́yìn *n* ọdún, èrè àpapọ̀ lẹ́yìn iye owó gbígbìn $90 jẹ́ $7.5n − $90.
+
+- Ní ọdún 12: 7.5 × 12 − 90 = 90 − 90 = $0 (ó dọ́gba, kò tíì jèrè)
+- Ní ọdún 13: 7.5 × 13 − 90 = 97.5 − 90 = $7.5 (ó bẹ̀rẹ̀ sí jèrè)
+
+Nítorí náà, yóò gba ọdún 13 kí Carlos tó bẹ̀rẹ̀ sí pa owó lórí igi náà.
+
+Answer: 13"
+yor,low,12,high,13.0,13.0,1,573,272,end_turn,"Carlos starts earning money on the tree in year 13.
+
+**Yearly net income:** Each year the tree produces 7 oranges sold at $1.50 each, and upkeep costs $3:
+
+$$7 \times 1.5 - 3 = 10.5 - 3 = 7.5 \text{ dollars per year}$$
+
+**Break-even point:** The planting cost is $90, so the cumulative net income must exceed $90:
+
+$$\frac{90}{7.5} = 12$$
+
+After 12 years the total is exactly $90, so he has only broken even, not yet made a profit. In the 13th year the total rises above $90, so he starts to profit then.
+
+Answer: 13"
+yor,low,12,medium,13.0,13.0,1,926,272,end_turn,"**Ìdáhùn: 13**
+
+**Owó tí ó ń wọlé lọ́dún kan:** 7 × $1.5 = $10.5
+
+**Owó tí ó ń lọ lọ́dún kan (omi àti oúnjẹ):** $3
+
+**Èrè tí ó ń jẹ lọ́dún kan:** $10.5 − $3 = $7.5
+
+**Iye tí ó ná láti gbìn:** $90
+
+Lẹ́yìn ọdún $n$, lápapọ̀ èrè jẹ́ $7.5n − 90$.
+
+- Ní ọdún 12: $7.5 × 12 − 90 = 0$. Ó tó owó rẹ̀ padà gangan, ṣùgbọ́n kò tíì ní èrè.
+- Ní ọdún 13: $7.5 × 13 − 90 = 7.5$. Ó bẹ̀rẹ̀ sí ní èrè.
+
+Nítorí náà, ó máa gba ọdún 13 kí ó tó bẹ̀rẹ̀ sí pa owó lórí igi náà.
+
+Answer: 13"
+yor,low,13,off,18.0,18.0,1,289,220,end_turn,"Let x be the starting number of items.
+
+Sold at the green house: x/3
+Sold at the red house: 2
+Remaining after those: x - x/3 - 2
+Sold at the orange-blue house: half of what remained: (x - x/3 - 2)/2
+
+Leftover: (x - x/3 - 2)/2 = 5 after the last sale, meaning what remained before the last sale is 5 and... let me restate carefully.
+
+The phrase ""ààbọ̀ ohun tó kù"" means ""half of what remained,"" and after that sale 5 are left. So the amount after the red house is 2·5 = 10.
+
+So x - x/3 - 2 = 10
+(2/3)x = 12
+x = 18
+
+Check: 18 → sold 6 at green house, left 12; sold 2 at red, left 10; sold half (5) at orange-blue, left 5. ✓
+
+Answer: 18"
+yor,low,13,medium,18.0,18.0,1,738,222,end_turn,"Let $x$ be the number of items Melanie started with.
+
+1. At the green house she sold one third, leaving $\frac{2x}{3}$.
+2. At the red house she sold 2 more, leaving $\frac{2x}{3} - 2$.
+3. At the orange house she sold half of what remained, leaving half of $\frac{2x}{3} - 2$.
+
+The final amount left is 5, so:
+
+$$\frac{1}{2}\left(\frac{2x}{3} - 2\right) = 5$$
+
+$$\frac{2x}{3} - 2 = 10$$
+
+$$\frac{2x}{3} = 12$$
+
+$$x = 18$$
+
+Check: 18 → sells 6 (12 left) → sells 2 (10 left) → sells 5 (5 left). ✓
+
+Answer: 18"
+yor,low,13,low,18.0,18.0,1,1016,222,end_turn,"Let Melanie start with $x$ items.
+
+1. At the green house she sells one-third, leaving $\frac{2x}{3}$.
+2. At the red house she sells 2 more, leaving $\frac{2x}{3} - 2$.
+3. At the orange-blue house she sells half of what remains, keeping half. So the amount left is $\frac{1}{2}\left(\frac{2x}{3} - 2\right) = 5$.
+
+Solving: $\frac{2x}{3} - 2 = 10$, so $\frac{2x}{3} = 12$, and $x = 18$.
+
+Check: 18 → sells 6 (leaves 12) → sells 2 (leaves 10) → sells 5 (leaves 5). ✓
+
+Answer: 18"
+yor,low,12,max,13.0,13.0,1,2169,272,end_turn,"**Yearly figures:**
+- Revenue from 7 oranges at $1.5 each: 7 × 1.5 = $10.50
+- Upkeep (water and feed): $3
+- Net gain per year: 10.50 − 3 = $7.50
+
+**Total position after n years:** He has spent $90 to plant the tree, and each year nets $7.50, so his total is 7.5n − 90.
+
+He starts to make money once this is positive:
+7.5n − 90 > 0 → n > 12
+
+At n = 12 he has only broken even (7.5 × 12 = 90), so he has not yet earned anything. Check: after 13 years, the total is 7.5 × 13 − 90 = $7.50 > 0.
+
+So he starts to make a profit in the 13th year.
+
+Answer: 13"
+yor,low,14,off,60.0,60.0,1,207,231,end_turn,"The problem (in Yoruba): In a dance class of 20 students, 20% registered for modern dance, 25% of the remaining registered for jazz, and the rest registered for tap dance. What percentage of all students registered for tap dance?
+
+Step 1: 20% of 20 students = 4 students in modern dance.
+Step 2: Remaining students = 20 − 4 = 16.
+Step 3: 25% of 16 = 4 students in jazz.
+Step 4: Tap dance students = 16 − 4 = 12.
+Step 5: Percentage of all students = 12/20 × 100% = 60%.
+
+Answer: 60"
+yor,low,1,max,3.0,,0,16000,137,max_tokens,
+yor,low,13,high,18.0,18.0,1,1173,222,end_turn,"Jẹ́ kí iye ìkólẹ̀ Melanie jẹ́ x.
+
+1. **Ilé aláwọ̀ ewé:** Ó ta ìdá mẹ́ta, nítorí náà ó kù 2x/3.
+2. **Ilé pupa:** Ó ta 2 sí i, nítorí náà ó kù 2x/3 − 2.
+3. **Ilé aláwọ̀ ọsàn:** Ó ta ààbọ̀ ohun tó kù, ó sì fi ààbọ̀ kan sílẹ̀. Ìkólẹ̀ tó kù ni 5, nítorí náà ààbọ̀ tó kù jẹ́ 5 àti ohun tó kù lápapọ̀ jẹ́ 10.
+
+Nítorí náà 2x/3 − 2 = 10, láti ibi yìí 2x/3 = 12, àti x = 18.
+
+**Ìjẹ́rìí:** 18 → ó ta 6 (ó kù 12) → ó ta 2 (ó kù 10) → ó ta 5 (ó kù 5). ✓
+
+Answer: 18"
+yor,low,14,low,60.0,60.0,1,349,233,end_turn,"Tap dance is 60% of the class.
+
+1. Modern dance: 20% of 20 students = 4 students.
+2. Remaining students: 20 − 4 = 16.
+3. Jazz: 25% of 16 = 4 students.
+4. Tap dance: 16 − 4 = 12 students.
+5. Percentage: 12 / 20 × 100% = 60%.
+
+Answer: 60"
+yor,low,13,max,18.0,18.0,1,1535,222,end_turn,"Let $x$ be the number of vacuum cleaners Melanie started with.
+
+- **Green house:** She sells $\frac{x}{3}$, leaving $\frac{2x}{3}$.
+- **Red house:** She sells 2 more, leaving $\frac{2x}{3} - 2$.
+- **Orange house:** She sells half of what remains, so half is left: $\frac{1}{2}\left(\frac{2x}{3} - 2\right) = \frac{x}{3} - 1$.
+
+She is left with 5, so $\frac{x}{3} - 1 = 5$, which gives $\frac{x}{3} = 6$ and $x = 18$.
+
+Check: 18 − 6 = 12, then 12 − 2 = 10, then 10 − 5 = 5. ✓
+
+Answer: 18"
+yor,low,14,medium,60.0,60.0,1,467,233,end_turn,"Ní kíláásì yìí, 20% àwọn akẹ́kọ̀ọ́ forúkọsílẹ̀ fún ijó òde òní:
+
+- Ijó òde òní: 20% × 20 = 4 akẹ́kọ̀ọ́
+- Àwọn tó kù: 20 − 4 = 16
+
+Nínú àwọn 16 tó kù, 25% forúkọsílẹ̀ fún ijó jáásì:
+
+- Ijó jáásì: 25% × 16 = 4 akẹ́kọ̀ọ́
+- Àwọn tó kù: 16 − 4 = 12
+
+Àwọn tó forúkọsílẹ̀ fún ijó tàka súfèé ni 12 nínú 20 akẹ́kọ̀ọ́, nítorí náà:
+
+12 / 20 = 0.60 = 60%
+
+Answer: 60"
+yor,low,15,off,125.0,125.0,1,225,380,end_turn,"The problem is in Yoruba. Translation: A trader wants to choose between two investment options: jewelry worth $5,000 or electronics worth $8,000. His financial advisor predicts jewelry will rise 2.5% while electronics rise 1.2% in the same month. If the trader wants to earn more at the end of the month by choosing, what is the profit amount from this choice?
+
+Jewelry gain: 5,000 × 0.025 = $125
+Electronics gain: 8,000 × 0.012 = $96
+
+The better choice is jewelry, which yields $125 more... but the question asks for the profit amount from the choice, which is the gain from the chosen option: $125.
+
+Answer: 125"
+yor,low,14,high,60.0,60.0,1,453,233,end_turn,"Pẹ̀lú àpapọ̀ 20 akẹ́kọ̀ọ́:
+
+1. **Ijó òde òní (modern):** 20% of 20 = 4 akẹ́kọ̀ọ́. Àwọn tókù: 20 − 4 = 16.
+2. **Ijó jáásì (jazz):** 25% of 16 = 4 akẹ́kọ̀ọ́. Àwọn tókù: 16 − 4 = 12.
+3. **Ijó tàka súfèé (tap):** 12 akẹ́kọ̀ọ́ wà nínú rẹ̀.
+
+Ìpín tí ó wà nínú ọgọ́rùn-ún fún ijó tàka súfèé: (12 / 20) × 100% = 60%.
+
+Answer: 60"
+yor,low,14,max,60.0,60.0,1,811,233,end_turn,"**Solution:**
+
+1. **Modern dance:** 20% of 20 students = 0.20 × 20 = 4 students. This leaves 20 − 4 = 16 students.
+2. **Jazz dance:** 25% of the remaining 16 students = 0.25 × 16 = 4 students. This leaves 16 − 4 = 12 students.
+3. **Tap dance:** The remaining 12 students chose tap dance.
+4. **Percentage:** 12 ÷ 20 = 0.60, which is 60% of all students.
+
+Answer: 60"
+yor,low,15,medium,125.0,125.0,1,450,382,end_turn,"**Ìdáhùn:** Ó yẹ kí oníṣòwò náà yan ẹ̀ṣọ́, èrè rẹ̀ yóò sì jẹ́ **$125**.
+
+**Ẹ̀ṣọ́ (iye $5,000, ó ń lọ sókè 2.5%):**
+5,000 × 0.025 = $125
+
+**Àwọn ohun èlò tó ń loná (iye $8,000, ó ń lọ sókè 1.2%):**
+8,000 × 0.012 = $96
+
+Ẹ̀ṣọ́ ló mú èrè tó pọ̀ jù, $125 dípò $96.
+
+Answer: 125"
+yor,low,15,high,125.0,125.0,1,512,382,end_turn,"**Ìdáhùn:** Oníṣòwò náà yẹ kí ó yan ẹ̀ṣọ́, èrè rẹ̀ yóò sì jẹ́ $125.
+
+**Ìṣirò:**
+
+- **Ẹ̀ṣọ́:** $5,000 × 2.5% = $125
+- **Àwọn ohun èlò tó ń loná:** $8,000 × 1.2% = $96
+
+Ẹ̀ṣọ́ ń mú èrè tó pọ̀ jù, $125 dípò $96.
+
+Answer: 125"
+yor,low,15,low,125.0,125.0,1,543,382,end_turn,"Ọjà ẹ̀ṣọ́ (jewelry) yóò mú èrè tó pọ̀ ju ọjà ohun èlò lọ.
+
+- **Ẹ̀ṣọ́:** $5,000 × 2.5% = $5,000 × 0.025 = **$125**
+- **Ohun èlò tó ń loná:** $8,000 × 1.2% = $8,000 × 0.012 = **$96**
+
+Nítorí náà, yíyan ẹ̀ṣọ́ yóò fún oníṣòwò ní èrè $125 ní ìparí oṣù, nígbà tí ohun èlò yóò fún $96. Ìyàtọ̀ láàárín wọn jẹ́ $29.
+
+Answer: 125"
+yor,low,16,off,230.0,230.0,1,110,252,end_turn,"The problem (translated from Yoruba): Two trains leave San Rafael at the same time. They travel west, and both cover 80 miles. The next day, they travel north, covering 150 miles. What is the total distance each train covered over the two days?
+
+Each train: 80 miles west + 150 miles north = 230 miles.
+
+Answer: 230"
+yor,low,16,low,230.0,230.0,1,365,254,end_turn,"Each train travels 80 miles west on the first day and then 150 miles north on the second day. The distance each train covers over the two days is the sum of these legs:
+
+80 + 150 = 230 miles
+
+Each train covers 230 miles in total.
+
+Answer: 230"
+yor,low,16,medium,230.0,230.0,1,531,254,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the second day. The distance each train covers over the two days is the total of these legs:
+
+80 + 150 = 230 miles
+
+(This is the distance travelled along the route. The straight-line distance from San Rafael would be √(80² + 150²) = 170 miles, but the question asks for the distance covered.)
+
+Answer: 230"
+yor,low,17,off,57500.0,57500.0,1,167,255,end_turn,"Jill earns $20 per hour as a teacher (kọ́mọ) and $30 per hour as a coach/trainer (olùkọ́ni àwọn aṣekóríyá).
+
+Weekly earnings:
+- Teaching: 35 hours × $20 = $700
+- Coaching: 15 hours × $30 = $450
+- Total per week: $700 + $450 = $1,150
+
+Annual earnings (50 weeks):
+$1,150 × 50 = $57,500
+
+Answer: 57500"
+yor,low,16,high,230.0,230.0,1,1173,254,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the second day.
+
+Total distance for each train: 80 + 150 = 230 miles.
+
+(The trains end up 170 miles apart, since √(80² + 150²) = 170, but the question asks for the distance each train covered.)
+
+Answer: 230"
+yor,low,17,low,57500.0,57500.0,1,424,257,end_turn,"Jill ń gba owó lórí iṣẹ́ méjèèjì lọ́sẹ̀ kan:
+
+- Ẹ̀kọ́ àwọn ọmọdé: 35 wákàtí × $20 = $700
+- Ìkọ́ni àwọn aṣekóríyá: 15 wákàtí × $30 = $450
+
+Owó lọ́sẹ̀ kan: $700 + $450 = $1,150
+
+Owó lọ́dún (ọ̀sẹ̀ 50): $1,150 × 50 = $57,500
+
+Answer: 57500"
+yor,low,17,medium,57500.0,57500.0,1,446,257,end_turn,"Jill's weekly earnings are:
+
+- Teaching: 35 hours × $20 = $700
+- Coaching cheerleaders: 15 hours × $30 = $450
+- Total per week: $700 + $450 = $1,150
+
+Over 50 working weeks in a year: $1,150 × 50 = $57,500.
+
+Answer: 57500"
+yor,low,17,high,57500.0,57500.0,1,835,257,end_turn,"Jill gba owó lórí iṣẹ́ méjèèjì, nítorí náà a ṣírò owó ọ̀sẹ̀ kọ̀ọ̀kan, lẹ́yìn náà a ṣe ìsodipúpọ̀ rẹ̀ pẹ̀lú iye ọ̀sẹ̀ tó ń ṣiṣẹ́ lọ́dún.
+
+- **Olùkọ́ (kíkọ́ àwọn ọmọdé):** wákàtí 35 ní ọ̀sẹ̀ kan × $20 = $700 ní ọ̀sẹ̀ kan
+- **Olùkọ́ni àwọn aṣekóríyá:** wákàtí 15 ní ọ̀sẹ̀ kan × $30 = $450 ní ọ̀sẹ̀ kan
+- **Àpapọ̀ ní ọ̀sẹ̀ kan:** $700 + $450 = $1,150
+- **Àpapọ̀ lọ́dún:** $1,150 × 50 ọ̀sẹ̀ = $57,500
+
+Answer: 57500"
+yor,low,16,max,230.0,230.0,1,2244,254,end_turn,"Each train travels the same route, so the calculation is the same for both.
+
+- **Day 1:** Each train travels 80 miles west.
+- **Day 2:** Each train travels 150 miles north.
+
+Total distance for each train: 80 + 150 = 230 miles.
+
+Answer: 230"
+yor,low,18,off,7.0,7.0,1,114,132,end_turn,"Claire makes an omelet with 3 eggs each morning for breakfast. How many dozen eggs will she eat in 4 weeks?
+
+Eggs per week: 3 × 7 = 21
+Eggs in 4 weeks: 21 × 4 = 84
+Dozens: 84 ÷ 12 = 7
+
+Answer: 7"
+yor,low,15,max,125.0,125.0,1,3000,382,end_turn,"**Ojútùú:**
+
+- **Ẹ̀ṣọ́ (jewelry):** Ìdàgbàsókè 2.5% lórí $5,000 ni
+ $5,000 × 0.025 = **$125**
+
+- **Àwọn ohun èlò tó ń loná (electronics):** Ìdàgbàsókè 1.2% lórí $8,000 ni
+ $8,000 × 0.012 = **$96**
+
+Ẹ̀ṣọ́ ló ní èrè tó pọ̀ jù ($125 ju $96 lọ), nítorí náà yíyan ẹ̀ṣọ́ ló máa mú èrè tó pọ̀ jù wá ní ìparí oṣù náà. Èrè náà yóò jẹ́ $125.
+
+Answer: 125"
+yor,low,18,low,7.0,7.0,1,137,134,end_turn,"The problem (in Yoruba) says: Claire makes a 3-egg omelet every morning for breakfast. How many dozens of eggs will she eat in 4 weeks?
+
+Eggs per week: 3 × 7 = 21 eggs.
+Eggs in 4 weeks: 21 × 4 = 84 eggs.
+Dozens: 84 ÷ 12 = 7.
+
+Answer: 7"
+yor,low,18,high,7.0,7.0,1,216,134,end_turn,"Claire eats 3 eggs each morning, so in one week she eats 3 × 7 = 21 eggs. Over 4 weeks she eats 21 × 4 = 84 eggs.
+
+Since one dozen is 12 eggs, 84 ÷ 12 = 7 dozen.
+
+Answer: 7"
+yor,low,18,medium,7.0,7.0,1,306,134,end_turn,"Claire ń jẹ ẹyin 3 lójoojúmọ́, nítorí náà:
+
+- Ẹyin ní ọ̀sẹ̀ kan: 3 × 7 = 21
+- Ẹyin ní ọ̀sẹ̀ 4: 21 × 4 = 84
+
+Ẹyin dọ́sínì kan jẹ́ 12, nítorí náà: 84 ÷ 12 = 7
+
+Ó máa jẹ ẹyin dọ́sínì 7 ní ọ̀sẹ̀ 4.
+
+Answer: 7"
+yor,low,17,max,57500.0,57500.0,1,1260,257,end_turn,"**Weekly earnings:**
+- Teaching: 35 hours × $20/hour = $700
+- Coaching: 15 hours × $30/hour = $450
+- Total per week: $700 + $450 = $1,150
+
+**Annual earnings:**
+$1,150 per week × 50 weeks = $57,500
+
+Answer: 57500"
+yor,low,19,off,6.0,6.0,1,231,234,end_turn,"Marisa has a 12-mile hike. She spent 1 hour walking the first 4 miles, then another hour walking the next 2 miles. She wants her average speed for the whole hike to be 4 miles per hour. What speed does she need for the remaining distance?
+
+Total distance: 12 miles. Target average speed: 4 mph, so total time = 12/4 = 3 hours.
+
+Time used: 2 hours. Miles covered: 4 + 2 = 6 miles.
+
+Remaining distance: 12 − 6 = 6 miles.
+Remaining time: 3 − 2 = 1 hour.
+
+Required speed: 6 miles / 1 hour = 6 mph.
+
+Answer: 6"
+yor,low,18,max,7.0,7.0,1,571,134,end_turn,"Claire eats 3 eggs each morning, so she eats 3 × 7 = 21 eggs per week.
+
+In 4 weeks she eats 21 × 4 = 84 eggs.
+
+One dozen is 12 eggs, so 84 ÷ 12 = 7 dozen.
+
+Answer: 7"
+yor,low,19,medium,6.0,6.0,1,437,236,end_turn,"Marisa's hike is 12 miles, and she wants an average speed of 4 miles per hour for the whole trip.
+
+1. **Total time needed:** 12 miles ÷ 4 mph = 3 hours.
+2. **Time and distance so far:** She spent 1 hour on the first 4 miles and another hour on the next 2 miles, so she has covered 6 miles in 2 hours.
+3. **Remaining distance:** 12 − 6 = 6 miles.
+4. **Remaining time:** 3 − 2 = 1 hour.
+5. **Required speed for the rest:** 6 miles ÷ 1 hour = 6 mph.
+
+She needs to walk the remaining 6 miles at 6 miles per hour.
+
+Answer: 6"
+yor,low,19,low,6.0,6.0,1,612,236,end_turn,"**Ìdáhùn: 6 máìlì fún wákàtí kan**
+
+1. Àpapọ̀ ìjìnnà: 12 máìlì. Láti ní ìyára àpapọ̀ 4 máìlì fún wákàtí, àkókò gbogbo rẹ̀ gbọ́dọ̀ jẹ́ 12 ÷ 4 = 3 wákàtí.
+2. Àkókò tí ó ti lò: 1 wákàtí fún máìlì 4 àkọ́kọ́ + 1 wákàtí fún máìlì 2 tó tẹ̀lé e = 2 wákàtí, ó sì ti rin máìlì 6.
+3. Àkókò tó kù: 3 − 2 = 1 wákàtí.
+4. Ìjìnnà tó kù: 12 − 6 = 6 máìlì.
+5. Ìyára tó nílò fún ìjìnnà tó kù: 6 máìlì ÷ 1 wákàtí = 6 máìlì fún wákàtí kan.
+
+Answer: 6"
+amh,low,0,off,18.0,18.0,1,111,265,end_turn,"Janet's ducks lay 16 eggs per day.
+She eats 3 for breakfast and bakes muffins with 4, so she uses 3 + 4 = 7 eggs.
+Remaining eggs: 16 − 7 = 9.
+She sells them at $2 each: 9 × 2 = $18.
+
+Answer: 18"
+yor,low,19,high,6.0,6.0,1,668,236,end_turn,"Marisa's trail is 12 miles long. So far she has covered 4 + 2 = 6 miles in 1 + 1 = 2 hours, leaving 6 miles.
+
+For an average speed of 4 mph over the whole 12-mile trail, the total time must be 12 ÷ 4 = 3 hours. She has used 2 hours, so she has 1 hour left.
+
+To cover the remaining 6 miles in 1 hour, she needs a speed of 6 ÷ 1 = 6 mph.
+
+Answer: 6"
+amh,low,0,low,18.0,18.0,1,317,267,end_turn,"ጃኔት በቀን 16 እንቁላል ትጥላለች።
+
+- ለቁርስ የምትበላው: 3 እንቁላል
+- ለማፊን የምትጠቀመው: 4 እንቁላል
+- የቀረው: 16 − 3 − 4 = 9 እንቁላል
+
+በአርሶ አደሮች ገበያ በአንድ እንቁላል 2 ዶላር ስትሸጥ የምታገኘው:
+
+9 × 2 = 18 ዶላር
+
+Answer: 18"
+amh,low,0,high,18.0,18.0,1,265,267,end_turn,"Janet's ducks lay 16 eggs per day.
+
+- She eats 3 for breakfast: 16 − 3 = 13 left.
+- She bakes muffins with 4: 13 − 4 = 9 left.
+- She sells the remaining 9 eggs at $2 each: 9 × 2 = $18.
+
+Answer: 18"
+amh,low,0,medium,18.0,18.0,1,368,267,end_turn,"ጃኔት በቀን 16 እንቁላል ትጥላለች።
+
+- ለቁርስ የምትበላው: 3 እንቁላል
+- ለማፊን የምትጠቀመው: 4 እንቁላል
+- ቀሪው: 16 − 3 − 4 = 9 እንቁላል
+
+በአርሶ አደሮች ገበያ በእንቁላል 2 ዶላር ስትሸጥ በየቀኑ የምታገኘው:
+
+9 × 2 = 18 ዶላር
+
+Answer: 18"
+amh,low,1,off,3.0,3.0,1,93,120,end_turn,"The problem says: A dress takes 2 bolts of blue fabric and half that much white fabric. How many bolts in total?
+
+Blue: 2 bolts. White: half of 2 = 1 bolt. Total: 2 + 1 = 3 bolts.
+
+Answer: 3"
+amh,low,1,low,3.0,3.0,1,189,122,end_turn,"The dress uses 2 bolts of blue cloth. It uses half that amount of white cloth, which is 2 ÷ 2 = 1 bolt.
+
+Total: 2 + 1 = 3 bolts.
+
+Answer: 3"
+amh,low,1,medium,3.0,3.0,1,266,122,end_turn,"ሰማያዊ ድር 2 ብሎን ነው። ነጭ ድሩ ከሰማያዊው ግማሽ ያህል ስለሆነ፣ 2 ÷ 2 = 1 ብሎን ነው።
+
+በጠቅላላው፡ 2 + 1 = 3 ብሎን።
+
+Answer: 3"
+amh,low,0,max,18.0,18.0,1,656,267,end_turn,"ጃኔት በቀን 16 እንቁላል ትጥላለች።
+
+- ለቁርስ የምትበላው: 3 እንቁላል
+- ለማፊን የምትጠቀምበት: 4 እንቁላል
+- ቀሪ እንቁላል: 16 − 3 − 4 = 9
+
+ቀሪዎቹን 9 እንቁላሎች በእያንዳንዳቸው 2 ዶላር ትሸጣለች፤ ስለዚህ በየቀኑ የምታገኘው ገቢ 9 × 2 = 18 ዶላር ነው።
+
+Answer: 18"
+amh,low,1,high,3.0,3.0,1,303,122,end_turn,"**ትርጉም፡** ቀሚሱ 2 ብሎን ሰማያዊ ድር ይወስዳል። ነጭ ድሩ ደግሞ ከሰማያዊው ግማሽ ያህል ነው።
+
+- ሰማያዊ: 2 ብሎን
+- ነጭ: 2 ÷ 2 = 1 ብሎን
+- ጠቅላላ: 2 + 1 = 3 ብሎን
+
+Answer: 3"
+amh,low,2,off,70000.0,70000.0,1,204,159,end_turn,"The problem (translated from Amharic): Josh decided to flip a house. He bought the house for $80,000 and spent $50,000 on repairs. This increased the value of the house by 150%. How much profit did he make?
+
+Interpretation: The increase in value is 150% of the original purchase price? Or of the total cost? Let's take the standard reading: the value increased by 150% of the original price $80,000, so the new value is 80,000 × 2.5 = $200,000.
+
+Total cost = 80,000 + 50,000 = $130,000.
+
+Profit = 200,000 − 130,000 = $70,000.
+
+Answer: 70000"
+amh,low,1,max,3.0,3.0,1,553,122,end_turn,"The dress uses 2 bolts of blue cloth. The white cloth is half that amount, so it uses 2 ÷ 2 = 1 bolt. The total is 2 + 1 = 3 bolts.
+
+Answer: 3"
+yor,low,19,max,6.0,6.0,1,2411,236,end_turn,"Marisa needs to walk the remaining distance at **6 miles per hour**.
+
+1. **Total time for the goal:** A 12-mile hike at an average of 4 mph takes 12 ÷ 4 = 3 hours.
+2. **Time and distance so far:** She covered 4 miles in 1 hour and 2 miles in 1 hour, so she has used 2 hours and covered 6 miles.
+3. **Remaining distance and time:** 12 − 6 = 6 miles remain, and 3 − 2 = 1 hour is left.
+4. **Required speed:** 6 miles ÷ 1 hour = 6 mph.
+
+Answer: 6"
+amh,low,2,low,70000.0,70000.0,1,442,161,end_turn,"**Solution:**
+
+1. **Original value of the house:** $80,000
+2. **Increase in value:** 150% of $80,000 = 1.5 × $80,000 = $120,000
+3. **New value after repairs:** $80,000 + $120,000 = $200,000
+4. **Total cost:** $80,000 (purchase) + $50,000 (repairs) = $130,000
+5. **Profit:** $200,000 − $130,000 = $70,000
+
+Josh made a profit of $70,000.
+
+Answer: 70000"
+amh,low,2,medium,70000.0,70000.0,1,395,161,end_turn,"Josh's total cost is the purchase price plus repairs: $80,000 + $50,000 = $130,000.
+
+The repairs raised the house's value by 150% of its original price: $80,000 × 1.5 = $120,000. The new value is $80,000 + $120,000 = $200,000.
+
+His profit is the sale value minus his total cost: $200,000 − $130,000 = $70,000.
+
+This assumes he sold the house at its new value of $200,000.
+
+Answer: 70000"
+amh,low,3,off,540.0,540.0,1,76,153,end_turn,"James runs 3 sprints per time, 3 times a week, each sprint 60 meters.
+
+Total sprints per week: 3 × 3 = 9
+Total distance: 9 × 60 = 540 meters
+
+Answer: 540"
+amh,low,3,low,540.0,540.0,1,108,155,end_turn,"The problem (in Amharic) says: James decides to run 3 sprints 3 times a week. He runs 60 meters each sprint. How many meters does he run in a week?
+
+Number of sprints per week: 3 × 3 = 9
+Distance: 9 × 60 = 540 meters
+
+Answer: 540
+
+Answer: 540"
+amh,low,2,high,70000.0,70000.0,1,394,161,end_turn,"Josh's total cost is the purchase price plus repairs: $80,000 + $50,000 = $130,000.
+
+The repairs raised the value by 150% of the original purchase price: 1.5 × $80,000 = $120,000. So the house is now worth $80,000 + $120,000 = $200,000.
+
+His profit is the sale value minus his total cost: $200,000 − $130,000 = $70,000.
+
+This assumes the 150% increase is measured against the original $80,000 price, which is the standard reading of this problem.
+
+Answer: 70000"
+amh,low,3,medium,540.0,540.0,1,161,155,end_turn,"James runs 3 sprints per session, 3 sessions per week, and 60 meters per sprint.
+
+Total distance = 3 × 3 × 60 = 540 meters.
+
+Answer: 540"
+amh,low,3,high,540.0,540.0,1,276,155,end_turn,"ጄምስ በሳምንት 3 ጊዜ ይሮጣል፤ በእያንዳንዱ ጊዜ 3 ስፕሪንቶችን ያደርጋል፣ እያንዳንዱ ስፕሪንት 60 ሜትር ነው።
+
+በሳምንት የሚሮጠው በአጠቃላይ ርቀት፦
+
+3 ጊዜ × 3 ስፕሪንት × 60 ሜትር = 540 ሜትር
+
+Answer: 540"
+amh,low,2,max,70000.0,70000.0,1,846,161,end_turn,"**Solution:**
+
+- Purchase price: $80,000
+- Repair cost: $50,000
+- Total cost: $80,000 + $50,000 = $130,000
+
+The repairs raised the house's value by 150% of the original value of $80,000:
+- Increase in value: 1.5 × $80,000 = $120,000
+- New value: $80,000 + $120,000 = $200,000
+
+Profit = selling value − total cost = $200,000 − $130,000 = $70,000
+
+Answer: 70000"
+amh,low,4,off,20.0,20.0,1,120,422,end_turn,"Each chicken gets 3 cups per day, so 20 chickens need 20 × 3 = 60 cups per day.
+
+Morning feed: 15 cups. Afternoon feed: 25 cups. Total given so far: 15 + 25 = 40 cups.
+
+Remaining for the final meal: 60 − 40 = 20 cups.
+
+Answer: 20"
+amh,low,3,max,540.0,540.0,1,462,155,end_turn,"James runs 3 sprints in each session and has 3 sessions per week, so he runs 3 × 3 = 9 sprints per week. Each sprint is 60 meters, so the weekly total is 9 × 60 = 540 meters.
+
+Answer: 540"
+amh,low,4,low,20.0,20.0,1,221,424,end_turn,"Wendi's flock has 20 chickens, and each chicken gets 3 cups of feed per day, so the daily total is 20 × 3 = 60 cups.
+
+She gives 15 cups in the morning and 25 cups in the afternoon, which is 15 + 25 = 40 cups.
+
+The final meal therefore needs 60 − 40 = 20 cups.
+
+Answer: 20"
+amh,low,4,medium,20.0,20.0,1,249,424,end_turn,"Wendi has 20 chickens, and each gets 3 cups of feed per day, so the daily total is 20 × 3 = 60 cups.
+
+She gives 15 cups in the morning and 25 cups in the afternoon, which is 15 + 25 = 40 cups.
+
+The final meal needs the rest: 60 − 40 = 20 cups.
+
+Answer: 20"
+amh,low,5,off,64.0,64.0,1,79,230,end_turn,"Each pair of glasses costs 5 + 0.6×5 = 5 + 3 = 8 dollars.
+
+16 glasses form 8 pairs, so the total is 8 × 8 = 64 dollars.
+
+Answer: 64"
+amh,low,4,high,20.0,20.0,1,437,424,end_turn,"በየቀኑ እያንዳንዷ ዶሮ 3 ኩባያ መኖ ትበላለች። ዌንዲ 20 ዶሮዎች ስላሏት, በቀን የሚያስፈልጋት ጠቅላላ መኖ:
+
+3 × 20 = 60 ኩባያ
+
+ከዚህ ውስጥ ቀድሞ የተሰጠው:
+
+- በማለዳ: 15 ኩባያ
+- ከሰአት በኋላ: 25 ኩባያ
+- ድምር: 15 + 25 = 40 ኩባያ
+
+ለመጨረሻው ምግብ የሚቀረው:
+
+60 − 40 = 20 ኩባያ
+
+Answer: 20"
+amh,low,5,low,64.0,64.0,1,232,232,end_turn,"Kyler buys 16 glasses, which form 8 pairs. In each pair, the first glass costs $5 and the second costs 60% of $5, which is $3. So each pair costs $5 + $3 = $8.
+
+For 8 pairs, the total is 8 × $8 = $64.
+
+Answer: 64"
+amh,low,5,medium,64.0,64.0,1,245,232,end_turn,"Kyler buys 16 glasses. Every second glass costs 60% of $5, which is $3, and the other glasses cost the full $5.
+
+- **Full-price glasses:** 8 glasses × $5 = $40
+- **Discounted glasses:** 8 glasses × $3 = $24
+
+**Total:** $40 + $24 = $64
+
+Answer: 64"
+amh,low,4,max,20.0,20.0,1,797,424,end_turn,"Each chicken gets 3 cups a day, so the flock of 20 needs 20 × 3 = 60 cups in total.
+
+The morning and afternoon meals provide 15 + 25 = 40 cups.
+
+The final meal needs 60 − 40 = 20 cups.
+
+Answer: 20"
+amh,low,6,off,260.0,260.0,1,98,188,end_turn,"Seattle has 20 sheep.
+Charleston has 4 times Seattle: 4 × 20 = 80 sheep.
+Toulouse has twice Charleston: 2 × 80 = 160 sheep.
+
+Total: 20 + 80 + 160 = 260
+
+Answer: 260"
+amh,low,5,high,64.0,64.0,1,327,232,end_turn,"Kyler pays **$64**.
+
+Every second glass costs 60% of $5, which is $3. Of the 16 glasses, 8 are full price and 8 are discounted:
+
+- Full-price glasses: 8 × $5 = $40
+- Discounted glasses: 8 × $3 = $24
+- Total: $40 + $24 = $64
+
+Answer: 64"
+amh,low,6,low,260.0,260.0,1,229,190,end_turn,"Seattle has 20 sheep.
+
+- Charleston has 4 times as many as Seattle: 4 × 20 = 80 sheep.
+- Toulouse has twice as many as Charleston: 2 × 80 = 160 sheep.
+
+Total: 20 + 80 + 160 = 260 sheep.
+
+Answer: 260"
+amh,low,5,max,64.0,64.0,1,482,232,end_turn,"Kyler buys 16 glasses, which form 8 pairs. In each pair, the first glass costs $5 and the second costs 60% of $5, which is $3. So each pair costs $5 + $3 = $8.
+
+For 8 pairs: 8 × $8 = $64.
+
+Answer: 64"
+amh,low,6,medium,260.0,260.0,1,240,190,end_turn,"Seattle has 20 sheep.
+
+- Charleston has 4 times as many as Seattle: 4 × 20 = 80 sheep.
+- Toulouse has twice as many as Charleston: 2 × 80 = 160 sheep.
+
+Together: 20 + 80 + 160 = 260 sheep.
+
+Answer: 260"
+amh,low,6,high,260.0,260.0,1,262,190,end_turn,"Seattle has 20 sheep.
+
+- Charleston has 4 times as many as Seattle: 4 × 20 = 80 sheep.
+- Toulouse has twice as many as Charleston: 2 × 80 = 160 sheep.
+- Together: 160 + 80 + 20 = 260 sheep.
+
+Answer: 260"
+amh,low,7,off,160.0,160.0,1,230,286,end_turn,"Carla is downloading a 200 GB file. Normally she downloads at 2 GB/min. At 40% progress, Windows Update forces a restart, which takes 20 minutes. Then she must restart the download from the beginning.
+
+Step 1: Time to reach 40% before the restart.
+40% of 200 GB = 80 GB.
+80 GB ÷ 2 GB/min = 40 minutes.
+
+Step 2: Restart downtime.
+20 minutes.
+
+Step 3: Full download from the beginning (no interruption now).
+200 GB ÷ 2 GB/min = 100 minutes.
+
+Total time:
+40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+amh,low,6,max,260.0,260.0,1,499,190,end_turn,"Seattle has 20 sheep.
+
+- **Charleston:** 4 × 20 = 80 sheep
+- **Toulouse:** 2 × 80 = 160 sheep
+
+Together: 160 + 80 + 20 = 260 sheep.
+
+Answer: 260"
+amh,low,7,low,160.0,160.0,1,440,288,end_turn,"**Solution:**
+
+1. **Progress before the restart:** 40% of 200 GB is 80 GB. At 2 GB/min, this takes 80 ÷ 2 = 40 minutes.
+2. **Restart:** Windows takes 20 minutes to install the update.
+3. **Full download after the restart:** Carla starts over from the beginning, so she downloads all 200 GB. At 2 GB/min, this takes 200 ÷ 2 = 100 minutes.
+
+**Total time:** 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+amh,low,7,medium,160.0,160.0,1,551,288,end_turn,"ካርላ 40% ያወረደችው ፋይል 0.4 × 200 = 80 ጊባ ነው።
+
+1. **ከመጀመሪያው እስከ መቋረጡ:** 80 ጊባ ÷ 2 ጊባ/ደቂቃ = 40 ደቂቃ
+2. **ዳግም ማስጀመሪያ:** 20 ደቂቃ
+3. **ከመጀመሪያው እንደገና ማውረድ:** 200 ጊባ ÷ 2 ጊባ/ደቂቃ = 100 ደቂቃ
+
+ጠቅላላ ጊዜ = 40 + 20 + 100 = 160 ደቂቃ
+
+Answer: 160"
+amh,low,8,off,45.0,45.0,1,263,434,end_turn,"Let's work through the problem step by step.
+
+**Outbound trip:** John drives 3 hours at 60 mph.
+Distance = 3 × 60 = 180 miles from home.
+
+**Return trip (4 hours total):**
+- First 2 hours: stuck in traffic, so 0 miles of progress.
+- Next 0.5 hours at 30 mph: 0.5 × 30 = 15 miles closer to home.
+- Remaining time: 4 − 2 − 0.5 = 1.5 hours at 80 mph: 1.5 × 80 = 120 miles closer to home.
+
+Total distance covered toward home during the return: 15 + 120 = 135 miles.
+
+**Distance from home at the end of the 4 hours:**
+180 − 135 = 45 miles.
+
+Answer: 45"
+amh,low,7,high,160.0,160.0,1,675,288,end_turn,"ካርላ ፋይሉን ለማውረድ የሚወስደው ጊዜ **160 ደቂቃ** ነው።
+
+1. **ወደ 40% እስኪደርስ:** 40% የ200 ጊባ = 80 ጊባ። በ2 ጊባ/ደቂቃ ፍጥነት፣ 80 ÷ 2 = **40 ደቂቃ**።
+2. **ዳግም ማስጀመር:** **20 ደቂቃ**።
+3. **ከመጀመሪያው እንደገና ማውረድ:** 200 ÷ 2 = **100 ደቂቃ**።
+
+ጠቅላላ ጊዜ፡ 40 + 20 + 100 = 160 ደቂቃ።
+
+Answer: 160"
+amh,low,8,medium,45.0,45.0,1,556,436,end_turn,"John is 180 miles from home after the first 3 hours (3 × 60). On the return trip, over the 4-hour window:
+
+- **First 2 hours (stopped in traffic):** 0 miles of progress.
+- **Next 0.5 hours at 30 mph:** 0.5 × 30 = 15 miles.
+- **Remaining 1.5 hours at 80 mph:** 1.5 × 80 = 120 miles.
+
+Total progress toward home: 15 + 120 = 135 miles.
+
+Distance from home at the end of the 4 hours: 180 − 135 = 45 miles.
+
+Answer: 45"
+amh,low,8,low,45.0,45.0,1,777,436,end_turn,"**Solution**
+
+John's distance from home after the first 3 hours: 60 mph × 3 h = **180 miles**.
+
+Then he drives back toward home over the next 4 hours:
+
+- **First 2 hours:** stuck in traffic, so he covers 0 miles.
+- **Next 0.5 hours:** at 30 mph, covering 30 × 0.5 = **15 miles** toward home.
+- **Remaining 1.5 hours** (4 − 2 − 0.5): at 80 mph, covering 80 × 1.5 = **120 miles** toward home.
+
+Total distance covered toward home: 15 + 120 = 135 miles.
+
+Distance from home at the end of the 4 hours: 180 − 135 = **45 miles**.
+
+He has not yet reached home, since 135 miles is less than 180 miles.
+
+Answer: 45"
+amh,low,9,off,460.0,460.0,1,163,276,end_turn,"The problem (translated): Eliza earns $10 per hour for the first 40 hours each week. She also receives overtime pay at 1.2 times her regular hourly rate for additional hours. If she worked 45 hours this week, what is her earnings this week?
+
+Regular pay: 40 × $10 = $400
+Overtime rate: 1.2 × $10 = $12 per hour
+Overtime pay: 5 × $12 = $60
+
+Total: $400 + $60 = $460
+
+Answer: 460"
+amh,low,8,high,45.0,45.0,1,946,436,end_turn,"**Solution:**
+
+1. **Distance from home after the first trip:** 3 hours × 60 mph = 180 miles.
+
+2. **Return trip (4 hours total):**
+   - Traffic jam, 2 hours at 0 mph: 0 miles.
+   - Next 0.5 hours at 30 mph: 0.5 × 30 = 15 miles.
+   - Remaining time, 4 − 2 − 0.5 = 1.5 hours at 80 mph: 1.5 × 80 = 120 miles.
+
+3. **Total progress toward home:** 0 + 15 + 120 = 135 miles.
+
+4. **Distance from home at the end of the 4 hours:** 180 − 135 = 45 miles.
+
+Answer: 45"
+amh,low,7,max,160.0,160.0,1,1590,288,end_turn,"**ጠቅላላ ጊዜው 160 ደቂቃ ነው።**
+
+1. **ከመቋረጡ በፊት የወረደው ክፍል:** 40% ከ 200 ጊባ = 0.4 × 200 = 80 ጊባ። በ2 ጊባ/ደቂቃ ፍጥነት ይህ 80 ÷ 2 = **40 ደቂቃ** ይወስዳል።
+2. **ዳግም ማስጀመር:** **20 ደቂቃ**።
+3. **ከመጀመሪያው እንደገና ማውረድ:** መላው 200 ጊባ በ2 ጊባ/ደቂቃ 200 ÷ 2 = **100 ደቂቃ** ይወስዳል።
+
+ጠቅላላ ጊዜ = 40 + 20 + 100 = 160 ደቂቃ።
+
+Answer: 160"
+amh,low,9,low,460.0,460.0,1,559,278,end_turn,"**ገቢዋ 460 ዶላር ነው።**
+
+- **መደበኛ ሰዓታት (የመጀመሪያዎቹ 40):** 40 × $10 = $400
+- **ትርፍ ሰዓት (45 − 40 = 5 ሰዓት):** የትርፍ ሰዓት ተመን = 1.2 × $10 = $12 በሰዓት, so 5 × $12 = $60
+
+ጠቅላላ ገቢ = $400 + $60 = $460
+
+Answer: 460"
+amh,low,9,medium,460.0,460.0,1,758,278,end_turn,"**ገቢዋን ማስላት:**
+
+1. **መደበኛ ሰዓታት (የመጀመሪያዎቹ 40 ሰዓታት):**
+ 40 × 10 ዶላር = 400 ዶላር
+
+2. **ትርፍ ሰዓት (45 − 40 = 5 ሰዓታት):**
+ ትርፍ ሰዓት በሰዓት የሚከፈለው ክፍያ = 1.2 × 10 = 12 ዶላር
+ 5 × 12 ዶላር = 60 ዶላር
+
+3. **ጠቅላላ ገቢ:**
+ 400 + 60 = 460 ዶላር
+
+ይህ ሳምንት ገቢዋ 460 ዶላር ነው።
+
+Answer: 460"
+amh,low,9,high,460.0,460.0,1,708,278,end_turn,"ኤሊዛ የ45 ሰዓታት ስራ ለ40 ሰዓታት መደበኛ ክፍያ እና ለ5 ሰዓታት የትርፍ ሰዓት ክፍያ ታገኛለች።
+
+1. **መደበኛ ክፍያ (የመጀመሪያዎቹ 40 ሰዓታት):**
+ 40 × 10 ዶላር = 400 ዶላር
+
+2. **የትርፍ ሰዓት ክፍያ:**
+ የትርፍ ሰዓት ተመን = 1.2 × 10 ዶላር = 12 ዶላር በሰዓት
+ 5 × 12 ዶላር = 60 ዶላር
+
+3. **ጠቅላላ ገቢ:**
+ 400 + 60 = 460 ዶላር
+
+Answer: 460"
+amh,low,10,off,366.0,366.0,1,107,211,end_turn,"Month 1: 60 downloads.
+Month 2: three times month 1 → 3 × 60 = 180 downloads.
+Month 3: decreased by 30% from month 2 → 180 × 0.70 = 126 downloads.
+
+Total over three months: 60 + 180 + 126 = 366.
+
+Answer: 366"
+amh,low,8,max,45.0,45.0,1,1827,436,end_turn,"**Step 1: Distance from home after the first leg.**
+He drives 3 hours at 60 mph:
+3 × 60 = 180 miles from home.
+
+**Step 2: Progress toward home during the 4-hour return attempt.**
+- 2 hours stuck in traffic: 0 miles.
+- 0.5 hours at 30 mph: 0.5 × 30 = 15 miles.
+- Remaining time: 4 − 2 − 0.5 = 1.5 hours at 80 mph: 1.5 × 80 = 120 miles.
+
+Total distance covered toward home: 15 + 120 = 135 miles.
+
+**Step 3: Distance from home at the end of the 4 hours.**
+180 − 135 = 45 miles.
+
+Answer: 45"
+amh,low,10,low,366.0,366.0,1,477,213,end_turn,"**ደረጃ 1፡ የሁለተኛው ወር ውርዶች**
+ሁለተኛው ወር ከመጀመሪያው ወር በሦስት እጥፍ ይበልጣል:
+60 × 3 = 180
+
+**ደረጃ 2፡ የሦስተኛው ወር ውርዶች**
+ሦስተኛው ወር ከሁለተኛው ወር በ30% ቀንሷል, ስለዚህ 70% ቀረ:
+180 × 0.7 = 126
+
+**ደረጃ 3፡ ጠቅላላ ውርዶች**
+60 + 180 + 126 = 366
+
+ፕሮግራሙ በሦስት ወሮች ውስጥ 366 ጊዜ ወርዷል።
+
+Answer: 366"
+amh,low,10,high,366.0,366.0,1,469,213,end_turn,"## Solution
+
+**Month 1:** The program had 60 downloads.
+
+**Month 2:** Downloads were three times the first month's count:
+$$60 \times 3 = 180$$
+
+**Month 3:** Downloads dropped by 30% from the second month, so they were 70% of 180:
+$$180 \times 0.7 = 126$$
+
+**Total over three months:**
+$$60 + 180 + 126 = 366$$
+
+Answer: 366"
+amh,low,10,medium,366.0,366.0,1,451,213,end_turn,"**ደረጃ በደረጃ መፍትሄ:**
+
+1. **የመጀመሪያው ወር:** 60 ውርዶች
+2. **ሁለተኛው ወር:** ከመጀመሪያው ወር በሦስት እጥፍ ስለሚበልጥ፣ 3 × 60 = 180 ውርዶች
+3. **ሦስተኛው ወር:** ከሁለተኛው ወር በ30% ቀንሷል፣ ስለዚህ ውርዶቹ 70% ይቀራሉ።
+   70% × 180 = 0.7 × 180 = 126 ውርዶች
+
+**ጠቅላላ ውርዶች በሦስት ወራት:**
+60 + 180 + 126 = 366
+
+Answer: 366"
+amh,low,9,max,460.0,460.0,1,1496,278,end_turn,"**ደረጃ 1፡ መደበኛ ክፍያ (የመጀመሪያዎቹ 40 ሰዓታት)**
+40 ሰዓት × $10 = **$400**
+
+**ደረጃ 2፡ ትርፍ ሰዓት**
+45 − 40 = 5 ሰዓት
+
+**ደረጃ 3፡ የትርፍ ሰዓት ተመን**
+1.2 × $10 = $12 በሰዓት
+
+**ደረጃ 4፡ የትርፍ ሰዓት ክፍያ**
+5 ሰዓት × $12 = **$60**
+
+**ደረጃ 5፡ ጠቅላላ ገቢ**
+$400 + $60 = **$460**
+
+Answer: 460"
+amh,low,11,off,694.0,8328.0,0,215,297,end_turn,"Let me parse the problem: Tula bought 3 dozen donuts at 68 each, 2 dozen mini cupcakes at 80 each, and 6 dozen mini cheesecakes at 55 each. The prices are given as 68, 80, 55 (likely cents or dollars per item; we take them as stated).
+
+Donuts: 3 dozen = 36 items × 68 = 2448
+Cupcakes: 2 dozen = 24 items × 80 = 1920
+Cheesecakes: 6 dozen = 72 items × 55 = 3960
+
+Total = 2448 + 1920 + 3960 = 8328
+
+Answer: 8328"
+amh,low,11,low,694.0,8328.0,0,455,299,end_turn,"**የእያንዳንዱን ዓይነት ወጪ ማስላት:**
+
+- **ዶናት:** 3 ደርዘን = 36 ዶናት × 68 = 2,448
+- **ካፕ ኬክ:** 2 ደርዘን = 24 ካፕ ኬክ × 80 = 1,920
+- **የቺዝ ኬክ:** 6 ደርዘን = 72 የቺዝ ኬክ × 55 = 3,960
+
+**አጠቃላይ ወጪ:** 2,448 + 1,920 + 3,960 = 8,328
+
+Answer: 8328"
+amh,low,11,high,694.0,8328.0,0,378,299,end_turn,"**Solution:**
+
+- **Donuts:** 3 dozen = 36 donuts × 68 = 2,448
+- **Mini cupcakes:** 2 dozen = 24 cupcakes × 80 = 1,920
+- **Mini cheesecakes:** 6 dozen = 72 cheesecakes × 55 = 3,960
+
+**Total:** 2,448 + 1,920 + 3,960 = 8,328
+
+Answer: 8328"
+amh,low,11,medium,694.0,8328.0,0,538,299,end_turn,"**Step 1: Convert dozens to individual items.** Each dozen is 12 items.
+
+- Donuts: 3 × 12 = 36
+- Mini cupcakes: 2 × 12 = 24
+- Mini cheesecakes: 6 × 12 = 72
+
+**Step 2: Multiply by the price of each item.**
+
+- Donuts: 36 × 68 = 2,448
+- Mini cupcakes: 24 × 80 = 1,920
+- Mini cheesecakes: 72 × 55 = 3,960
+
+**Step 3: Add the totals.**
+
+2,448 + 1,920 + 3,960 = 8,328
+
+The total cost was 8,328 dollars.
+
+Answer: 8328"
+amh,low,12,off,13.0,13.0,1,132,271,end_turn,"Each year, net profit = 7 × 1.5 − 3 = 10.5 − 3 = 7.5 dollars.
+
+Initial cost = 90 dollars.
+
+Number of years needed so that cumulative net profit exceeds 90: 7.5n > 90, so n > 12. At n = 12, the total is exactly 90 (break-even), so profit begins in year 13.
+
+Answer: 13"
+amh,low,10,max,366.0,366.0,1,1238,213,end_turn,"**Month 1:** 60 downloads.
+
+**Month 2:** The problem says this was three times the first month, so 3 × 60 = 180 downloads.
+
+**Month 3:** Downloads fell 30% from month 2. The decrease is 0.30 × 180 = 54, so the count is 180 − 54 = 126 downloads.
+
+**Total over three months:** 60 + 180 + 126 = 366.
+
+Answer: 366"
+amh,low,12,low,13.0,13.0,1,789,273,end_turn,"**ትንተና፡**
+
+- በየዓመቱ ከሎሚ የሚገኝ ገቢ፡ 7 × 1.5 = 10.5 ዶላር
+- በየዓመቱ ያለው የተጣራ ገቢ (ገቢ − የማጠጣትና መመገቢያ ወጪ)፡ 10.5 − 3 = 7.5 ዶላር
+- የመትከያ ወጪውን ለመመለስ የሚያስፈልገው ጊዜ፡ 90 ÷ 7.5 = 12 ዓመት
+
+ከ12 ዓመት በኋላ ካርሎስ ወጪውን ብቻ ይመልሳል (ትርፍ ዜሮ ነው)። ትርፍ ማግኘት የሚጀምረው በ13ኛው ዓመት ነው።
+
+Answer: 13"
+amh,low,12,medium,13.0,13.0,1,698,273,end_turn,"## የመፍትሄ ሃሳብ
+
+**በየዓመቱ የሚገኘው የተጣራ ገቢ:**
+- የሎሚ ሽያጭ: 7 × 1.5 = 10.5 ዶላር
+- የውሃና የማዳበሪያ ወጪ: 3 ዶላር
+- የተጣራ ገቢ: 10.5 − 3 = **7.5 ዶላር በዓመት**
+
+**የመትከያ ወጪውን ለመሸፈን የሚፈጀው ጊዜ:**
+- 90 ÷ 7.5 = 12 ዓመት
+
+በ12 ዓመት መጨረሻ ካርሎስ ያወጣውን ገንዘብ መልሶ ያገኛል (ትርፍም ኪሳራም የለም)። ትርፍ መገኘት የሚጀምረው ከ12ኛው ዓመት በኋላ፣ ማለትም **በ13ኛው ዓመት** ነው።
+
+Answer: 13"
+amh,low,12,high,13.0,13.0,1,737,273,end_turn,"**ቀመሩ፡**
+
+- በዓመት የሚገኘው ገቢ: 7 × 1.5 = 10.5 ዶላር
+- በዓመት የሚወጣው ወጪ (ማጠጣትና መመገብ): 3 ዶላር
+- በዓመት የሚገኘው የተጣራ ትርፍ: 10.5 − 3 = 7.5 ዶላር
+
+መጀመሪያ የተከፈለው ወጪ 90 ዶላር ነው። የተጣራ ትርፉ ይህን ወጪ ለመሸፈን:
+
+90 ÷ 7.5 = 12 ዓመት ይወስዳል።
+
+በ12 ዓመት መጨረሻ ካርሎስ ወጪውን ብቻ ይመልሳል (ትርፍ ዜሮ ነው)። ትርፍ መጀመር የሚችለው በ13ኛው ዓመት ነው።
+
+Answer: 13"
+amh,low,13,off,18.0,18.0,1,180,231,end_turn,"Let the initial number of vacuum cleaners be N.
+
+She sold one third to the green house: (1/3)N.
+Remaining: (2/3)N.
+
+She sold two more to the red house: 2.
+Remaining: (2/3)N - 2.
+
+She sold half of the rest to the orange house: remaining after that is half of ((2/3)N - 2).
+
+Given she has 5 left:
+(1/2)((2/3)N - 2) = 5
+(2/3)N - 2 = 10
+(2/3)N = 12
+N = 18
+
+Answer: 18"
+amh,low,11,max,694.0,694.0,1,2029,299,end_turn,"**Interpretation:** The prices are per dozen. A price of $68 per donut, for example, would be unrealistic.
+
+**Cost of each item:**
+- Donuts: 3 dozen × $68 = $204
+- Mini cupcakes: 2 dozen × $80 = $160
+- Mini cheesecakes: 6 dozen × $55 = $330
+
+**Total:** $204 + $160 + $330 = $694
+
+Answer: 694"
+amh,low,13,low,18.0,18.0,1,835,233,end_turn,"ሜላኒ መጀመሪያ **N** የቫክዩም ማጽጃዎች ነበሯት እንበል።
+
+1. **አረንጓዴው ቤት:** ሦስተኛውን ሸጠች፣ ስለዚህ የቀረው 2N/3 ነው።
+2. **ቀይ ቤት:** ተጨማሪ 2 ሸጠች፣ ስለዚህ የቀረው 2N/3 − 2 ነው።
+3. **ብርቱካን ቤት:** የተረፈውን ግማሹን ሸጠች፣ ስለዚህ የቀረው (2N/3 − 2)/2 = N/3 − 1 ነው።
+
+የቀረው 5 ስለሆነ:
+
+N/3 − 1 = 5 ⇒ N/3 = 6 ⇒ N = 18
+
+**ማረጋገጫ:** 18 → አረንጓዴ ላይ 6 ሸጠች (ቀረ 12) → ቀይ ላይ 2 ሸጠች (ቀረ 10) → ብርቱካን ላይ 5 ሸጠች (ቀረ 5) ✓
+
+Answer: 18"
+amh,low,12,max,13.0,13.0,1,1435,273,end_turn,"**Yearly figures:**
+- Revenue from lemon trees: 7 × $1.5 = $10.50 per year
+- Watering and feeding cost: $3 per year
+- Net gain per year: $10.50 − $3 = $7.50
+
+**Break-even point:** Carlos has spent $90 on planting, so after n years his total net position is 7.50n − 90.
+
+- After 12 years: 7.50 × 12 − 90 = 0. He has only broken even.
+- After 13 years: 7.50 × 13 − 90 = 7.50 > 0. He is now earning money.
+
+So he starts making a profit in the 13th year.
+
+Answer: 13"
+amh,low,13,medium,18.0,18.0,1,1123,233,end_turn,"**Answer: 18**
+
+Let \(x\) be the number of vacuum cleaners she started with.
+
+1. **Green house:** She sells a third, leaving \(\frac{2x}{3}\).
+2. **Red house:** She sells 2 more, leaving \(\frac{2x}{3} - 2\).
+3. **Orange house:** She sells half of the remaining, keeping half. That leftover half is 5, so the amount before this sale was 10.
+
+So \(\frac{2x}{3} - 2 = 10\), which gives \(\frac{2x}{3} = 12\) and \(x = 18\).
+
+Check: 18 → sells 6 (green), leaving 12 → sells 2 (red), leaving 10 → sells 5 (orange), leaving 5. ✓
+
+Answer: 18"
+amh,low,14,off,60.0,55.0,0,92,229,end_turn,"Contemporary: 20% of 20 = 4 students. Jazz: 25% of 20 = 5 students. Hip-hop: 20 − 4 − 5 = 11 students.
+
+Percentage in hip-hop: 11/20 = 55%.
+
+Answer: 55"
+amh,low,13,high,18.0,18.0,1,870,233,end_turn,"ሜላኒ የጀመረችው በ**18** ቫክዩም ማጽጃዎች ነው።
+
+የመጀመሪያው ቁጥር N ይሁን።
+
+1. **አረንጓዴ ቤት:** ሦስተኛውን ሸጠች፣ ስለዚህ ቀሪው 2N/3 ነው።
+2. **ቀይ ቤት:** ከዚያ በተጨማሪ 2 ሸጠች፣ ስለዚህ ቀሪው 2N/3 − 2 ነው።
+3. **ብርቱካን ቤት:** ከቀሪው ግማሹን ሸጠች፣ ስለዚህ ግማሹ ቀረ። ይህም (2N/3 − 2)/2 = 5 ነው።
+
+ከዚህ፡
+- 2N/3 − 2 = 10
+- 2N/3 = 12
+- N = 18
+
+ማረጋገጫ፡ 18 → አረንጓዴ 6 ይሸጣል (12 ይቀራል) → ቀይ 2 ይሸጣል (10 ይቀራል) → ብርቱካን 5 ይሸጣል (5 ይቀራል)። ✓
+
+Answer: 18"
+amh,low,14,low,60.0,55.0,0,194,231,end_turn,"The problem (translated from Amharic): In a dance class with 20 students, 20% are enrolled in modern dance, 25% in jazz dance, and the rest in hip-hop dance. What percentage of the total students are enrolled in hip-hop dance?
+
+Modern dance: 20% → 20% of 20 = 4 students.
+Jazz dance: 25% → 25% of 20 = 5 students.
+Hip-hop: 20 − 4 − 5 = 11 students.
+
+Percentage in hip-hop: 11/20 = 55%.
+
+Answer: 55
+
+Answer: 55"
+amh,low,14,high,60.0,55.0,0,280,231,end_turn,"The percentages for modern dance and jazz add up to 20% + 25% = 45%. The rest of the students are in hip-hop, so the hip-hop share is 100% − 45% = 55%.
+
+Check: 20 students × 55% = 11 students. Modern dance has 4 students, jazz has 5, and hip-hop has 11, for a total of 20.
+
+Answer: 55"
+amh,low,14,medium,60.0,55.0,0,423,231,end_turn,"**የሂፕ-ሆፕ ዳንስ ተማሪዎች መቶኛ:**
+
+- የዘመናዊ ዳንስ ተማሪዎች: 20%
+- የጃዝ ዳንስ ተማሪዎች: 25%
+- ድምር: 20% + 25% = 45%
+- የሂፕ-ሆፕ ዳንስ ተማሪዎች: 100% − 45% = 55%
+
+ማረጋገጫ: ከ20 ተማሪዎች መካከል 4 በዘመናዊ፣ 5 በጃዝ፣ ቀሪዎቹ 11 በሂፕ-ሆፕ ናቸው። 11 ÷ 20 = 55%።
+
+Answer: 55"
+amh,low,14,max,60.0,55.0,0,547,231,end_turn,"**Solution:**
+
+- Modern dance: 20% of 20 students = 4 students
+- Jazz dance: 25% of 20 students = 5 students
+- Hip-hop dance: 20 − 4 − 5 = 11 students
+
+The percentage in hip-hop is (11 ÷ 20) × 100% = 55%.
+
+Answer: 55"
+amh,low,15,off,125.0,125.0,1,300,384,end_turn,"Let me compute the value of each option at the end of the month.
+
+**Jewelry option:**
+Initial cost: $5,000
+Expected increase: 2.5%
+Value after one month = 5,000 × 1.025 = $5,125
+Gain = $125
+
+**Electronics option:**
+Initial cost: $8,000
+Expected increase: 1.2%
+Value after one month = 8,000 × 1.012 = $8,096
+Gain = $96
+
+**Comparison:**
+The jewelry option yields a gain of $125, while the electronics option yields a gain of $96. The jewelry option produces the higher gain, though the electronics option has the higher end value ($8,096 vs. $5,125). Measured by profit (the gain on the amount invested), the jewelry option is better by $29.
+
+Since the question asks about maximizing profit (trust), the answer is the jewelry option, which yields a profit of **$125**.
+
+Answer: 125"
+amh,low,13,max,18.0,18.0,1,1563,233,end_turn,"Let $x$ be the number of vacuum cleaners Melanie started with.
+
+- **Green house:** She sold $\frac{x}{3}$, leaving $\frac{2x}{3}$.
+- **Red house:** She sold 2 more, leaving $\frac{2x}{3} - 2$.
+- **Orange house:** She sold half of the remaining, so half is left: $\frac{1}{2}\left(\frac{2x}{3} - 2\right) = 5$.
+
+Solving:
+$$\frac{2x}{3} - 2 = 10 \implies \frac{2x}{3} = 12 \implies x = 18$$
+
+**Check:** Starting with 18, she sells 6 at the green house (12 left), then 2 at the red house (10 left), then 5 at the orange house (5 left). This matches.
+
+Answer: 18"
+amh,low,15,low,125.0,125.0,1,413,386,end_turn,"**ትርፍ ማስላት**
+
+- **ጌጣጌጥ:** 5,000 × 2.5% = 5,000 × 0.025 = **125 ዶላር**
+- **ኤሌክትሮኒክስ:** 8,000 × 1.2% = 8,000 × 0.012 = **96 ዶላር**
+
+ትርፉን ከፍ ለማድረግ ነጋዴው ጌጣጌጥ መግዛት አለበት፤ ትርፉም **125 ዶላር** ይሆናል። ይህም ከኤሌክትሮኒክስ (96 ዶላር) በ29 ዶላር ይበልጣል።
+
+Answer: 125"
+amh,low,16,off,230.0,230.0,1,56,273,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the next day.
+
+Distance per train = 80 + 150 = 230 miles
+
+Answer: 230"
+amh,low,15,high,125.0,125.0,1,383,386,end_turn,"**ትርፍ ለማስላት፦**
+
+- **ጌጣጌጥ:** 5,000 × 2.5% = 5,000 × 0.025 = **$125**
+- **ኤሌክትሮኒክስ:** 8,000 × 1.2% = 8,000 × 0.012 = **$96**
+
+ጌጣጌጥ የበለጠ ትርፍ ($125 > $96) ስለሚሰጥ ነጋዴው ጌጣጌጦችን መግዛት አለበት። ትርፉም **$125** ይሆናል።
+
+Answer: 125"
+amh,low,15,medium,125.0,125.0,1,541,386,end_turn,"**ትንተና (Analysis):**
+
+ነጋዴው በወሩ መጨረሻ ላይ ትርፍ ለማግኘት፣ እያንዳንዱ አማራጭ የሚያስገኘውን ትርፍ ማስላት አለበት።
+
+**1. ጌጣጌጥ (Jewelry):**
+- ዋጋ: $5,000
+- ጭማሪ: 2.5%
+- ትርፍ = 5,000 × 0.025 = **$125**
+
+**2. ኤሌክትሮኒክስ (Electronics):**
+- ዋጋ: $8,000
+- ጭማሪ: 1.2%
+- ትርፍ = 8,000 × 0.012 = **$96**
+
+**ውሳኔ (Decision):**
+ጌጣጌጥ የበለጠ ትርፍ ($125 > $96) ስለሚያስገኝ፣ ነጋዴው ጌጣጌጦችን መግዛት አለበት። ትርፉም **$125** ይሆናል።
+
+Answer: 125"
+amh,low,16,low,230.0,230.0,1,228,275,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the second day.
+
+Distance per train = 80 + 150 = 230 miles
+
+Each train covers 230 miles over the two days. (The question asks for the distance each train covers, so this is the total distance traveled, not the straight-line distance between the trains.)
+
+Answer: 230"
+amh,low,16,medium,230.0,230.0,1,435,275,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the second day.
+
+Total distance for each train: 80 + 150 = 230 miles.
+
+Answer: 230"
+amh,low,16,high,230.0,230.0,1,350,275,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the second day.
+
+Distance per train = 80 + 150 = 230 miles
+
+Since both trains follow the same route, each covers 230 miles over the two days.
+
+Answer: 230"
+amh,low,17,off,57500.0,57500.0,1,100,216,end_turn,"Teaching: 35 hours/week × $20/hour = $700/week
+Coaching: 15 hours/week × $30/hour = $450/week
+Total weekly: $700 + $450 = $1,150/week
+
+Annual: $1,150 × 50 weeks = $57,500
+
+Answer: 57500"
+amh,low,17,low,57500.0,57500.0,1,266,218,end_turn,"Jill's weekly pay is:
+
+- **Teaching:** 35 hours × $20 = $700
+- **Coaching:** 15 hours × $30 = $450
+- **Total per week:** $700 + $450 = $1,150
+
+Over 50 working weeks per year:
+
+$1,150 × 50 = $57,500
+
+Answer: 57500"
+amh,low,16,max,230.0,230.0,1,968,275,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the second day. The distance each train covers over the two days is the sum of these legs:
+
+$$80 + 150 = 230 \text{ miles}$$
+
+Both trains cover the same distance, since they travel the same legs.
+
+Answer: 230"
+amh,low,17,medium,57500.0,57500.0,1,414,218,end_turn,"Jill's weekly pay is the sum of her teaching and coaching earnings.
+
+- **Teaching:** 35 hours × $20 = $700 per week
+- **Coaching:** 15 hours × $30 = $450 per week
+- **Total per week:** $700 + $450 = $1,150
+
+Over 50 weeks per year:
+
+$1,150 × 50 = $57,500
+
+Answer: 57500"
+amh,low,15,max,125.0,125.0,1,1996,386,end_turn,"## Solution
+
+The merchant's profit from each option is the price increase over the month.
+
+**Jewelry ($5,000 at 2.5% growth):**
+Profit = 5,000 × 0.025 = **$125**
+Value at month end = $5,125
+
+**Electronics ($8,000 at 1.2% growth):**
+Profit = 8,000 × 0.012 = **$96**
+Value at month end = $8,096
+
+Jewelry gives the larger profit ($125 vs. $96), so the merchant should choose jewelry at the end of the month. That choice yields a profit of $125.
+
+Answer: 125"
+amh,low,17,high,57500.0,57500.0,1,474,218,end_turn,"**ደረጃ 1: በሳምንት ከማስተማር የሚገኘው ገቢ**
+35 ሰዓት × 20 ዶላር = 700 ዶላር
+
+**ደረጃ 2: በሳምንት ከአሰልጣኝነት የሚገኘው ገቢ**
+15 ሰዓት × 30 ዶላር = 450 ዶላር
+
+**ደረጃ 3: በሳምንት ጠቅላላ ገቢ**
+700 + 450 = 1,150 ዶላር
+
+**ደረጃ 4: በዓመት ጠቅላላ ደመወዝ**
+1,150 × 50 ሳምንት = 57,500 ዶላር
+
+Answer: 57500"
+amh,low,18,off,7.0,7.0,1,72,134,end_turn,"Claire eats 3 eggs per day. Over 4 weeks (28 days): 3 × 28 = 84 eggs.
+
+84 eggs ÷ 12 = 7 dozen.
+
+Answer: 7"
+amh,low,18,low,7.0,7.0,1,132,136,end_turn,"The problem (in Amharic) asks: Claire makes a 3-egg omelette every morning for breakfast. How many dozen eggs does she eat in 4 weeks?
+
+Eggs per day: 3
+Days in 4 weeks: 4 × 7 = 28
+Total eggs: 3 × 28 = 84
+Dozens: 84 ÷ 12 = 7
+
+Answer: 7"
+amh,low,18,medium,7.0,7.0,1,276,136,end_turn,"ክሌር በቀን 3 እንቁላል ትበላለች። በ4 ሳምንታት ውስጥ 4 × 7 = 28 ቀናት አሉ።
+
+በ28 ቀናት ውስጥ የምትበላው እንቁላል ብዛት፦ 3 × 28 = 84 እንቁላል።
+
+ደርዘን 12 እንቁላል ስለሆነ፦ 84 ÷ 12 = 7 ደርዘን።
+
+Answer: 7"
+amh,low,18,high,7.0,7.0,1,223,136,end_turn,"በየቀኑ 3 እንቁላል ትበላለች። በ4 ሳምንታት ውስጥ 4 × 7 = 28 ቀናት አሉ።
+
+ጠቅላላ እንቁላሎች: 3 × 28 = 84
+
+ደርዘን: 84 ÷ 12 = 7
+
+Answer: 7"
+amh,low,19,off,6.0,6.0,1,157,266,end_turn,"Marisa must walk a total of 12 miles at an average speed of 4 mph, so the total time must be 12/4 = 3 hours.
+
+She has already used 1 + 1 = 2 hours and covered 4 + 2 = 6 miles.
+
+Remaining distance: 12 − 6 = 6 miles
+Remaining time: 3 − 2 = 1 hour
+
+Required speed: 6 miles / 1 hour = 6 miles per hour.
+
+Answer: 6"
+amh,low,18,max,7.0,7.0,1,395,136,end_turn,"Claire eats 3 eggs each day.
+
+- In 4 weeks there are 4 × 7 = 28 days.
+- Total eggs: 3 × 28 = 84.
+- Dozens: 84 ÷ 12 = 7.
+
+Answer: 7"
+amh,low,17,max,57500.0,57500.0,1,1369,218,end_turn,"**Weekly earnings:**
+- Teaching: 35 hours × $20/hour = $700
+- Coaching: 15 hours × $30/hour = $450
+- Total per week: $700 + $450 = $1,150
+
+**Annual earnings:** $1,150 × 50 weeks = $57,500
+
+Answer: 57500"
+amh,low,19,low,6.0,6.0,1,675,268,end_turn,"**ቀሪውን ርቀት የሚጠይቀው ፍጥነት 6 ማይል በሰዓት ነው።**
+
+1. ለጠቅላላው 12 ማይል በአማካይ 4 ማይል በሰዓት ለመራመድ የሚፈጀው ጊዜ፡ 12 ÷ 4 = 3 ሰዓት።
+2. እስካሁን የፈጀው ጊዜ፡ 1 + 1 = 2 ሰዓት።
+3. የቀረው ጊዜ፡ 3 − 2 = 1 ሰዓት።
+4. እስካሁን የተራመደችው ርቀት፡ 4 + 2 = 6 ማይል, ስለዚህ የቀረው ርቀት 12 − 6 = 6 ማይል ነው።
+5. የሚያስፈልገው ፍጥነት፡ 6 ማይል ÷ 1 ሰዓት = 6 ማይል በሰዓት።
+
+Answer: 6"
+amh,low,19,medium,6.0,6.0,1,717,268,end_turn,"**ደረጃ በደረጃ መፍትሄ**
+
+1. **አጠቃላይ ርቀት:** 12 ማይል
+2. **አማካይ ፍጥነት 4 ማይል በሰዓት ከሆነ, አጠቃላይ የሚፈጀው ጊዜ:** 12 ÷ 4 = 3 ሰዓት
+3. **እስካሁን የተራመደችው ርቀት:** 4 + 2 = 6 ማይል
+4. **እስካሁን የፈጀው ጊዜ:** 1 + 1 = 2 ሰዓት
+5. **ቀሪ ርቀት:** 12 − 6 = 6 ማይል
+6. **ቀሪ ጊዜ:** 3 − 2 = 1 ሰዓት
+7. **የሚያስፈልገው ፍጥነት:** 6 ÷ 1 = 6 ማይል በሰዓት
+
+ስለዚህ ቀሪውን 6 ማይል በሰዓት 6 ማይል ፍጥነት መራመድ አለባት።
+
+Answer: 6"
+zul,low,0,off,18.0,18.0,1,153,191,end_turn,"The problem is in Zulu. Translation: Janet's ducks lay 16 eggs per day. She eats three every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily at $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?
+
+Eggs remaining: 16 − 3 − 4 = 9.
+Earnings: 9 × $2 = $18.
+
+Answer: 18"
+amh,low,19,high,6.0,6.0,1,861,268,end_turn,"**ደረጃ 1፡ አጠቃላይ የሚፈጀው ጊዜ**
+አማካይ ፍጥነቱ በሰዓት 4 ማይል ሲሆን ጠቅላላ ርቀቱ 12 ማይል ነው።
+ጠቅላላ ጊዜ = 12 ÷ 4 = 3 ሰዓት
+
+**ደረጃ 2፡ እስካሁን የተጓዘችው ርቀት እና ጊዜ**
+- የመጀመሪያ 4 ማይል በ1 ሰዓት
+- ቀጣይ 2 ማይል በ1 ሰዓት
+- ጠቅላላ፡ 6 ማይል በ2 ሰዓት
+
+**ደረጃ 3፡ ቀሪው ርቀት እና ጊዜ**
+- ቀሪ ርቀት = 12 − 6 = 6 ማይል
+- ቀሪ ጊዜ = 3 − 2 = 1 ሰዓት
+
+**ደረጃ 4፡ ያስፈለገው ፍጥነት**
+ፍጥነት = ርቀት ÷ ጊዜ = 6 ÷ 1 = 6
+
+ማሪሣ ቀሪውን ርቀት በሰዓት 6 ማይል መራመድ አለባት።
+
+Answer: 6"
+zul,low,0,low,18.0,18.0,1,258,193,end_turn,"Janet's ducks lay 16 eggs a day.
+
+- She eats 3 eggs for breakfast: 16 − 3 = 13 left.
+- She bakes muffins with 4 eggs: 13 − 4 = 9 left.
+- She sells the remaining 9 eggs at $2 each: 9 × 2 = $18.
+
+Answer: 18"
+zul,low,0,medium,18.0,18.0,1,441,193,end_turn,"Janet's ducks lay 16 eggs a day. She eats 3 for breakfast and uses 4 to bake muffins, which leaves 16 − 3 − 4 = 9 eggs. She sells those 9 eggs at $2 each, so she makes 9 × $2 = $18 per day at the farmers' market.
+
+Answer: 18"
+zul,low,0,high,18.0,18.0,1,276,193,end_turn,"Janet's ducks lay 16 eggs per day.
+
+- She eats 3 for breakfast: 16 − 3 = 13 left.
+- She bakes muffins with 4: 13 − 4 = 9 left.
+- She sells the remaining 9 eggs at $2 each: 9 × 2 = $18.
+
+She makes $18 per day at the farmers' market.
+
+Answer: 18"
+amh,low,19,max,6.0,6.0,1,1600,268,end_turn,"**መፍትሄ:**
+
+- ጠቅላላ ርቀት = 12 ማይል
+- አማካይ ፍጥነት = 4 ማይል በሰዓት, ስለዚህ ጠቅላላ ጊዜ = 12 ÷ 4 = **3 ሰዓት**
+- እስካሁን የተራመደችው ርቀት = 4 + 2 = **6 ማይል**, የፈጀው ጊዜ = 1 + 1 = **2 ሰዓት**
+- ቀሪ ርቀት = 12 − 6 = **6 ማይል**
+- ቀሪ ጊዜ = 3 − 2 = **1 ሰዓት**
+- ቀሪውን ርቀት ለመራመድ የሚያስፈልግ ፍጥነት = 6 ÷ 1 = **6 ማይል በሰዓት**
+
+Answer: 6"
+zul,low,1,off,3.0,2.5,0,164,97,end_turn,"The problem (in Xhosa/Zulu-style phrasing) reads: ""A bottle takes 2 bottles plus half of a white bottle... how many bottles in total will be used?"" The phrasing is ambiguous, but the most natural reading is: a bottle requires 2 bottles and a half of another bottle (white). So each unit needs 2.5 bottles.
+
+Taking the literal reading: 2 bottles plus half of a bottle is 2.5 bottles.
+
+Answer: 2.5"
+zul,low,0,max,18.0,18.0,1,679,193,end_turn,"Janet has 16 eggs a day. She eats 3 for breakfast and uses 4 for muffins, leaving 16 − 3 − 4 = 9 eggs. At $2 per egg, she makes 9 × $2 = $18 at the farmers' market each day.
+
+Answer: 18"
+zul,low,1,low,3.0,-2.0,0,964,99,end_turn,"I can't reliably parse this problem. Some key words (""enxoza"", ""awu-2"", ""nohhafu"") aren't ones I can confidently translate, so I can't tell what quantity is being asked for.
+
+If you can give an English translation or the original problem in English, I can solve it. Without that, any number I gave would be a guess.
+
+Answer: unknown"
+zul,low,2,off,70000.0,70000.0,1,172,132,end_turn,"The problem is in isiZulu. Translating: John decides to flip a house. He buys the house for $80,000 and then spends $50,000 on repairs. The house's value increases by 150%. How much profit did he make?
+
+Interpreting: purchase price $80,000, repairs $50,000, total cost $130,000. Value increases by 150%, so the new value is based on the original purchase price: $80,000 × 2.5 = $200,000.
+
+Profit = $200,000 − $130,000 = $70,000.
+
+Answer: 70000"
+zul,low,1,medium,3.0,3.0,1,1194,99,end_turn,"I read the problem as: the robot takes blocks, each made of 2 and a half pieces of a white block, and the question asks how many whole blocks it needs in total. The Zulu is ambiguous, so this interpretation is a best guess.
+
+Each block needs 2 ½ white pieces. Since a robot can only use whole blocks, the 2 full blocks are not enough for the half piece, so it needs one more block to complete the set.
+
+Answer: 3"
+zul,low,1,high,3.0,2.5,0,1493,99,end_turn,"**Answer: 2.5**
+
+I'm not fully certain of the translation. Reading the sentence as ""the robot takes 2 bolts together with half of a white screw,"" the total is 2 + ½ = 2.5 bolts.
+
+Answer: 2.5"
+zul,low,2,low,70000.0,70000.0,1,453,134,end_turn,"**Answer: 70 000 dollars**
+
+1. Purchase price: $80 000
+2. Renovation cost: $50 000, so total cost = $80 000 + $50 000 = $130 000
+3. The house's value rose by 150% of the purchase price: $80 000 × 1.5 = $120 000 increase, so the new value = $80 000 + $120 000 = $200 000
+4. Profit = new value − total cost = $200 000 − $130 000 = $70 000
+
+I read the 150% as applying to the original purchase price, since the problem doesn't say otherwise.
+
+Answer: 70000"
+zul,low,2,medium,70000.0,195000.0,0,836,134,end_turn,"**Answer: 195 000 dollars**
+
+1. Total cost: the purchase price plus the renovation, $80 000 + $50 000 = $130 000.
+2. The value increase is 150% of that total cost: $130 000 × 1.5 = $195 000, so the new value is $130 000 + $195 000 = $325 000.
+3. Profit: $325 000 − $130 000 = $195 000.
+
+This reads ""the value increased by 150%"" as applying to the total invested amount, which is the most natural reading of the sequence (buy, renovate, then value rises). The problem wording is ambiguous, so this interpretation is an assumption.
+
+Answer: 195000"
+zul,low,2,high,70000.0,70000.0,1,574,134,end_turn,"**Answer: $70 000**
+
+Taking ""$80 00"" as $80 000, the house's value after the 150% increase is:
+
+$$80\,000 + 1.5(80\,000) = 80\,000 + 120\,000 = 200\,000$$
+
+John's total cost is the purchase price plus the renovation:
+
+$$80\,000 + 50\,000 = 130\,000$$
+
+His profit is the new value minus his total cost:
+
+$$200\,000 - 130\,000 = 70\,000$$
+
+The problem is ambiguous about what the 150% applies to. I've assumed it applies to the original purchase price, which is the most natural reading.
+
+Answer: 70000"
+zul,low,3,off,540.0,180.0,0,78,127,end_turn,"The problem (in Zulu) says: James decides to run 3 sprints per week. He runs 60 meters each sprint. How many meters does he run in total per week?
+
+3 sprints × 60 meters = 180 meters
+
+Answer: 180"
+zul,low,3,low,540.0,180.0,0,85,129,end_turn,"The problem (in isiZulu) says: James decides to run sprints three times a week. He runs 60 meters each sprint. How many meters does he run in total per week?
+
+Calculation: 3 sprints × 60 meters = 180 meters.
+
+Answer: 180"
+zul,low,3,medium,540.0,180.0,0,559,129,end_turn,"**Ukuxazulula:**
+
+- James ugijima ngesivinini **kathathu ngesonto**.
+- Ngesivinini ngasinye ugijima amamitha angu-**60**.
+- Amamitha esewonke ngesonto: 3 × 60 = 180.
+
+Answer: 180"
+zul,low,2,max,70000.0,70000.0,1,1593,134,end_turn,"**Reading the problem:** John bought a house for $80 000, spent $50 000 on repairs, and the house's value rose by 150%. (The ""$80 00"" in the problem is taken to mean $80 000, since that is the intended figure.)
+
+**Total cost:**
+$80\,000 + $50\,000 = $130\,000
+
+**New value:** The 150% increase applies to the original purchase price, not to the total cost including repairs.
+$80\,000 \times 1.5 = $120\,000 \text{ increase}
+$80\,000 + $120\,000 = $200\,000
+
+**Profit:**
+$200\,000 - $130\,000 = $70\,000
+
+Answer: 70000"
+zul,low,4,off,20.0,20.0,1,189,331,end_turn,"Let me translate the problem first.
+
+Wendi feeds her chickens three cups of mixed chicken feed per day per chicken. She gives feed in three separate meals. In the morning she gives the flock 15 cups. In the afternoon she gives another 25 cups. How many cups must she give in the final meal of the day if her flock has 20 chickens?
+
+Total daily feed: 3 cups × 20 chickens = 60 cups.
+Feed already given: 15 + 25 = 40 cups.
+Final meal: 60 − 40 = 20 cups.
+
+Answer: 20"
+zul,low,3,high,540.0,180.0,0,998,129,end_turn,"James sprints 3 times a week, and each sprint covers 60 meters. The weekly total is 3 × 60 = 180 meters.
+
+Answer: 180"
+zul,low,4,low,20.0,20.0,1,368,333,end_turn,"UWendi uphakela izinkukhu zakhe izinkomishi ezintathu zokudla ngosuku ngalunye, ngakho umhlambi onezinkukhu ezingu-20 udinga:
+
+20 × 3 = 60 izinkomishi ngosuku.
+
+Ekuseni unikeza izinkomishi ezingu-15 kanti ntambama unikeza ezingu-25, okungu-15 + 25 = 40 izinkomishi.
+
+Ngakho ngesikhathi sokugcina kumele anikeze:
+
+60 − 40 = 20 izinkomishi.
+
+Answer: 20"
+zul,low,4,medium,20.0,20.0,1,611,333,end_turn,"Uma kungu-20 wezinkukhu, ngalinye lidla izinkomishi ezi-3 ngosuku, ngakho inani lonke lokudla ngosuku ngu-20 × 3 = 60 izinkomishi.
+
+Ekuseni unikeza izinkomishi ezi-15 futhi ntambama unikeza ezi-25, ngakho uke wanikeza 15 + 25 = 40 izinkomishi.
+
+Okusele kokudla okumele anikeze ngesikhathi sokugcina ngu-60 − 40 = 20 izinkomishi.
+
+Answer: 20"
+zul,low,4,high,20.0,20.0,1,337,333,end_turn,"Wendi's chickens need 3 cups each per day, so the flock of 20 needs 20 × 3 = 60 cups in total. She gives 15 cups in the morning and 25 in the afternoon, which is 40 cups. The final feeding must therefore be 60 − 40 = 20 cups.
+
+Answer: 20"
+zul,low,5,off,64.0,64.0,1,189,165,end_turn,"The problem is in Zulu. Translation: Kylar goes to a store to buy glasses for his new house. One glass costs $5, but every second glass costs 60% of its price. Kylar wants to buy 16 glasses. How much money does he need to pay for them?
+
+Solution:
+- Number of glasses: 16
+- Pairs: 8 pairs
+- Each pair: one full-price glass ($5) + one second glass at 60% of $5 = $3
+- Cost per pair: $5 + $3 = $8
+- Total: 8 × $8 = $64
+
+Answer: 64"
+zul,low,4,max,20.0,20.0,1,769,333,end_turn,"Each chicken gets 3 cups of feed per day, so the flock of 20 needs 20 × 3 = 60 cups per day.
+
+The morning and afternoon feedings already provide 15 + 25 = 40 cups.
+
+The final feeding must therefore supply 60 − 40 = 20 cups.
+
+Answer: 20"
+zul,low,5,low,64.0,64.0,1,306,167,end_turn,"Kylar buys 16 glasses. The first glass in each pair costs $5, and the second costs 60% of $5, which is $3. So each pair costs $5 + $3 = $8.
+
+Sixteen glasses make 8 pairs, so the total is 8 × $8 = $64.
+
+Answer: 64"
+zul,low,5,medium,64.0,64.0,1,340,167,end_turn,"Kylar needs **$64** to pay for the 16 glasses.
+
+- Full-price glasses: every other glass costs $5, so 8 glasses cost 8 × $5 = $40.
+- Discounted glasses: the other 8 glasses cost 60% of $5, which is $3 each, so 8 × $3 = $24.
+- Total: $40 + $24 = $64.
+
+Answer: 64"
+zul,low,5,high,64.0,64.0,1,318,167,end_turn,"Kylar needs **$64** to buy the 16 glasses.
+
+- The first glass in each pair costs $5.
+- The second glass costs 60% of $5, which is $3.
+- Each pair costs $5 + $3 = $8.
+- 16 glasses make 8 pairs, so the total is 8 × $8 = $64.
+
+Answer: 64"
+zul,low,6,off,260.0,260.0,1,172,146,end_turn,"This is a Zulu translation of the classic problem: Toulouse has twice as many sheep as Charleston. Charleston has 4 times as many sheep as Seattle. How many sheep do Toulouse, Charleston, and Seattle have together if Seattle has 20 sheep?
+
+Seattle: 20 sheep
+Charleston: 4 × 20 = 80 sheep
+Toulouse: 2 × 80 = 160 sheep
+
+Total: 20 + 80 + 160 = 260
+
+Answer: 260"
+zul,low,6,low,260.0,260.0,1,235,148,end_turn,"Seattle has 20 sheep.
+Charleston has four times as many as Seattle: 4 × 20 = 80.
+Toulouse has twice as many as Charleston: 2 × 80 = 160.
+Together: 160 + 80 + 20 = 260.
+
+Answer: 260"
+zul,low,5,max,64.0,64.0,1,779,167,end_turn,"Every second glass costs 60% of $5, which is $3. So each pair of glasses costs $5 + $3 = $8.
+
+Kylar wants 16 glasses, which is 8 pairs. The total cost is 8 × $8 = $64.
+
+Check: 8 full-price glasses cost 8 × $5 = $40, and 8 discounted glasses cost 8 × $3 = $24. Together that is $64.
+
+Answer: 64"
+zul,low,6,medium,260.0,260.0,1,235,148,end_turn,"Seattle has 20 sheep.
+Charleston has four times as many as Seattle: 4 × 20 = 80.
+Toulouse has twice as many as Charleston: 2 × 80 = 160.
+Together: 160 + 80 + 20 = 260.
+
+Answer: 260"
+zul,low,6,high,260.0,260.0,1,318,148,end_turn,"**Translation of the problem:** Toulouse has twice as many sheep as Charleston. Charleston has four times as many sheep as Seattle. If Seattle has 20 sheep, how many sheep do Toulouse, Charleston and Seattle have together?
+
+**Solution:**
+- Seattle has 20 sheep.
+- Charleston has 4 × 20 = 80 sheep.
+- Toulouse has 2 × 80 = 160 sheep.
+- Total: 160 + 80 + 20 = 260
+
+Answer: 260"
+zul,low,7,off,160.0,160.0,1,184,211,end_turn,"We need to interpret: File is 200 GB, normal speed 2 GB per minute. At 40% completion, Windows restarts to install an update taking 20 minutes. Then Carla must restart download from the beginning.
+
+Time before restart: 40% of 200 GB = 80 GB. At 2 GB/min, that takes 40 minutes.
+
+Then 20 minutes for update.
+
+Then full download from start: 200 GB / 2 GB per min = 100 minutes.
+
+Total: 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+zul,low,6,max,260.0,260.0,1,625,148,end_turn,"Seattle has 20 sheep.
+
+- Charleston has four times as many as Seattle: 4 × 20 = 80.
+- Toulouse has twice as many as Charleston: 2 × 80 = 160.
+- Together: 20 + 80 + 160 = 260.
+
+Answer: 260"
+zul,low,7,low,160.0,160.0,1,508,213,end_turn,"**Ukubala:**
+
+1. **Ukulanda kuze kube ngu-40%:** 40% of 200 GB = 80 GB. Ngesilinganiso sika-2 GB ngeminithi, lokhu kuthatha 80 ÷ 2 = 40 amaminithi.
+2. **Ukuqala kabusha kwamaWindi:** 20 amaminithi.
+3. **Ukulanda kusuka ekuqaleni:** 200 GB ÷ 2 GB ngeminithi = 100 amaminithi.
+
+**Isamba:** 40 + 20 + 100 = 160 amaminithi.
+
+Ukulanda ifayela kuthatha amaminithi angu-160 (amahora angu-2 nemizuzu engu-40).
+
+Answer: 160"
+zul,low,7,medium,160.0,160.0,1,436,213,end_turn,"**Ukuxazulula (Solution):**
+
+1. **Ukulanda kuze kube sekungu-40%:** 40% of 200 GB is 80 GB. At 2 GB per minute, this takes 80 ÷ 2 = 40 minutes.
+
+2. **Ukubuyekeza kwe-Windows:** The restart and update take 20 minutes.
+
+3. **Ukuqala kabusha:** Carla must download the full 200 GB from the beginning. At 2 GB per minute, this takes 200 ÷ 2 = 100 minutes.
+
+**Isikhathi esiphelele (Total time):** 40 + 20 + 100 = 160 minutes.
+
+Answer: 160"
+zul,low,7,high,160.0,160.0,1,575,213,end_turn,"**Ukuxazulula (Solution):**
+
+1. **Ukulanda kuze kube ku-40%:** 40% of 200 GB = 80 GB. Ngesivinini esingu-2 GB ngeminithi, lokhu kuthatha 80 ÷ 2 = 40 amaminithi.
+
+2. **Ukuqala kabusha kwamaWindi:** Kuthatha amaminithi angu-20.
+
+3. **Ukulanda kusuka ekuqaleni:** Kumele alande lonke ifayela elingu-200 GB. Lokhu kuthatha 200 ÷ 2 = 100 amaminithi.
+
+4. **Isikhathi esiphelele:** 40 + 20 + 100 = 160 amaminithi.
+
+Ukulanda ifayela kuthatha amaminithi angu-160 (ngamahora angu-2 nemizuzu engu-40).
+
+Answer: 160"
+zul,low,7,max,160.0,160.0,1,1258,213,end_turn,"**Translation:** Carla is downloading a 200 GB file. Normally she downloads 2 GB per minute, but when she reaches 40% of the download, Windows restarts to install an updated operating system, which takes 20 minutes. Carla then has to start the download again from the beginning. How long does it take to download the file?
+
+**Solution:**
+
+1. **Download before the restart:** 40% of 200 GB is 80 GB. At 2 GB per minute, this takes 80 ÷ 2 = 40 minutes.
+2. **Restart:** The update takes 20 minutes.
+3. **Full download after the restart:** Carla starts over and must download the full 200 GB. At 2 GB per minute, this takes 200 ÷ 2 = 100 minutes.
+
+**Total time:** 40 + 20 + 100 = 160 minutes (2 hours 40 minutes).
+
+Answer: 160"
+zul,low,8,off,45.0,165.0,0,722,259,end_turn,"The problem is in Zulu. Translation: John drives for three hours at 60 mph, then turns around because he realizes he forgot something important at home. He tries to get home in four hours total, but spends the first two hours in traffic. He spends half an hour of the next period driving at 30 mph, and then he can't drive the remaining time at 80 mph. How far is he from home at the end of the four hours?
+
+Let me interpret: Total time 4 hours. Let me parse carefully.
+
+John drives 3 hours at 60 mph: distance = 180 miles from home.
+
+Then he turns around. He tries to get home within four hours (total time from the turnaround presumably). Spends first two hours in traffic (stuck, presumably barely moving, or the phrase ""kusiminyaminya"" means ""crawling/crowded""). Then he spends half an hour driving at 30 mph. Then the remaining time of the four hours he would drive at 80 mph, but he can't... The phrasing ""mande akwazi ukushayela esikhathini esisele samahora amane ehamba ngo 80 mph"" means ""so that he cannot drive the remaining time of the four hours at 80 mph"" — meaning the four hours are the window in which he tried to get home.
+
+Interpretation: After turnaround, 4 hours total. First 2 hours in heavy traffic (crawling; assume negligible movement, or we need a speed). The problem gives no speed for traffic, so presumably he covers no distance in those 2 hours. Then 0.5 hours at 30 mph = 15 miles. Remaining time: 4 − 2 − 0.5 = 1.5 hours at 80 mph = 120 miles, but he can't do that since... The problem says he ""cannot drive the remaining time at 80 mph"" — so the distance he would cover is not what he drives in the remaining time.
+
+Given the ambiguity, the intended reading: he's trying to get home in 4 hours from turnaround; he drives 2 hours in traffic (0 distance), 0.5 hours at 30 mph (15 miles), and the rest of the time is not covered. Distance from home at end of 4 hours: 180 − 15 = 165 miles.
+
+Answer: 165
+
+Answer: 165"
+zul,low,8,medium,45.0,45.0,1,795,261,end_turn,"John drove 3 hours at 60 mph, so he was 180 miles from home. He then turned back.
+
+Over the next 4 hours, his progress toward home was:
+- First 2 hours in traffic: 0 miles
+- Next 0.5 hours at 30 mph: 15 miles
+- Remaining 1.5 hours at 80 mph: 120 miles
+
+Total distance covered toward home: 0 + 15 + 120 = 135 miles.
+
+Distance still remaining: 180 − 135 = 45 miles.
+
+He is 45 miles from home at the end of the four hours.
+
+Answer: 45"
+zul,low,8,low,45.0,45.0,1,1147,261,end_turn,"Ngicabanga ukuthi ukuhumusha kwalesi sihloko kungu-John ushayele amahora amathathu ngo-60 mph, wabe esejika ukuya ekhaya. Ufuna ukufika ekhaya emahoreni amane, kodwa amahora amabili okuqala uchitha esemotweni (asasheli). Kulandela uhhafu wehora ngo-30 mph, wabe esesala namahora angu-1.5 ashayela ngo-80 mph.
+
+1. **Ukuba khatshana nekhaya ekuqaleni:** Ushayele amahora amathathu ngo-60 mph, ngakho ubekhashane amamayela ayi-3 × 60 = 180 mayela.
+
+2. **Amahora amabili esimotweni:** Akahambi mayela.
+
+3. **Uhhafu wehora ngo-30 mph:** 0.5 × 30 = 15 mayela.
+
+4. **Amahora asele ngo-80 mph:** Amahora angu-4 − 2 − 0.5 = 1.5 amahora, ngakho 1.5 × 80 = 120 mayela.
+
+5. **Ukuhamba okuphelele:** 15 + 120 = 135 mayela.
+
+6. **Ukukhashana ekupheleni:** 180 − 135 = 45 mayela.
+
+Ekupheleni kwalawo mahora amane, usekude nekhaya ngamamayela angu-45.
+
+Answer: 45"
+zul,low,3,max,540.0,540.0,1,8382,129,end_turn,"James runs 3 sprints in each of 3 sessions per week, which is 3 × 3 = 9 sprints. Each sprint is 60 meters, so he runs 9 × 60 = 540 meters in a week.
+
+The Zulu wording says only ""three times a week,"" but this is the standard version of the problem, where each session has 3 sprints. If there were only one sprint per session, the total would be 180 meters.
+
+Answer: 540"
+zul,low,9,off,460.0,460.0,1,113,191,end_turn,"Eliza earns $10/hour for the first 40 hours. Overtime rate is 1.2 times her regular rate: 1.2 × $10 = $12/hour.
+
+Regular pay: 40 × $10 = $400
+Overtime pay: 5 × $12 = $60
+
+Total: $400 + $60 = $460
+
+Answer: 460"
+zul,low,9,low,460.0,460.0,1,424,193,end_turn,"**Setting up the calculation**
+
+- Regular pay for the first 40 hours: 40 × $10 = $400
+- Overtime hours: 45 − 40 = 5 hours
+- Overtime rate: 1.2 × $10 = $12 per hour
+- Overtime pay: 5 × $12 = $60
+
+**Total weekly earnings:** $400 + $60 = $460
+
+Answer: 460"
+zul,low,9,medium,460.0,460.0,1,284,193,end_turn,"Eliza's pay this week is calculated in two parts.
+
+**Regular hours:** The first 40 hours are paid at $10 per hour.
+40 × $10 = $400
+
+**Overtime hours:** The remaining 45 − 40 = 5 hours are paid at 1.2 times her regular rate, which is $12 per hour.
+5 × $12 = $60
+
+**Total:** $400 + $60 = $460
+
+Answer: 460"
+zul,low,8,high,45.0,45.0,1,1727,261,end_turn,"**Answer: 45 miles**
+
+Translating the problem: John drove 3 hours at 60 mph, then turned around. For the next 4 hours he spent the first 2 hours in traffic, then 0.5 hours at 30 mph, and the remaining 1.5 hours at 80 mph. The question asks how far he is from home at the end of the 4 hours.
+
+1. **Initial distance from home:** 3 h × 60 mph = 180 miles.
+2. **Traffic (2 h):** No speed is given, so I take him as making no progress: 0 miles.
+3. **Slow driving (0.5 h at 30 mph):** 0.5 × 30 = 15 miles toward home.
+4. **Fast driving (1.5 h at 80 mph):** 1.5 × 80 = 120 miles toward home.
+5. **Total progress toward home:** 0 + 15 + 120 = 135 miles.
+6. **Distance remaining:** 180 − 135 = 45 miles.
+
+This assumes ""in traffic"" means he moved 0 miles, since the problem gives no speed for that period.
+
+Answer: 45"
+zul,low,9,high,460.0,460.0,1,372,193,end_turn,"**Translation of the problem:** Eliza earns $10 per hour for the first 40 hours she works in a week. For overtime she earns 1.2 times her regular rate. If she works 45 hours this week, how much is her pay for the week?
+
+**Regular pay (first 40 hours):**
+40 × $10 = $400
+
+**Overtime pay (5 hours):**
+Overtime rate = 1.2 × $10 = $12 per hour
+5 × $12 = $60
+
+**Total weekly pay:**
+$400 + $60 = $460
+
+Answer: 460"
+zul,low,10,off,366.0,366.0,1,170,187,end_turn,"The problem is in Zulu. Translation: A system downloaded 60 items in the first month. The number downloaded in the second month increased threefold compared to the first month, but decreased by 30% in the third month. How many items were downloaded in this system in total over the three months?
+
+Calculation:
+- Month 1: 60
+- Month 2: 3 × 60 = 180
+- Month 3: 30% less than month 2 → 180 × 0.7 = 126
+
+Total = 60 + 180 + 126 = 366
+
+Answer: 366"
+zul,low,9,max,460.0,460.0,1,786,193,end_turn,"**Given:**
+- Regular rate: $10 per hour for the first 40 hours.
+- Overtime rate: 1.2 × $10 = $12 per hour.
+- Hours worked: 45, so 40 regular hours and 5 overtime hours.
+
+**Calculation:**
+- Regular pay: 40 × $10 = $400
+- Overtime pay: 5 × $12 = $60
+- Total weekly pay: $400 + $60 = $460
+
+Answer: 460"
+zul,low,10,low,366.0,366.0,1,373,189,end_turn,"**Solving step by step:**
+
+- **Month 1:** 60 downloads.
+- **Month 2:** The number tripled: 3 × 60 = 180.
+- **Month 3:** The number decreased by 30%, so it kept 70% of 180: 0.70 × 180 = 126.
+
+**Total over three months:** 60 + 180 + 126 = 366.
+
+Answer: 366"
+zul,low,10,medium,366.0,366.0,1,457,189,end_turn,"**Solving step by step**
+
+- **Month 1:** 60 downloads.
+- **Month 2:** The downloads tripled: 3 × 60 = 180.
+- **Month 3:** The downloads decreased by 30%, leaving 70% of the previous month: 0.7 × 180 = 126.
+
+**Total for the three months:** 60 + 180 + 126 = 366.
+
+(I read ""kunyuke kathathu"" as ""tripled."" If it instead meant ""increased by three times,"" the second month would be 240 and the total 468.)
+
+Answer: 366"
+zul,low,10,high,366.0,366.0,1,727,189,end_turn,"**Ukuxazulula (Solution):**
+
+- **Inyanga yokuqala:** 60 okulandiwe.
+- **Inyanga yesibili:** kunyuke kathathu, ngakho 3 × 60 = 180.
+- **Inyanga yesithathu:** kwehla ngo-30%, ngakho 180 − 0.3 × 180 = 0.7 × 180 = 126.
+
+**Isamba sazinyanga ezintathu:** 60 + 180 + 126 = 366.
+
+This reads ""increased threefold"" as ""became three times as large."" If it instead meant ""increased by three times the first month's amount,"" the second month would be 240 and the total 468.
+
+Answer: 366"
+zul,low,11,off,694.0,694.0,1,145,191,end_turn,"The problem asks for the total cost of all the baked goods.
+
+- Donuts: 3 dozens at $68 per dozen = 3 × 68 = $204
+- Cupcakes: 2 dozens at $80 per dozen = 2 × 80 = $160
+- Mini cakes: 6 dozens at $55 per dozen = 6 × 55 = $330
+
+Total = 204 + 160 + 330 = $694
+
+Answer: 694"
+zul,low,1,max,3.0,,0,16000,99,max_tokens,
+zul,low,11,low,694.0,694.0,1,328,193,end_turn,"The problem asks for the total cost of three kinds of baked goods, where ""idazini"" means dozen.
+
+- Donuts: 3 dozen × $68 = $204
+- Cupcakes: 2 dozen × $80 = $160
+- Small cakes: 6 dozen × $55 = $330
+
+Total: $204 + $160 + $330 = $694
+
+Answer: 694"
+zul,low,11,high,694.0,694.0,1,347,193,end_turn,"The problem asks for the total cost of three kinds of baked goods, each priced per dozen (""idazini""):
+
+- Donuts: 3 dozen at \$68 per dozen = \$204
+- Cupcakes: 2 dozen at \$80 per dozen = \$160
+- Small cakes: 6 dozen at \$55 per dozen = \$330
+
+Total: \$204 + \$160 + \$330 = \$694
+
+Answer: 694"
+zul,low,11,medium,694.0,694.0,1,365,193,end_turn,"**Translation of the problem:** Someone bought 3 dozen donuts at $68 per dozen, 2 dozen cupcakes at $80 per dozen, and 6 dozen small cakes at $55 per dozen. What is the total cost?
+
+**Calculation:**
+- Donuts: 3 × $68 = $204
+- Cupcakes: 2 × $80 = $160
+- Small cakes: 6 × $55 = $330
+
+Total: $204 + $160 + $330 = $694
+
+Answer: 694"
+zul,low,10,max,366.0,366.0,1,1722,189,end_turn,"**Month 1:** 60 downloads.
+
+**Month 2:** The downloads tripled relative to month 1: 3 × 60 = 180.
+
+**Month 3:** The downloads fell by 30% from month 2: 180 × 0.7 = 126.
+
+**Total for the three months:** 60 + 180 + 126 = 366.
+
+Answer: 366"
+zul,low,12,off,13.0,12.0,0,184,191,end_turn,"The problem is in Zulu. Translation: Carlos wants to plant a lemon tree. The tree costs $90 to buy. Each year it will produce 7 lemons, each sellable for $1.5 each. It costs $3 a year to water and feed the tree. How many years will it take before he starts earning money from the lemon tree?
+
+Annual profit: 7 × $1.5 = $10.5 revenue, minus $3 cost = $7.5 net per year.
+
+To recover the $90 cost: $90 / $7.5 = 12 years.
+
+Answer: 12"
+zul,low,12,low,13.0,12.0,0,806,193,end_turn,"**Reading the problem:** Carlos pays $90 to plant the tree. Each year the tree yields 7 oranges, which sell for $1.50 each, and caring for the tree costs $3 per year. We need the number of years before he starts to make money.
+
+**Yearly figures:**
+- Income from oranges: 7 × $1.50 = $10.50 per year
+- Care cost: $3 per year
+- Net gain: $10.50 − $3 = $7.50 per year
+
+**Break-even point:** After n years the net total is 7.5n − 90. This is zero when 7.5n = 90, so n = 12.
+
+After 12 years Carlos has only recovered his $90 outlay. Profit begins after that, so he starts making money once the 12 years have passed.
+
+Answer: 12"
+zul,low,12,medium,13.0,12.0,0,818,193,end_turn,"**Translation:** Carlos is planting an orange tree. The tree costs $90 to buy. Each year it produces 7 oranges, which sell for $1.50 each. It costs $3 per year to water and feed the tree. How many years will it take before he starts making money from the tree?
+
+**Solution:**
+
+- Yearly income: 7 × $1.50 = $10.50
+- Yearly upkeep: $3
+- Net yearly gain: $10.50 − $3 = $7.50
+
+To recover the $90 purchase price, the cumulative net gain must reach $90:
+
+$$\frac{90}{7.5} = 12$$
+
+After 12 years the tree has paid back its cost exactly, so Carlos starts making a profit from the tree after 12 years.
+
+Answer: 12"
+zul,low,11,max,694.0,694.0,1,1997,193,end_turn,"**Translation:** Toula went to a bakery and bought different baked goods:
+- 3 dozen donuts at $68 per dozen
+- 2 dozen cupcakes at $80 per dozen
+- 6 dozen small cakes at $55 per dozen
+
+How much did everything cost altogether?
+
+**Solution:**
+- Donuts: 3 × $68 = $204
+- Cupcakes: 2 × $80 = $160
+- Small cakes: 6 × $55 = $330
+
+Total: $204 + $160 + $330 = $694
+
+Answer: 694"
+zul,low,13,off,18.0,48.0,0,306,161,end_turn,"The problem is in Zulu. Translation: ""Melanie is a vacuum cleaner salesperson going door to door. She sold a half and a quarter of the vacuum cleaners in the green house, another two in the red house, and a half of the rest in the orange house. If Melanie has 5 vacuum cleaners left, how many did she start with?""
+
+Let x be the starting number.
+
+Green house: sells (1/2 + 1/4)x = (3/4)x, leaving (1/4)x.
+
+Red house: sells 2, leaving (1/4)x − 2.
+
+Orange house: sells half of the rest, leaving half: (1/8)x − 1.
+
+Remaining is 5:
+(1/8)x − 1 = 5
+(1/8)x = 6
+x = 48
+
+Check: 48 → green sells 36, leaves 12 → red sells 2, leaves 10 → orange sells 5, leaves 5. ✓
+
+Answer: 48"
+zul,low,12,high,13.0,12.0,0,861,193,end_turn,"**Setting up the problem**
+
+- Cost to buy the tree: $90
+- Oranges produced each year: 7, each sold for $1.50, so yearly income is 7 × 1.50 = $10.50
+- Yearly upkeep cost: $3
+- Net yearly gain: 10.50 − 3 = $7.50
+
+**Finding when the tree pays for itself**
+
+After n years, the total net gain is 7.50n. Carlos starts to earn money once this covers the $90 purchase price:
+
+7.50n ≥ 90
+n ≥ 12
+
+So after 12 years the tree has exactly paid back its cost, and profit begins from that point on.
+
+Answer: 12"
+zul,low,13,low,18.0,48.0,0,768,163,end_turn,"Let $x$ be the number of vacuum cleaners Melanie started with.
+
+- **Green house:** she sold half and a quarter, which is $\tfrac{3}{4}x$. That leaves $\tfrac{1}{4}x$.
+- **Red house:** she sold 2 more, leaving $\tfrac{1}{4}x - 2$.
+- **Orange house:** she sold half of what remained, leaving half of $\tfrac{1}{4}x - 2$.
+
+Since 5 remain at the end:
+
+$$\frac{1}{2}\left(\frac{x}{4} - 2\right) = 5 \;\Rightarrow\; \frac{x}{4} - 2 = 10 \;\Rightarrow\; \frac{x}{4} = 12 \;\Rightarrow\; x = 48$$
+
+**Check:** 48 → green sells 36, leaving 12 → red sells 2, leaving 10 → orange sells 5, leaving 5. ✓
+
+Answer: 48"
+zul,low,13,medium,18.0,48.0,0,759,163,end_turn,"Melanie started with **48** vacuum cleaners.
+
+Translated, the problem says: Melanie sold half and a quarter of her vacuum cleaners in the green house, two in the red house, and half of the remainder in the orange house. She has 5 left. How many did she start with?
+
+Let the starting number be x.
+
+- **Green house:** She sells half plus a quarter, which is 3/4 of x. That leaves x/4.
+- **Red house:** She sells 2, leaving x/4 − 2.
+- **Orange house:** She sells half of what remains, leaving half of (x/4 − 2). This equals 5.
+
+So (x/4 − 2)/2 = 5, which gives x/4 − 2 = 10, so x/4 = 12 and x = 48.
+
+Check: 48 → sell 36 (green), 12 left → sell 2 (red), 10 left → sell 5 (orange), 5 left. ✓
+
+Answer: 48"
+zul,low,13,high,18.0,48.0,0,697,163,end_turn,"Melanie started with **48** vacuum cleaners.
+
+Let x be the starting number.
+
+- **Green house:** She sold half and a quarter, which is 3/4 of her stock. That leaves x/4.
+- **Red house:** She sold 2 more, leaving x/4 − 2.
+- **Orange house:** She sold half of what remained, so half of (x/4 − 2) is left. This equals 5.
+
+So x/4 − 2 = 10, which gives x/4 = 12 and x = 48.
+
+Check: 48 → sell 36 (green) → 12 left → sell 2 (red) → 10 left → sell 5 (orange) → 5 left.
+
+Answer: 48"
+zul,low,14,off,60.0,60.0,1,226,157,end_turn,"The problem (in isiZulu) says: In a class of 20 students, 20% will study ballet dance, 25% of the remaining will study jazz dance, and the rest study hip-hop. What percentage of all students study hip-hop?
+
+Step 1: Ballet students = 20% of 20 = 4 students.
+Remaining after ballet = 20 − 4 = 16 students.
+
+Step 2: Jazz students = 25% of 16 = 4 students.
+Remaining after jazz = 16 − 4 = 12 students.
+
+Step 3: Hip-hop students = 12 students.
+
+Step 4: Percentage of all students = 12/20 × 100% = 60%.
+
+Answer: 60"
+zul,low,13,max,18.0,48.0,0,1209,163,end_turn,"Let $x$ be the number of vacuum cleaners Melanie started with.
+
+- **Green house:** She sold half and a quarter, which is $\tfrac{3}{4}x$. Remaining: $\tfrac{x}{4}$.
+- **Red house:** She sold 2. Remaining: $\tfrac{x}{4} - 2$.
+- **Orange house:** She sold half of what remained, so half was left: $\tfrac{1}{2}\left(\tfrac{x}{4} - 2\right)$.
+
+At the end, 5 are left:
+
+$$\frac{1}{2}\left(\frac{x}{4} - 2\right) = 5 \implies \frac{x}{4} - 2 = 10 \implies \frac{x}{4} = 12 \implies x = 48$$
+
+**Check:** Starting with 48, she sells 36 in the green house (12 left), 2 in the red house (10 left), and 5 in the orange house (5 left). This matches.
+
+Answer: 48"
+zul,low,14,medium,60.0,60.0,1,640,159,end_turn,"**Reading the problem:** The class has 20 students. 20% learn contemporary dance (*umdanso wesikhathi sinye*). Of the remaining students, 25% learn jazz (*umdanso wejazz*), and the rest learn hip-hop.
+
+**Step 1: Contemporary dance**
+20% of 20 = 4 students. Remaining: 20 − 4 = 16.
+
+**Step 2: Jazz dance**
+25% of the remaining 16 = 4 students. Remaining: 16 − 4 = 12.
+
+**Step 3: Hip-hop**
+12 students learn hip-hop. As a percentage of all students: 12/20 × 100% = 60%.
+
+Answer: 60"
+zul,low,14,low,60.0,60.0,1,869,159,end_turn,"**Reading the problem:** In a dance class of 20 students, 20% learn one dance style (ballet). Of the remaining students, 25% learn jazz, and the rest learn hip-hop. The question asks what percentage of all students learn hip-hop.
+
+**Calculation:**
+- Ballet: 20% of 20 = 4 students
+- Remaining: 20 − 4 = 16 students
+- Jazz: 25% of 16 = 4 students
+- Hip-hop: 16 − 4 = 12 students
+
+Hip-hop percentage: 12 / 20 = 60%
+
+This matches 80% × 75% = 60%.
+
+Answer: 60"
+zul,low,8,max,45.0,45.0,1,11381,261,end_turn,"**Setup:** After driving 3 hours at 60 mph, John is 3 × 60 = 180 miles from home.
+
+**Trip back over the 4 hours:**
+- **First 2 hours (in traffic):** He covers 0 miles.
+- **Next half hour at 30 mph:** 0.5 × 30 = 15 miles.
+- **Remaining time at 80 mph:** 4 − 2 − 0.5 = 1.5 hours, so 1.5 × 80 = 120 miles.
+
+**Total distance covered:** 0 + 15 + 120 = 135 miles.
+
+**Distance from home at the end of 4 hours:** 180 − 135 = 45 miles.
+
+This reads the phrase ""half of the next hour"" as a half hour at 30 mph, followed by 80 mph for the rest of the four hours.
+
+Answer: 45"
+zul,low,12,max,13.0,13.0,1,4287,193,end_turn,"**Translation:** Carlos plants a lemon tree. Planting costs $90. Each year the tree yields 7 lemons, each sold for $1.50. Caring for the tree costs $3 per year. How many years until he starts earning money from the tree?
+
+**Solution:**
+
+- Yearly income from lemons: 7 × $1.50 = $10.50
+- Yearly upkeep: $3
+- Net yearly gain: $10.50 − $3 = $7.50
+- Years to recover the $90 planting cost: $90 ÷ $7.50 = 12
+
+After 12 years he has exactly broken even, so he has not yet earned any money. In the 13th year his net gain makes his total positive, so he starts earning money in year 13.
+
+Answer: 13"
+zul,low,15,off,125.0,125.0,1,200,272,end_turn,"The problem is in Zulu. Translation: A dealer wants to choose between two investments: jewelry costing $5,000 or electronics costing $8,000. His financial advisor sees that the jewelry market will rise by 2.5% while the electronics market rises by 1.2% in the same month. If the dealer wants to maximize his profit at the end of the month from the decision he makes, how big will the profit be?
+
+Jewelry gain: 5000 × 0.025 = $125
+Electronics gain: 8000 × 0.012 = $96
+
+The better choice is jewelry, with a profit of $125.
+
+Answer: 125"
+zul,low,14,high,60.0,60.0,1,969,159,end_turn,"**Answer: 60%**
+
+Dans la classe, il y a 20 élèves.
+
+1. **Danse 1 (20 %) :** 20 % de 20 = 4 élèves. Il reste 16 élèves.
+2. **Danse jazz (25 % des élèves restants) :** 25 % de 16 = 4 élèves. Il reste 12 élèves.
+3. **Hip-hop :** les 12 élèves restants apprennent le hip-hop.
+
+Le pourcentage d'élèves qui apprennent le hip-hop est donc 12/20 = 60 %.
+
+(Le texte dit « ku 25% osele », « 25 % des restants », donc j'ai appliqué 25 % au reste après les 20 %. Si l'on appliquait 25 % au total, la réponse serait 55 %.)
+
+Answer: 60"
+zul,low,15,low,125.0,125.0,1,368,274,end_turn,"**Ukuqhathanisa izinhlelo zombili:**
+
+- **Ubuchwebe:** Inani lokuqala $5 000 × 2,5% = **$125**
+- **Izinto zikagesi:** Inani lokuqala $8 000 × 1,2% = **$96**
+
+Ubuchwebe bunikeza inzuzo enkulu, ngakho umdayisi kumele akhethe ubuchwebe. Ekupheleni kwenyanga inzuzo izoba $125.
+
+Answer: 125"
+zul,low,15,medium,125.0,125.0,1,412,274,end_turn,"**Ukuxazulula (Solution):**
+
+Ake sibale inzuzo ngayinye ngenyanga:
+
+- **Ubuchwebe ($5,000):** inzuzo = 5000 × 0.025 = **$125**
+- **Izinto zikagesi ($8,000):** inzuzo = 8000 × 0.012 = **$96**
+
+Ukuze uthole inzuzo enkulu, umdayisi kufanele akhethe ubuchwebe. Inzuzo ekupheleni kwenyanga izoba **$125**.
+
+Answer: 125"
+zul,low,15,high,125.0,125.0,1,418,274,end_turn,"**Ukuqhathanisa izinketho ezimbili:**
+
+**Ubuchwebe (u$5 000, ukukhuphuka ngo-2.5%):**
+$5 000 × 0.025 = $125
+
+**Izinto zikagesi (u$8 000, ukukhuphuka ngo-1.2%):**
+$8 000 × 0.012 = $96
+
+Ubuchwebe buletha inzuzo enkulu, ngakho umdayisi kufanele akhethe ubuchwebe. Inzuzo ekupheleni kwenyanga iyoba u$125.
+
+Answer: 125"
+zul,low,16,off,230.0,230.0,1,128,186,end_turn,"The problem (translated from Zulu): Two trains leave San Rafael at the same time. They start their journey west, both traveling 80 miles. The next day they travel north, covering 150 miles. What distance has each train covered in these two days?
+
+Each train travels 80 miles west and then 150 miles north, so the distance covered by each train is 80 + 150 = 230 miles.
+
+Answer: 230"
+zul,low,14,max,60.0,60.0,1,1785,159,end_turn,"**Reading the problem:** The class has 20 students. 20% of them take one dance course (the first course named in the Zulu text). Of the students who remain, 25% take jazz. The rest take hip-hop. We need hip-hop's share of the whole class.
+
+**Step 1: First course (20%)**
+20% of 20 = 4 students. Remaining: 20 − 4 = 16 students.
+
+**Step 2: Jazz (25% of the remaining)**
+25% of 16 = 4 students. Remaining: 16 − 4 = 12 students.
+
+**Step 3: Hip-hop**
+12 students learn hip-hop.
+
+**Step 4: Percentage of the whole class**
+12 / 20 × 100% = 60%
+
+Answer: 60"
+zul,low,16,low,230.0,230.0,1,473,188,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the second day.
+
+Distance covered by one train: 80 + 150 = 230 miles.
+
+Both trains cover the same distance, since they start together and follow the same route.
+
+Answer: 230"
+zul,low,16,high,230.0,230.0,1,267,188,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the second day. The two trains cover the same distances, so the total for each train is:
+
+80 + 150 = 230 miles
+
+Answer: 230"
+zul,low,15,max,125.0,125.0,1,941,274,end_turn,"**Ukuxazulula (Solution):**
+
+Umdayisi uqhathanisa inzuzo yezinhlelo zombili ekupheleni kwenyanga.
+
+**Ubuchwebe (jewelry):**
+Inzuzo = 2.5% × $5,000 = 0.025 × 5000 = **$125**
+
+**Izinto zikagesi (electronics):**
+Inzuzo = 1.2% × $8,000 = 0.012 × 8000 = **$96**
+
+Inzuzo enkulu itholakala ngokukhetha ubuchwebe, ngakho umdayisi kufanele akhethe ubuchwebe. Ngaleyo ndlela inzuzo ekupheleni kwenyanga iba **$125**.
+
+Answer: 125"
+zul,low,17,off,57500.0,57500.0,1,155,157,end_turn,"Jill earns $20 per hour teaching and $30 per hour coaching. She works 50 weeks a year, with 35 hours per week teaching and 15 hours per week coaching.
+
+Teaching earnings per week: 35 × $20 = $700
+Coaching earnings per week: 15 × $30 = $450
+Total weekly earnings: $700 + $450 = $1,150
+
+Annual earnings: $1,150 × 50 = $57,500
+
+Answer: 57500"
+zul,low,17,low,57500.0,57500.0,1,318,159,end_turn,"Jill earns $20 per hour teaching and $30 per hour coaching.
+
+- Teaching per week: 35 hours × $20 = $700
+- Coaching per week: 15 hours × $30 = $450
+- Total per week: $700 + $450 = $1,150
+- Annual salary over 50 weeks: $1,150 × 50 = $57,500
+
+Answer: 57500"
+zul,low,16,medium,230.0,230.0,1,949,188,end_turn,"Each train travels 80 miles west on the first day and 150 miles north on the second day. The distance each train covers over the two days is the sum of these legs:
+
+80 + 150 = 230 miles
+
+This is the total distance travelled. It is not the straight-line distance from San Rafael, which would be √(80² + 150²) = 170 miles.
+
+Answer: 230"
+zul,low,17,medium,57500.0,57500.0,1,416,159,end_turn,"Jill's weekly earnings are:
+
+- **Teaching:** 35 hours × $20 = $700
+- **Coaching:** 15 hours × $30 = $450
+- **Total per week:** $700 + $450 = $1,150
+
+Over 50 weeks per year:
+
+$1,150 × 50 = $57,500
+
+Answer: 57500"
+zul,low,17,high,57500.0,57500.0,1,441,159,end_turn,"Jill's weekly earnings come from two jobs:
+
+- **Teaching:** 35 hours × $20/hour = $700 per week
+- **Coaching:** 15 hours × $30/hour = $450 per week
+- **Total per week:** $700 + $450 = $1,150
+
+Over 50 working weeks in the year:
+
+$1,150 × 50 = $57,500
+
+Answer: 57500"
+zul,low,18,off,7.0,7.0,1,126,111,end_turn,"The problem (in Zulu) asks: Claire makes a 3-egg omelet every morning for breakfast. How many dozens of eggs does she eat in 4 weeks?
+
+Eggs per week: 3 × 7 = 21
+Eggs in 4 weeks: 21 × 4 = 84
+Dozens: 84 ÷ 12 = 7
+
+Answer: 7"
+zul,low,18,low,7.0,7.0,1,235,113,end_turn,"Claire eats 3 eggs a day. Over 4 weeks there are 4 × 7 = 28 days, so she eats 3 × 28 = 84 eggs. Since one dozen is 12 eggs, 84 ÷ 12 = 7 dozen.
+
+Answer: 7"
+zul,low,18,medium,7.0,7.0,1,227,113,end_turn,"Claire eats 3 eggs each day, and 4 weeks contain 4 × 7 = 28 days.
+
+Total eggs: 3 × 28 = 84 eggs.
+
+Dozens: 84 ÷ 12 = 7 dozen.
+
+Answer: 7"
+zul,low,17,max,57500.0,57500.0,1,812,159,end_turn,"**Weekly earnings:**
+- Teaching: 35 hours × $20 = $700
+- Coaching: 15 hours × $30 = $450
+- Total per week: $700 + $450 = $1,150
+
+**Annual earnings:** 50 weeks × $1,150 = $57,500
+
+Answer: 57500"
+zul,low,18,high,7.0,7.0,1,230,113,end_turn,"Claire eats 3 eggs each day. Four weeks is 4 × 7 = 28 days, so she eats 3 × 28 = 84 eggs. One dozen is 12 eggs, so 84 ÷ 12 = 7 dozen.
+
+Answer: 7"
+zul,low,19,off,6.0,6.0,1,187,194,end_turn,"Marissa walks a total of 12 miles. She walked 4 miles in 1 hour, then 2 more miles in another hour. So far: 6 miles in 2 hours.
+
+Remaining distance: 12 − 6 = 6 miles.
+
+Target average speed: 4 mph over the whole trip, so total time = 12 / 4 = 3 hours.
+
+Time already used: 2 hours. Time remaining: 3 − 2 = 1 hour.
+
+Required speed for the remaining 6 miles: 6 / 1 = 6 mph.
+
+Answer: 6"
+zul,low,18,max,7.0,7.0,1,571,113,end_turn,"Claire eats 3 eggs each morning, so she eats 3 × 7 = 21 eggs per week. Over 4 weeks she eats 21 × 4 = 84 eggs. Since one dozen is 12 eggs, 84 ÷ 12 = 7 dozen.
+
+Answer: 7"
+zul,low,19,medium,6.0,6.0,1,489,196,end_turn,"**Solution:**
+
+Marissa walks a total of 12 miles. For an average speed of 4 mph, her total time must be:
+
+$$\frac{12}{4} = 3 \text{ hours}$$
+
+So far she has walked 4 miles in 1 hour and then 2 miles in another hour. That is 6 miles in 2 hours.
+
+The remaining distance is $12 - 6 = 6$ miles, and the remaining time is $3 - 2 = 1$ hour.
+
+The speed she needs for the rest of the walk is:
+
+$$\frac{6 \text{ miles}}{1 \text{ hour}} = 6 \text{ mph}$$
+
+Answer: 6"
+zul,low,19,low,6.0,6.0,1,502,196,end_turn,"**Solution**
+
+Marissa's total trip is 12 miles. For an average speed of 4 mph over the whole trip, the total time must be:
+
+$$\frac{12}{4} = 3 \text{ hours}$$
+
+So far she has walked 4 miles in 1 hour, then 2 miles in another hour. That's 6 miles in 2 hours.
+
+- Remaining distance: $12 - 6 = 6$ miles
+- Remaining time: $3 - 2 = 1$ hour
+
+Required speed for the rest of the trip:
+
+$$\frac{6 \text{ miles}}{1 \text{ hour}} = 6 \text{ mph}$$
+
+Answer: 6"
+zul,low,19,high,6.0,6.0,1,403,196,end_turn,"Marissa's total distance is 12 miles, and she wants an average speed of 4 mph.
+
+- Total time needed: 12 ÷ 4 = 3 hours.
+- Time already used: 1 hour (4 miles) + 1 hour (2 miles) = 2 hours.
+- Distance already covered: 4 + 2 = 6 miles.
+- Remaining distance: 12 − 6 = 6 miles.
+- Remaining time: 3 − 2 = 1 hour.
+- Required speed for the rest of the trip: 6 ÷ 1 = 6 mph.
+
+She must walk at 6 miles per hour for the remaining distance.
+
+Answer: 6"
+zul,low,19,max,6.0,6.0,1,1655,196,end_turn,"Marissa must walk the remaining distance at **6 miles per hour**.
+
+1. **Total time needed:** For a 12-mile walk at an average of 4 mph, the trip must take 12 ÷ 4 = 3 hours.
+2. **Time already used:** 1 hour for the first 4 miles and 1 hour for the next 2 miles, so 2 hours.
+3. **Distance already covered:** 4 + 2 = 6 miles.
+4. **Remaining distance:** 12 − 6 = 6 miles.
+5. **Remaining time:** 3 − 2 = 1 hour.
+6. **Required speed:** 6 miles ÷ 1 hour = 6 mph.
+
+Answer: 6"
+zul,low,16,max,230.0,230.0,1,6924,188,end_turn,"Each train travels 80 miles west on the first day and then 150 miles north on the next day. The distance each train covers is the sum of these two legs:
+
+80 + 150 = 230 miles
+
+Answer: 230"
