@@ -10,16 +10,15 @@ Setup:
     export ANTHROPIC_API_KEY=...
 
 Pilot (20 problems per language, 500 calls):
-    python harness.py --limit 20 --out pilot.csv
+    python file.py --limit 20 --out pilot.csv
 
 Full run (6,250 calls):
-    python harness.py --out results.csv
+    python file.py --out results.csv
 """
 
 import argparse
 import csv
 import os
-import re
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -27,6 +26,8 @@ from concurrent.futures import ThreadPoolExecutor
 import anthropic
 import pandas as pd
 from datasets import load_dataset
+
+from scoring import grade_answer, is_correct, to_number
 
 MODEL = "claude-haiku-5-5"  # confirm the exact ID on the Anthropic models page
 MAX_TOKENS = 16000          # thinking counts toward this, so keep it roomy
@@ -65,31 +66,6 @@ FIELDS = [
     "lang", "resource", "problem_id", "effort", "gold", "pred", "correct",
     "output_tokens", "input_tokens", "stop_reason", "response",
 ]
-
-
-def to_number(x):
-    """Turn '1,234', '$18', 18.0 etc. into a float. None if it is not a number."""
-    s = str(x).replace(",", "").replace("$", "").strip()
-    try:
-        return float(s)
-    except ValueError:
-        return None
-
-
-NUM = r"-?\d[\d,]*(?:\.\d+)?"
-
-
-def extract_answer(text):
-    """Number after the last 'Answer:' line, else the last number in the text."""
-    tagged = re.findall(r"Answer:\s*\$?\s*(" + NUM + ")", text, flags=re.IGNORECASE)
-    if tagged:
-        return to_number(tagged[-1])
-    anything = re.findall(NUM, text)
-    return to_number(anything[-1]) if anything else None
-
-
-def is_correct(pred, gold):
-    return pred is not None and gold is not None and abs(pred - gold) < 1e-6
 
 
 def load_lang(code):
@@ -197,7 +173,7 @@ def main():
     def run(job):
         code, i, effort, q, gold = job
         text, out_tok, in_tok, stop = ask(client, q, effort)
-        pred = extract_answer(text)
+        pred = grade_answer(text, code, i, stop)
         row = {
             "lang": code, "resource": LANGS[code][0], "problem_id": i, "effort": effort,
             "gold": gold, "pred": pred, "correct": int(is_correct(pred, gold)),

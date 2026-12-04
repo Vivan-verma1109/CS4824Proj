@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+<rect width="1200" height="675" fill="#FCFBF8"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#172945">
+<title id="title">Change in the accuracy gap with English</title><desc id="description">Points show how the accuracy gaps with English change by language. Bars show 95 percent paired bootstrap intervals.</desc>
+<text x="76" y="82" font-size="43" font-weight="700">Which languages closed the gap?</text>
+<text x="78" y="126" font-size="22" fill="#52647A">Change in the accuracy gap with English from off to max</text>
+<path d="M275.0 171 V486" stroke="#DBE1E9"/><text x="275.0" y="524" text-anchor="middle" font-size="20">-5</text>
+<path d="M450.0 171 V486" stroke="#64748B"/><text x="450.0" y="524" text-anchor="middle" font-size="20">0</text>
+<path d="M625.0 171 V486" stroke="#DBE1E9"/><text x="625.0" y="524" text-anchor="middle" font-size="20">5</text>
+<path d="M800.0 171 V486" stroke="#DBE1E9"/><text x="800.0" y="524" text-anchor="middle" font-size="20">10</text>
+<path d="M975.0 171 V486" stroke="#DBE1E9"/><text x="975.0" y="524" text-anchor="middle" font-size="20">15</text>
+<text x="78" y="219" font-size="24">Spanish</text><path d="M366.0 211 H534.0" stroke="#65758B" stroke-width="4" stroke-linecap="round"/><circle cx="450.0" cy="211" r="8" fill="#65758B"/><text x="1005" y="219" font-size="24" fill="#65758B">0.0 pp</text>
+<text x="78" y="296" font-size="24">Amharic</text><path d="M352.0 288 H618.0" stroke="#895622" stroke-width="4" stroke-linecap="round"/><circle cx="478.0" cy="288" r="8" fill="#895622"/><text x="1005" y="296" font-size="24" fill="#895622">0.8 pp</text>
+<text x="78" y="373" font-size="24">Yoruba</text><path d="M548.0 365 H828.0" stroke="#006A78" stroke-width="4" stroke-linecap="round"/><circle cx="688.0" cy="365" r="8" fill="#006A78"/><text x="1005" y="373" font-size="24" fill="#006A78">6.8 pp</text>
+<text x="78" y="450" font-size="24">Zulu</text><path d="M604.0 442 H912.0" stroke="#813DB3" stroke-width="4" stroke-linecap="round"/><circle cx="758.0" cy="442" r="8" fill="#813DB3"/><text x="1005" y="450" font-size="24" fill="#813DB3">8.8 pp</text>
+<text x="625" y="567" text-anchor="middle" font-size="22">Gap narrowing (percentage points)</text>
+<text x="78" y="628" font-size="19" fill="#52647A">Bars show 95% paired bootstrap intervals over 250 problems.</text>
+</g></svg>

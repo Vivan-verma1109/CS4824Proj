@@ -1,0 +1,10 @@
+# Local credentials and Python cache
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+
+# Regenerable offline rescoring outputs
+results_rescored.csv
+results_before_redo_rescored.csv

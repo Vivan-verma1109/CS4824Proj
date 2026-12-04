@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+<title id="title">Math accuracy versus median output tokens</title>
+<desc id="description">Percent correct versus median total output tokens for five languages, with 250 problems per point. Each line connects off, low, medium, high, and max in order.</desc>
+<rect width="1200" height="675" fill="#FCFBF8"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#172945">
+<text x="72" y="72" font-size="41" font-weight="700">Math accuracy vs. output tokens</text>
+<text x="75" y="112" font-size="22" fill="#475a72">Five effort settings per language, from off to max</text>
+<text x="125" y="151" font-size="18" font-weight="600">Accuracy</text>
+<path d="M125 514 H1034" stroke="#D6DEE8"/><text x="110" y="520" text-anchor="end" font-size="18">65%</text>
+<path d="M125 465 H1034" stroke="#D6DEE8"/><text x="110" y="471" text-anchor="end" font-size="18">70%</text>
+<path d="M125 416 H1034" stroke="#D6DEE8"/><text x="110" y="422" text-anchor="end" font-size="18">75%</text>
+<path d="M125 367 H1034" stroke="#D6DEE8"/><text x="110" y="373" text-anchor="end" font-size="18">80%</text>
+<path d="M125 318 H1034" stroke="#D6DEE8"/><text x="110" y="324" text-anchor="end" font-size="18">85%</text>
+<path d="M125 269 H1034" stroke="#D6DEE8"/><text x="110" y="275" text-anchor="end" font-size="18">90%</text>
+<path d="M125 220 H1034" stroke="#D6DEE8"/><text x="110" y="226" text-anchor="end" font-size="18">95%</text>
+<path d="M125 171 H1034" stroke="#D6DEE8"/><text x="110" y="177" text-anchor="end" font-size="18">100%</text>
+<path d="M125 514 v7" stroke="#64748b"/><text x="125" y="548" text-anchor="middle" font-size="18">0</text>
+<path d="M276.5 514 v7" stroke="#64748b"/><text x="276.5" y="548" text-anchor="middle" font-size="18">300</text>
+<path d="M428 514 v7" stroke="#64748b"/><text x="428" y="548" text-anchor="middle" font-size="18">600</text>
+<path d="M579.5 514 v7" stroke="#64748b"/><text x="579.5" y="548" text-anchor="middle" font-size="18">900</text>
+<path d="M731 514 v7" stroke="#64748b"/><text x="731" y="548" text-anchor="middle" font-size="18">1,200</text>
+<path d="M882.5 514 v7" stroke="#64748b"/><text x="882.5" y="548" text-anchor="middle" font-size="18">1,500</text>
+<path d="M1034 514 v7" stroke="#64748b"/><text x="1034" y="548" text-anchor="middle" font-size="18">1,800</text>
+<path d="M125 171 V514 H1034" stroke="#64748b" fill="none"/>
+<text x="580" y="583" font-size="21" font-weight="600" text-anchor="middle">Median total output tokens</text>
+<circle cx="805" cy="132" r="6" fill="#FCFBF8" stroke="#172945" stroke-width="2"/><text x="818" y="138" font-size="17">Off</text>
+<circle cx="875" cy="132" r="3.5" fill="#172945"/><text x="887" y="138" font-size="17">Low to high</text>
+<rect x="1004" y="126" width="12" height="12" fill="#172945" rx="1"/><text x="1025" y="138" font-size="17">Max</text>
+<g aria-label="English"><polyline points="175.5,202.4 179.3,198.4 183.6,198.4 227.8,194.5 291.1,198.4" fill="none" stroke="#182F55" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="175.5" cy="202.4" r="5.3" fill="#FCFBF8" stroke="#182F55" stroke-width="2" data-lang="eng" data-effort="off" data-median="100" data-accuracy="96.8"><title>English, off: 96.8% correct at 100 median output tokens</title></circle>
+<circle cx="179.3" cy="198.4" r="4" fill="#182F55" stroke="#FCFBF8" stroke-width="1" data-lang="eng" data-effort="low" data-median="107.5" data-accuracy="97.2"><title>English, low: 97.2% correct at 107.5 median output tokens</title></circle>
+<circle cx="183.6" cy="198.4" r="4" fill="#182F55" stroke="#FCFBF8" stroke-width="1" data-lang="eng" data-effort="medium" data-median="116" data-accuracy="97.2"><title>English, medium: 97.2% correct at 116 median output tokens</title></circle>
+<circle cx="227.8" cy="194.5" r="4" fill="#182F55" stroke="#FCFBF8" stroke-width="1" data-lang="eng" data-effort="high" data-median="203.5" data-accuracy="97.6"><title>English, high: 97.6% correct at 203.5 median output tokens</title></circle>
+<rect x="285.6" y="192.9" width="11" height="11" rx="1" fill="#182F55" data-lang="eng" data-effort="max" data-median="329" data-accuracy="97.2"><title>English, max: 97.2% correct at 329 median output tokens</title></rect>
+<text x="304.1" y="191.4" font-size="20" font-weight="700" fill="#182F55" paint-order="stroke" stroke="#FCFBF8" stroke-width="4" stroke-linejoin="round">English</text>
+</g>
+<g aria-label="Spanish"><polyline points="177.8,214.1 189.6,214.1 263.1,206.3 274.7,206.3 416.1,210.2" fill="none" stroke="#315886" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="177.8" cy="214.1" r="5.3" fill="#FCFBF8" stroke="#315886" stroke-width="2" data-lang="spa" data-effort="off" data-median="104.5" data-accuracy="95.6"><title>Spanish, off: 95.6% correct at 104.5 median output tokens</title></circle>
+<circle cx="189.6" cy="214.1" r="4" fill="#315886" stroke="#FCFBF8" stroke-width="1" data-lang="spa" data-effort="low" data-median="128" data-accuracy="95.6"><title>Spanish, low: 95.6% correct at 128 median output tokens</title></circle>
+<circle cx="263.1" cy="206.3" r="4" fill="#315886" stroke="#FCFBF8" stroke-width="1" data-lang="spa" data-effort="medium" data-median="273.5" data-accuracy="96.4"><title>Spanish, medium: 96.4% correct at 273.5 median output tokens</title></circle>
+<circle cx="274.7" cy="206.3" r="4" fill="#315886" stroke="#FCFBF8" stroke-width="1" data-lang="spa" data-effort="high" data-median="296.5" data-accuracy="96.4"><title>Spanish, high: 96.4% correct at 296.5 median output tokens</title></circle>
+<rect x="410.6" y="204.7" width="11" height="11" rx="1" fill="#315886" data-lang="spa" data-effort="max" data-median="576.5" data-accuracy="96"><title>Spanish, max: 96% correct at 576.5 median output tokens</title></rect>
+<text x="429.1" y="215.2" font-size="20" font-weight="700" fill="#315886" paint-order="stroke" stroke="#FCFBF8" stroke-width="4" stroke-linejoin="round">Spanish</text>
+</g>
+<g aria-label="Amharic"><polyline points="190.9,308.2 321.9,300.4 340.9,288.6 359.8,312.1 598.2,296.4" fill="none" stroke="#087873" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="190.9" cy="308.2" r="5.3" fill="#FCFBF8" stroke="#087873" stroke-width="2" data-lang="amh" data-effort="off" data-median="130.5" data-accuracy="86"><title>Amharic, off: 86% correct at 130.5 median output tokens</title></circle>
+<circle cx="321.9" cy="300.4" r="4" fill="#087873" stroke="#FCFBF8" stroke-width="1" data-lang="amh" data-effort="low" data-median="390" data-accuracy="86.8"><title>Amharic, low: 86.8% correct at 390 median output tokens</title></circle>
+<circle cx="340.9" cy="288.6" r="4" fill="#087873" stroke="#FCFBF8" stroke-width="1" data-lang="amh" data-effort="medium" data-median="427.5" data-accuracy="88"><title>Amharic, medium: 88% correct at 427.5 median output tokens</title></circle>
+<circle cx="359.8" cy="312.1" r="4" fill="#087873" stroke="#FCFBF8" stroke-width="1" data-lang="amh" data-effort="high" data-median="465" data-accuracy="85.6"><title>Amharic, high: 85.6% correct at 465 median output tokens</title></circle>
+<rect x="592.7" y="290.9" width="11" height="11" rx="1" fill="#087873" data-lang="amh" data-effort="max" data-median="937" data-accuracy="87.2"><title>Amharic, max: 87.2% correct at 937 median output tokens</title></rect>
+<text x="611.2" y="302.4" font-size="20" font-weight="700" fill="#087873" paint-order="stroke" stroke="#FCFBF8" stroke-width="4" stroke-linejoin="round">Amharic</text>
+</g>
+<g aria-label="Yoruba"><polyline points="210.1,363.1 340.6,335.6 367.9,304.3 412.6,335.6 794.4,292.5" fill="none" stroke="#764594" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="210.1" cy="363.1" r="5.3" fill="#FCFBF8" stroke="#764594" stroke-width="2" data-lang="yor" data-effort="off" data-median="168.5" data-accuracy="80.4"><title>Yoruba, off: 80.4% correct at 168.5 median output tokens</title></circle>
+<circle cx="340.6" cy="335.6" r="4" fill="#764594" stroke="#FCFBF8" stroke-width="1" data-lang="yor" data-effort="low" data-median="427" data-accuracy="83.2"><title>Yoruba, low: 83.2% correct at 427 median output tokens</title></circle>
+<circle cx="367.9" cy="304.3" r="4" fill="#764594" stroke="#FCFBF8" stroke-width="1" data-lang="yor" data-effort="medium" data-median="481" data-accuracy="86.4"><title>Yoruba, medium: 86.4% correct at 481 median output tokens</title></circle>
+<circle cx="412.6" cy="335.6" r="4" fill="#764594" stroke="#FCFBF8" stroke-width="1" data-lang="yor" data-effort="high" data-median="569.5" data-accuracy="83.2"><title>Yoruba, high: 83.2% correct at 569.5 median output tokens</title></circle>
+<rect x="788.9" y="287" width="11" height="11" rx="1" fill="#764594" data-lang="yor" data-effort="max" data-median="1325.5" data-accuracy="87.6"><title>Yoruba, max: 87.6% correct at 1325.5 median output tokens</title></rect>
+<text x="807.4" y="298.5" font-size="20" font-weight="700" fill="#764594" paint-order="stroke" stroke="#FCFBF8" stroke-width="4" stroke-linejoin="round">Yoruba</text>
+</g>
+<g aria-label="Zulu"><polyline points="221.7,472.8 363.6,429.7 398,425.8 431,425.8 999.2,382.7" fill="none" stroke="#AD4A27" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="221.7" cy="472.8" r="5.3" fill="#FCFBF8" stroke="#AD4A27" stroke-width="2" data-lang="zul" data-effort="off" data-median="191.5" data-accuracy="69.2"><title>Zulu, off: 69.2% correct at 191.5 median output tokens</title></circle>
+<circle cx="363.6" cy="429.7" r="4" fill="#AD4A27" stroke="#FCFBF8" stroke-width="1" data-lang="zul" data-effort="low" data-median="472.5" data-accuracy="73.6"><title>Zulu, low: 73.6% correct at 472.5 median output tokens</title></circle>
+<circle cx="398" cy="425.8" r="4" fill="#AD4A27" stroke="#FCFBF8" stroke-width="1" data-lang="zul" data-effort="medium" data-median="540.5" data-accuracy="74"><title>Zulu, medium: 74% correct at 540.5 median output tokens</title></circle>
+<circle cx="431" cy="425.8" r="4" fill="#AD4A27" stroke="#FCFBF8" stroke-width="1" data-lang="zul" data-effort="high" data-median="606" data-accuracy="74"><title>Zulu, high: 74% correct at 606 median output tokens</title></circle>
+<rect x="993.7" y="377.2" width="11" height="11" rx="1" fill="#AD4A27" data-lang="zul" data-effort="max" data-median="1731" data-accuracy="78.4"><title>Zulu, max: 78.4% correct at 1731 median output tokens</title></rect>
+<text x="1012.2" y="388.7" font-size="20" font-weight="700" fill="#AD4A27" paint-order="stroke" stroke="#FCFBF8" stroke-width="4" stroke-linejoin="round">Zulu</text>
+</g>
+<text x="75" y="621" font-size="16" fill="#475a72">250 problems per point. Total output tokens include any hidden thinking.</text>
+<text x="75" y="648" font-size="16" fill="#475a72">Source: results.csv. Max includes selected higher-cap reruns.</text>
+</g></svg>

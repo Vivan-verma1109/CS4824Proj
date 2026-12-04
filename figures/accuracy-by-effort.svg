@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+<rect width="1200" height="675" fill="#FCFBF8"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#172945">
+<title id="title">Math accuracy across five Claude effort settings</title><desc id="description">Lines show percentage correct in English, Spanish, Amharic, Yoruba, and Zulu.</desc>
+<text x="76" y="82" font-size="43" font-weight="700">Math accuracy across reasoning settings</text>
+<text x="78" y="126" font-size="22" fill="#52647A">Percent correct on the same math problems in five languages</text>
+<path d="M120 520.0 H930" stroke="#DBE1E9"/><text x="106" y="527.0" text-anchor="end" font-size="20">65%</text>
+<path d="M120 470.9 H930" stroke="#DBE1E9"/><text x="106" y="477.9" text-anchor="end" font-size="20">70%</text>
+<path d="M120 421.7 H930" stroke="#DBE1E9"/><text x="106" y="428.7" text-anchor="end" font-size="20">75%</text>
+<path d="M120 372.6 H930" stroke="#DBE1E9"/><text x="106" y="379.6" text-anchor="end" font-size="20">80%</text>
+<path d="M120 323.4 H930" stroke="#DBE1E9"/><text x="106" y="330.4" text-anchor="end" font-size="20">85%</text>
+<path d="M120 274.3 H930" stroke="#DBE1E9"/><text x="106" y="281.3" text-anchor="end" font-size="20">90%</text>
+<path d="M120 225.1 H930" stroke="#DBE1E9"/><text x="106" y="232.1" text-anchor="end" font-size="20">95%</text>
+<path d="M120 176.0 H930" stroke="#DBE1E9"/><text x="106" y="183.0" text-anchor="end" font-size="20">100%</text>
+<text x="130" y="565" text-anchor="middle" font-size="22">off</text>
+<text x="325" y="565" text-anchor="middle" font-size="22">low</text>
+<text x="520" y="565" text-anchor="middle" font-size="22">medium</text>
+<text x="715" y="565" text-anchor="middle" font-size="22">high</text>
+<text x="910" y="565" text-anchor="middle" font-size="22">max</text>
+<polyline points="130,207.5 325,203.5 520,203.5 715,199.6 910,203.5" fill="none" stroke="#172945" stroke-width="3.5"/>
+<circle cx="130" cy="207.5" r="4.5" fill="#172945"/>
+<circle cx="325" cy="203.5" r="4.5" fill="#172945"/>
+<circle cx="520" cy="203.5" r="4.5" fill="#172945"/>
+<circle cx="715" cy="199.6" r="4.5" fill="#172945"/>
+<circle cx="910" cy="203.5" r="4.5" fill="#172945"/>
+<path d="M919 203.5 L948 204.0" fill="none" stroke="#172945"/><text x="958" y="211.0" fill="#172945" font-size="22" font-weight="600">English 97.2%</text>
+<polyline points="130,219.2 325,219.2 520,211.4 715,211.4 910,215.3" fill="none" stroke="#65758B" stroke-width="3.5" stroke-dasharray="8 6"/>
+<circle cx="130" cy="219.2" r="4.5" fill="#65758B"/>
+<circle cx="325" cy="219.2" r="4.5" fill="#65758B"/>
+<circle cx="520" cy="211.4" r="4.5" fill="#65758B"/>
+<circle cx="715" cy="211.4" r="4.5" fill="#65758B"/>
+<circle cx="910" cy="215.3" r="4.5" fill="#65758B"/>
+<path d="M919 215.3 L948 230.0" fill="none" stroke="#65758B"/><text x="958" y="237.0" fill="#65758B" font-size="22" font-weight="600">Spanish 96.0%</text>
+<polyline points="130,368.6 325,341.1 520,309.7 715,341.1 910,297.9" fill="none" stroke="#006A78" stroke-width="3.5"/>
+<circle cx="130" cy="368.6" r="4.5" fill="#006A78"/>
+<circle cx="325" cy="341.1" r="4.5" fill="#006A78"/>
+<circle cx="520" cy="309.7" r="4.5" fill="#006A78"/>
+<circle cx="715" cy="341.1" r="4.5" fill="#006A78"/>
+<circle cx="910" cy="297.9" r="4.5" fill="#006A78"/>
+<path d="M919 297.9 L948 298.0" fill="none" stroke="#006A78"/><text x="958" y="305.0" fill="#006A78" font-size="22" font-weight="600">Yoruba 87.6%</text>
+<polyline points="130,313.6 325,305.7 520,293.9 715,317.5 910,301.8" fill="none" stroke="#895622" stroke-width="3.5"/>
+<circle cx="130" cy="313.6" r="4.5" fill="#895622"/>
+<circle cx="325" cy="305.7" r="4.5" fill="#895622"/>
+<circle cx="520" cy="293.9" r="4.5" fill="#895622"/>
+<circle cx="715" cy="317.5" r="4.5" fill="#895622"/>
+<circle cx="910" cy="301.8" r="4.5" fill="#895622"/>
+<path d="M919 301.8 L948 324.0" fill="none" stroke="#895622"/><text x="958" y="331.0" fill="#895622" font-size="22" font-weight="600">Amharic 87.2%</text>
+<polyline points="130,478.7 325,435.5 520,431.5 715,431.5 910,388.3" fill="none" stroke="#813DB3" stroke-width="3.5"/>
+<circle cx="130" cy="478.7" r="4.5" fill="#813DB3"/>
+<circle cx="325" cy="435.5" r="4.5" fill="#813DB3"/>
+<circle cx="520" cy="431.5" r="4.5" fill="#813DB3"/>
+<circle cx="715" cy="431.5" r="4.5" fill="#813DB3"/>
+<circle cx="910" cy="388.3" r="4.5" fill="#813DB3"/>
+<path d="M919 388.3 L948 388.0" fill="none" stroke="#813DB3"/><text x="958" y="395.0" fill="#813DB3" font-size="22" font-weight="600">Zulu 78.4%</text>
+<text x="78" y="628" font-size="19" fill="#52647A">250 problems per language and setting. Effort levels are categorical.</text>
+</g></svg>
