@@ -1,0 +1,167 @@
+{
+  "accuracy_counts": {
+    "amh/high": {
+      "final_correct": 214,
+      "first_correct": 214,
+      "n": 250
+    },
+    "amh/low": {
+      "final_correct": 217,
+      "first_correct": 217,
+      "n": 250
+    },
+    "amh/max": {
+      "final_correct": 218,
+      "first_correct": 216,
+      "n": 250
+    },
+    "amh/medium": {
+      "final_correct": 220,
+      "first_correct": 220,
+      "n": 250
+    },
+    "amh/off": {
+      "final_correct": 215,
+      "first_correct": 215,
+      "n": 250
+    },
+    "eng/high": {
+      "final_correct": 244,
+      "first_correct": 244,
+      "n": 250
+    },
+    "eng/low": {
+      "final_correct": 243,
+      "first_correct": 243,
+      "n": 250
+    },
+    "eng/max": {
+      "final_correct": 243,
+      "first_correct": 242,
+      "n": 250
+    },
+    "eng/medium": {
+      "final_correct": 243,
+      "first_correct": 243,
+      "n": 250
+    },
+    "eng/off": {
+      "final_correct": 242,
+      "first_correct": 242,
+      "n": 250
+    },
+    "spa/high": {
+      "final_correct": 241,
+      "first_correct": 241,
+      "n": 250
+    },
+    "spa/low": {
+      "final_correct": 239,
+      "first_correct": 239,
+      "n": 250
+    },
+    "spa/max": {
+      "final_correct": 240,
+      "first_correct": 239,
+      "n": 250
+    },
+    "spa/medium": {
+      "final_correct": 241,
+      "first_correct": 241,
+      "n": 250
+    },
+    "spa/off": {
+      "final_correct": 239,
+      "first_correct": 239,
+      "n": 250
+    },
+    "yor/high": {
+      "final_correct": 209,
+      "first_correct": 209,
+      "n": 250
+    },
+    "yor/low": {
+      "final_correct": 209,
+      "first_correct": 209,
+      "n": 250
+    },
+    "yor/max": {
+      "final_correct": 220,
+      "first_correct": 216,
+      "n": 250
+    },
+    "yor/medium": {
+      "final_correct": 217,
+      "first_correct": 217,
+      "n": 250
+    },
+    "yor/off": {
+      "final_correct": 201,
+      "first_correct": 201,
+      "n": 250
+    },
+    "zul/high": {
+      "final_correct": 184,
+      "first_correct": 184,
+      "n": 250
+    },
+    "zul/low": {
+      "final_correct": 183,
+      "first_correct": 183,
+      "n": 250
+    },
+    "zul/max": {
+      "final_correct": 196,
+      "first_correct": 187,
+      "n": 250
+    },
+    "zul/medium": {
+      "final_correct": 185,
+      "first_correct": 185,
+      "n": 250
+    },
+    "zul/off": {
+      "final_correct": 173,
+      "first_correct": 173,
+      "n": 250
+    }
+  },
+  "changed_without_first_cap_stop": [],
+  "retry_counts": {
+    "amh/max": {
+      "first_cap_stops": 7,
+      "gains": 2,
+      "losses": 0,
+      "remaining_cap_stops": 2,
+      "replaced_rows": 7
+    },
+    "eng/max": {
+      "first_cap_stops": 2,
+      "gains": 1,
+      "losses": 0,
+      "remaining_cap_stops": 0,
+      "replaced_rows": 2
+    },
+    "spa/max": {
+      "first_cap_stops": 1,
+      "gains": 1,
+      "losses": 0,
+      "remaining_cap_stops": 0,
+      "replaced_rows": 1
+    },
+    "yor/max": {
+      "first_cap_stops": 10,
+      "gains": 4,
+      "losses": 0,
+      "remaining_cap_stops": 0,
+      "replaced_rows": 10
+    },
+    "zul/max": {
+      "first_cap_stops": 23,
+      "gains": 9,
+      "losses": 0,
+      "remaining_cap_stops": 4,
+      "replaced_rows": 23
+    }
+  }
+}

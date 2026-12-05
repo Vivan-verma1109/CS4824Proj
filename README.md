@@ -2,6 +2,13 @@
 
 We evaluate whether Claude Haiku's API effort settings change math accuracy gaps between English and four other languages. The sweep uses 250 problems per language and setting, for 6,250 scored responses in the saved run.
 
+## Which results are which?
+
+- [Original sweep Results section](CS%204824%20Results%20Section.pdf): Vivan's companion write-up, using the original grading of the final snapshot. The earlier `CS4824_Results_Section.pdf` is a historical draft. The original sweep uses Spanish from MGSM and the other four languages from AfriMGSM; the token counts are measured output tokens, not a direct measurement of compute.
+- [Scoring audit](audit/README.md) and [retry check](audit/retry-comparison.json): offline checks on the original sweep. The first- and final-pass CSVs are preserved.
+- [MGSM-Pro robustness check](robustness.md): a separate off-versus-medium experiment with fresh calls and its own matched prompts, data, and scoring summary. It does not update the original sweep tables.
+- `group30-report.pdf` is the separate NeurIPS-format final report for Canvas. It includes both experiments.
+
 ## Reproduce the saved analysis
 
 From the repository root, using PowerShell 7:
@@ -50,9 +57,20 @@ Pass a new output name: the rescoring tool refuses to overwrite existing files. 
 
 ## Run the evaluation harness
 
-Install `anthropic`, `datasets`, and `pandas`, then provide an `ANTHROPIC_API_KEY` locally. Use a fresh output path for a new run. Requests may incur API charges.
+Install `anthropic`, `datasets`, and `pandas`, then set `ANTHROPIC_API_KEY` in the environment or in an ignored local `.env` next to `file.py`. The latter uses `python-dotenv`. Use a fresh output path for a new run. Requests may incur API charges.
 
 ```text
-python -m pip install anthropic datasets pandas
+python -m pip install anthropic datasets pandas python-dotenv
 python file.py --limit 20 --out new-pilot.csv
 ```
+
+## Follow-up and retry checks
+
+- [MGSM-Pro robustness check](robustness.md): compare thinking off with medium effort on 25 original problem families and five name-and-number variants per family in English, Amharic, and Yoruba. The code, pinned prompts, and all 900 recorded responses are included.
+- Compare the original 16k run with the selective 64k retries using the corrected scorer (no API key required):
+
+```text
+python compare_retries.py results_before_redo.csv results.csv
+```
+
+The script checks matched keys, identifies the replacement rows, and reports corrected counts for both snapshots. The first pass is the common-cap comparison; the final snapshot includes fresh attempts for capped rows. The two are not interchangeable.

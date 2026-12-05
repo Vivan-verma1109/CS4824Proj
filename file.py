@@ -6,8 +6,8 @@ scores it against the gold answer, and appends one row per call to a CSV.
 Safe to stop and rerun: rows already in the CSV are skipped.
 
 Setup:
-    pip install anthropic datasets pandas
-    export ANTHROPIC_API_KEY=...
+    python -m pip install anthropic datasets pandas python-dotenv
+    Set ANTHROPIC_API_KEY in the environment or in a local, ignored .env next to file.py.
 
 Pilot (20 problems per language, 500 calls):
     python file.py --limit 20 --out pilot.csv
@@ -22,6 +22,7 @@ import os
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 
 import anthropic
 import pandas as pd
@@ -133,6 +134,14 @@ def main():
     p.add_argument("--redo-truncated", action="store_true",
                    help="drop rows that hit max_tokens and run them again")
     args = p.parse_args()
+    if not os.getenv("ANTHROPIC_API_KEY"):
+        try:
+            from dotenv import load_dotenv
+        except ImportError:
+            p.error("Set ANTHROPIC_API_KEY or install python-dotenv to load the local .env.")
+        load_dotenv(Path(__file__).resolve().with_name(".env"), override=False)
+    if not os.getenv("ANTHROPIC_API_KEY"):
+        p.error("Set ANTHROPIC_API_KEY in the environment or in the local .env next to file.py.")
     MAX_TOKENS = args.max_tokens
 
     if args.redo_truncated and os.path.exists(args.out):
